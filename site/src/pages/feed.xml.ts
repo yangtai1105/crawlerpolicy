@@ -1,6 +1,7 @@
 import type { APIRoute } from "astro";
 import { findSource } from "../lib/sources";
 import { feedSection, loadFeedItems } from "../lib/feed";
+import { loadNews } from "../lib/news";
 
 function esc(s: string): string {
   return s
@@ -14,6 +15,19 @@ function esc(s: string): string {
 export const GET: APIRoute = async ({ site }) => {
   const siteUrl = site?.toString().replace(/\/$/, "") ?? "https://crawlerpolicy.com";
   const events = (await loadFeedItems()).slice(0, 100);
+
+  const news = loadNews().slice(0, 30).map((item) => {
+    const link = `${siteUrl}/news/${item.slug}`;
+    return `
+    <item>
+      <title>${esc(item.title)}</title>
+      <link>${link}</link>
+      <guid isPermaLink="true">${link}</guid>
+      <pubDate>${new Date(item.published_at ?? item.detected_at).toUTCString()}</pubDate>
+      <category>${esc(item.source)}</category>
+      <description>${esc(item.summary || `Update from ${item.source}.`)}</description>
+    </item>`;
+  }).join("");
 
   const items = events
     .map((e) => {
@@ -39,12 +53,12 @@ export const GET: APIRoute = async ({ site }) => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Crawler Policy Ecosystem Feed</title>
+    <title>Crawler Policy Feed</title>
     <link>${siteUrl}</link>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Daily verified developments, reported intelligence, and early signals across the machine-readable web.</description>
+    <description>Crawler Policy Lab news and archived web intelligence.</description>
     <language>en-US</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>${items}
+    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>${news}${items}
   </channel>
 </rss>`;
 

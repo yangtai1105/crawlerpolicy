@@ -1,0 +1,27 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "crawler-policy-lab",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-20",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "lab.crawlerpolicy.com", "custom_domain": true },
+    { "pattern": "wild.crawlerpolicy.com", "custom_domain": true },
+    { "pattern": "named.crawlerpolicy.com", "custom_domain": true },
+    { "pattern": "usage.crawlerpolicy.com", "custom_domain": true }
+  ],
+  "vars": {
+    "LAB_ACTIVE_EXPERIMENTS": "",
+    "LAB_ROUND_VERSION": "pilot",
+    "LAB_WAF_RULE_ID": ""
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "crawler-policy-lab", "database_id": "REPLACE_WITH_DATABASE_ID" }
+  ],
+  "kv_namespaces": [
+    { "binding": "SNAPSHOTS", "id": "REPLACE_WITH_NAMESPACE_ID" }
+  ],
+  "triggers": { "crons": ["0 3 * * *", "12 4 * * *", "15,45 * * * *"] },
+  "observability": { "enabled": false }
+}

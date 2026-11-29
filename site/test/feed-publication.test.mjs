@@ -8,25 +8,41 @@ import { fileURLToPath } from "node:url";
 const siteRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const repoRoot = resolve(siteRoot, "..");
 const feedDir = resolve(repoRoot, "content/feed");
+const newsDir = resolve(repoRoot, "content/news");
+const newsFixture = resolve(newsDir, "lab-update-publication-fixture.json");
 const fixtures = [
   ["reported-feed-item.md", "2026-08-30-test-source-agent-access-market.md"],
   ["verified-backfilled-item.md", "2026-07-28-older-verified-protocol-release.md"],
 ];
 const feedItems = fixtures.map(([, destination]) => resolve(feedDir, destination));
 const derivedFixtures = [
-  ["daily-brief.json", resolve(repoRoot, "data/daily/2026-09-03.json")],
+  ["daily-brief.json", resolve(repoRoot, "data/daily/2099-12-31.json")],
   ["insight-threads.json", resolve(repoRoot, "data/insight-threads.json")],
 ];
 const originalDerived = new Map();
 
 before(async () => {
   await mkdir(feedDir, { recursive: true });
+  await mkdir(newsDir, { recursive: true });
   await mkdir(resolve(repoRoot, "data/daily"), { recursive: true });
   await Promise.all(
-    fixtures.map(([source, destination]) =>
-      cp(resolve(siteRoot, "test/fixtures", source), resolve(feedDir, destination)),
-    ),
+    fixtures.map(async ([source, destination], index) => {
+      const fixture = await readFile(resolve(siteRoot, "test/fixtures", source), "utf8");
+      const publishedAt = `2099-12-${25 - index}T12:00:00+00:00`;
+      await writeFile(resolve(feedDir, destination), fixture.replace(/^published_at: .+$/m, `published_at: ${publishedAt}`));
+    }),
   );
+  await writeFile(newsFixture, JSON.stringify({
+    id: "lab-update-publication-fixture",
+    slug: "lab-update-publication-fixture",
+    title: "Official bot policy update",
+    summary: "Evidence summary from a primary source.",
+    source: "Example vendor",
+    source_url: "https://example.test/news",
+    summary_kind: "source",
+    published_at: null,
+    detected_at: "2099-12-22T00:00:00Z",
+  }));
   for (const [fixture, destination] of derivedFixtures) {
     try {
       originalDerived.set(destination, await readFile(destination));
@@ -44,6 +60,7 @@ before(async () => {
 
 after(async () => {
   await Promise.all(feedItems.map((feedItem) => rm(feedItem, { force: true })));
+  await rm(newsFixture, { force: true });
   for (const [, destination] of derivedFixtures) {
     const original = originalDerived.get(destination);
     if (original === null) await rm(destination, { force: true });
@@ -52,7 +69,7 @@ after(async () => {
 });
 
 test("reported feed item is readable without becoming a verified development", async () => {
-  const home = await readFile(resolve(siteRoot, "dist/index.html"), "utf8");
+  const ledger = await readFile(resolve(siteRoot, "dist/archive/field-ledger/index.html"), "utf8");
   const detail = await readFile(
     resolve(siteRoot, "dist/events/test-source-agent-access-market/index.html"),
     "utf8",
@@ -67,37 +84,54 @@ test("reported feed item is readable without becoming a verified development", a
   );
   const rss = await readFile(resolve(siteRoot, "dist/feed.xml"), "utf8");
 
-  assert.match(home, /Agent access develops a market layer/);
-  assert.match(home, /Field Ledger/);
-  assert.match(home, /Original publication/);
-  assert.match(home, /Backfilled/);
+  assert.match(ledger, /Agent access develops a market layer/);
+  assert.match(ledger, /Field Ledger/);
+  assert.match(ledger, /Original publication/);
+  assert.match(ledger, /Backfilled/);
   assert.ok(
-    home.indexOf("Agent access develops a market layer") <
-      home.indexOf("Older verified protocol release"),
+    ledger.indexOf("Agent access develops a market layer") <
+      ledger.indexOf("Older verified protocol release"),
     "newer reported item must appear before an older high-importance item",
   );
-  assert.match(home, /\breported\b/i);
-  assert.match(home, /Today(?:'|’)s Brief/);
-  assert.match(home, /September 3, 2026/);
-  assert.match(home, /Developing insights/);
-  assert.match(home, /Verifiable Agent Identity/);
-  assert.match(home, /1 verified development/);
-  assert.match(home, /Latest from the field/);
-  assert.doesNotMatch(home, /&lt;a href=/);
-  assert.doesNotMatch(home, /\]\(https?:\/\//);
+  assert.match(ledger, /\breported\b/i);
+  assert.match(ledger, /Daily Brief/);
+  assert.match(ledger, /September 3, 2026/);
+  assert.match(ledger, /Developing insights/);
+  assert.match(ledger, /Verifiable Agent Identity/);
+  assert.match(ledger, /1 verified development/);
+  assert.match(ledger, /Latest from the field/);
+  assert.doesNotMatch(ledger, /&lt;a href=/);
+  assert.doesNotMatch(ledger, /\]\(https?:\/\//);
   assert.ok(
-    home.indexOf("Today’s Brief") < home.indexOf("Latest from the field"),
+    ledger.indexOf("Daily Brief") < ledger.indexOf("Latest from the field"),
     "the dated daily brief must precede the historical feed",
   );
-  assert.match(home, />Feed</);
-  assert.match(home, />Weekly</);
-  assert.match(home, />Themes</);
-  assert.doesNotMatch(home, /The control plane/);
+  assert.match(ledger, />Overview</);
+  assert.match(ledger, />Bot directory</);
   assert.match(detail, /Crawler control is expanding beyond allow and block decisions/);
   assert.match(detail, /Why it matters/);
   assert.match(olderDetail, /Backfilled/);
-  assert.match(olderDetail, /July 28, 2026/);
+  assert.match(olderDetail, /datetime="2026-07-28T16:47:49.000Z"/);
+  assert.match(olderDetail, /Original publication December 24, 2099/);
   assert.doesNotMatch(developments, /Agent access develops a market layer/);
   assert.match(rss, /\[Backfilled\] Agent access develops a market layer/);
   assert.match(rss, /\[Backfilled\] Older verified protocol release/);
+  assert.match(rss, /<guid isPermaLink="true">https:\/\/crawlerpolicy\.com\/events\/test-source-agent-access-market<\/guid>/);
+});
+
+test("lightweight news has static experiment links and appears in RSS and the sitemap", async () => {
+  const root = await readFile(resolve(siteRoot, "dist/index.html"), "utf8");
+  const article = await readFile(resolve(siteRoot, "dist/news/lab-update-publication-fixture/index.html"), "utf8");
+  const rss = await readFile(resolve(siteRoot, "dist/feed.xml"), "utf8");
+  const sitemap = await readFile(resolve(siteRoot, "dist/sitemap.xml"), "utf8");
+
+  assert.match(root, /Which bots follow/);
+  assert.match(root, /Official bot policy update/);
+  assert.match(article, /href="https:\/\/wild\.crawlerpolicy\.com"/);
+  assert.match(article, /href="https:\/\/named\.crawlerpolicy\.com"/);
+  assert.match(article, /href="https:\/\/example\.test\/news"/);
+  assert.match(article, /Source description/);
+  assert.match(article, /Date unavailable/);
+  assert.match(rss, /<guid isPermaLink="true">https:\/\/crawlerpolicy\.com\/news\/lab-update-publication-fixture<\/guid>/);
+  assert.match(sitemap, /<loc>https:\/\/crawlerpolicy\.com\/news\/lab-update-publication-fixture<\/loc>/);
 });

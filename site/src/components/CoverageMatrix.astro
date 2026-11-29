@@ -1,0 +1,119 @@
+---
+import { labEndpoints, registry, roles, verificationMethods } from "../lib/lab";
+const operators = new Map(registry.operators.map((operator) => [operator.id, operator.name]));
+---
+<div data-lab-matrix data-snapshot-url={labEndpoints.summary}>
+  <div class="matrix-controls" role="group" aria-label="Crawler categories" hidden>
+    {roles.map(({ id, name }) => <button type="button" data-role-button={id} aria-pressed="false" aria-controls={`matrix-${id}`}>{name}</button>)}
+  </div>
+  {roles.map(({ id, name, description }) => (
+    <section id={`matrix-${id}`} data-role-panel={id} class="matrix-panel">
+      <div class="matrix-description"><h3>{name}</h3><p>{description}</p></div>
+      <div class="lab-table-wrap" role="region" aria-label={`${name} comparison`} tabindex="0">
+        <table class="lab-table coverage-table">
+          <thead><tr><th scope="col">Identity</th><th scope="col">Verification methods</th><th scope="col">Wildcard</th><th scope="col">Named rule</th><th scope="col">WBA</th><th scope="col">Poppy</th></tr></thead>
+          <tbody>
+            {registry.bots.filter((bot) => bot.roles.includes(id)).map((bot) => (
+              <tr data-bot-id={bot.id} data-rep={bot.repScope === "applies" && Boolean(bot.rep) ? "scored" : "observational"}>
+                <th scope="row"><a href={`/bots/${bot.operator}#${bot.id}`}>{bot.name}</a><small>{operators.get(bot.operator)}</small></th>
+                <td>{verificationMethods(bot).join(" · ") || "Identity research"}</td>
+                <td data-rep-result="wildcard">{bot.repScope === "applies" && bot.rep ? "Awaiting data" : "Observation only"}</td>
+                <td data-rep-result="named">{bot.repScope === "applies" && bot.rep ? "Awaiting data" : "Observation only"}</td>
+                <td data-protocol="wba">{bot.wba?.length ? "Documented" : "—"}</td>
+                <td data-protocol="poppy">{bot.poppy ? "Documented" : "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+</div>
+
+<script>
+  import { label, observedIdentities, readLatestSnapshot, snapshotMessage, type RoundKind } from "../lib/lab-data";
+
+  for (const matrix of document.querySelectorAll<HTMLElement>("[data-lab-matrix]")) {
+    const controls = matrix.querySelector<HTMLElement>(".matrix-controls");
+    const buttons = [...matrix.querySelectorAll<HTMLButtonElement>("[data-role-button]")];
+    const panels = [...matrix.querySelectorAll<HTMLElement>("[data-role-panel]")];
+    function selectRole(id: string) {
+      for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.roleButton === id));
+      for (const panel of panels) panel.hidden = panel.dataset.rolePanel !== id;
+    }
+    if (controls && buttons.length) {
+      controls.hidden = false;
+      selectRole(buttons[0].dataset.roleButton ?? "training");
+      for (const button of buttons) button.addEventListener("click", () => selectRole(button.dataset.roleButton ?? "training"));
+    }
+
+    const url = matrix.dataset.snapshotUrl;
+    if (!url) continue;
+    const current = await readLatestSnapshot(url);
+    const status = document.querySelector<HTMLElement>("[data-snapshot-status]");
+    if (!current) {
+      if (status) status.textContent = "Awaiting a published experiment snapshot.";
+      continue;
+    }
+
+    const { snapshot, cached } = current;
+    if (status) status.textContent = snapshotMessage(snapshot, cached);
+    const observed = document.querySelector<HTMLElement>("[data-observed-count]");
+    if (observed) observed.textContent = String(observedIdentities(snapshot).size);
+
+    const newest = new Map<RoundKind, string>();
+    for (const round of [...snapshot.rounds].sort((a, b) => (a.starts_at ?? "").localeCompare(b.starts_at ?? ""))) {
+      newest.set(round.kind, round.id);
+    }
+    const results = new Map(snapshot.results.map((result) => [`${result.bot_id}/${result.round_id}`, result]));
+    for (const row of matrix.querySelectorAll<HTMLElement>("[data-bot-id]")) {
+      const botId = row.dataset.botId;
+      if (!botId) continue;
+      for (const cell of row.querySelectorAll<HTMLElement>("[data-rep-result]")) {
+        const id = newest.get(cell.dataset.repResult as RoundKind);
+        const result = results.get(`${botId}/${id}`);
+        if (!result) continue;
+        const state = document.createElement("span");
+        state.textContent = label(result.status);
+        if (result.status === "consistent" || result.status === "forbidden-request" || result.status === "reproduced") {
+          state.className = "lab-chip";
+          state.dataset.tone = result.status === "consistent" ? "good" : "warn";
+        }
+        const counts = document.createElement("small");
+        counts.textContent = `${result.allowed_gets} allowed · ${result.denied_attempts ?? result.denied_gets + result.denied_heads} denied-path attempts`;
+        cell.replaceChildren(state, counts);
+      }
+      const protocolRows = snapshot.protocols.filter((sample) => sample.bot_id === botId);
+      for (const cell of row.querySelectorAll<HTMLElement>("[data-protocol]")) {
+        const protocol = cell.dataset.protocol === "wba" ? "wba" : "poppy";
+        const tally = new Map<string, number>();
+        for (const sample of protocolRows) {
+          const outcome = label(sample[protocol]).toLowerCase();
+          tally.set(outcome, (tally.get(outcome) ?? 0) + sample.count);
+        }
+        if (!tally.size) continue;
+        const verified = tally.get("verified");
+        const other = [...tally].filter(([outcome]) => outcome !== "verified")
+          .map(([outcome, count]) => `${count} ${outcome}`).join(" · ");
+        cell.textContent = verified ? `${verified} verified` : other;
+        if (verified && other) {
+          const detail = document.createElement("small");
+          detail.textContent = other;
+          cell.append(detail);
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  .matrix-controls { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
+  .matrix-controls[hidden] { display: none; }
+  .matrix-controls button { border: 1px solid var(--rule-strong); background: var(--paper-high); color: var(--ink-body); min-height: 42px; padding: .4rem .8rem; font: 500 .85rem var(--font-body); cursor: pointer; }
+  .matrix-controls button[aria-pressed="true"] { background: var(--forest-block); color: var(--paper-high); border-color: var(--forest-block); }
+  .matrix-panel + .matrix-panel { margin-top: var(--space-5); }
+  .matrix-panel[hidden] + .matrix-panel { margin-top: 0; }
+  .matrix-description { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: 0 0 var(--space-3); }
+  .matrix-description p { margin: 0; font-size: .86rem; color: var(--ink-muted); }
+  .coverage-table { min-width: 730px; }
+</style>

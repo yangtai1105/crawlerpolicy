@@ -4,6 +4,7 @@ import "@fontsource/ibm-plex-mono/500.css";
 import "@fontsource/ibm-plex-mono/600.css";
 import "@fontsource-variable/source-serif-4/index.css";
 import "../styles/global.css";
+import "../styles/lab.css";
 import { loadHealth } from "../lib/health";
 
 interface Props {
@@ -11,15 +12,17 @@ interface Props {
   description?: string;
 }
 
-const { title, description = "Evidence-backed intelligence on machine access, content rights, agent identity, and the emerging web economy." } = Astro.props;
-
-const health = loadHealth();
-const lastSuccess = health.last_fully_successful_at
-  ? new Date(health.last_fully_successful_at).toUTCString().replace("GMT", "UTC")
-  : "No verified full run yet";
-const coverage = health.coverage.configured
-  ? `${health.coverage.completed}/${health.coverage.configured} sources completed`
-  : "Coverage awaiting first schema-v2 run";
+const { title, description = "A public lab measuring how crawlers and agents respond to publisher access rules." } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const isArchive = /^\/(archive|reading|intelligence|developments|fronts|events|sources|about)(\/|$)/.test(path);
+const lastSuccess = isArchive ? loadHealth().last_fully_successful_at : undefined;
+const primaryNav = [
+  { href: "/", label: "Overview" },
+  { href: "/bots", label: "Bot directory" },
+  { href: "/experiments", label: "Experiments" },
+  { href: "/usage-controls", label: "Usage controls" },
+  { href: "/news", label: "News" },
+];
 ---
 
 <!doctype html>
@@ -29,44 +32,40 @@ const coverage = health.coverage.configured
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} · Crawler Policy</title>
     <meta name="description" content={description} />
-    <link rel="alternate" type="application/rss+xml" title="Crawler Policy developments" href="/feed.xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Crawler Policy news" href="/feed.xml" />
   </head>
   <body>
-    <nav class="site-nav">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="site-nav" aria-label="Main navigation">
       <div class="container site-nav-inner">
         <a href="/" class="brand-lockup" aria-label="Crawler Policy home">
-          <span class="brand">Crawler Policy</span>
-          <span class="brand-descriptor">Field Ledger · Rights, Access &amp; Agentic Web</span>
+          <span class="brand">Crawler Policy Lab</span>
         </a>
         <div class="links">
-          <a href="/">Feed</a>
-          <a href="/intelligence">Weekly</a>
-          <a href="/fronts">Themes</a>
-          <a href="/sources">Sources</a>
-          <a href="/about">About</a>
+          {primaryNav.map(({ href, label }) => (
+            <a href={href} aria-current={path === href || (href !== "/" && path.startsWith(`${href}/`)) ? "page" : undefined}>{label}</a>
+          ))}
         </div>
         <a class="nav-rss" href="/feed.xml">RSS ↗</a>
       </div>
     </nav>
 
-    <main>
+    <main id="main">
       <slot />
     </main>
 
     <footer class="site-footer">
       <div class="container footer-grid">
         <p class="footer-status">
-          <span class="utility-label">Last fully successful run</span><br />
-          <strong>{lastSuccess}</strong>
+          <strong>Crawler Policy Lab</strong>
+          {lastSuccess && <><br /><span>Last fully successful intelligence run <time datetime={lastSuccess}>{lastSuccess.slice(0, 10)} UTC</time></span></>}
         </p>
-        <p>
-          <strong>{health.status === "healthy" ? "Updates current" : "Updates delayed"}</strong> · {coverage}.
-          Gemini assists the analysis; linked evidence remains authoritative.
-        </p>
+        <p>Field measurements of crawlers, agents and publisher access controls.</p>
         <div class="footer-links">
-          <a href="/feed.xml">RSS</a>
-          <a href="/developments">Verified developments</a>
-          <a href="/archive">Legacy archive</a>
+          <a href="/methodology">Methodology</a>
+          <a href="/archive">Archive</a>
+          <a href="/sitemap.xml">Sitemap</a>
         </div>
       </div>
     </footer>

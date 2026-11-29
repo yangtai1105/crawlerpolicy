@@ -1,0 +1,49 @@
+name: Lab News
+
+on:
+  schedule:
+    - cron: "12 8 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawler-policy-lab-news
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: vars.LAB_NEWS_ENABLED == 'true' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v3
+        with:
+          version: "latest"
+      - name: Prepare the pinned pipeline
+        run: uv sync --frozen --no-dev
+      - name: Collect official updates
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS_BUDGET_TOKEN: ${{ secrets.NEWS_BUDGET_TOKEN }}
+        run: uv run --no-sync python -m pipeline.news
+      - name: Publish new briefs and source baselines
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d content/news ]; then
+            git add -- content/news/
+          fi
+          if [ -f data/news-state.json ]; then
+            git add -- data/news-state.json
+          fi
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "news: publish official updates"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
