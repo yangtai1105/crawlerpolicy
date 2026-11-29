@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-11-28T16:39:06.604475Z",
-  "last_fully_successful_at": "2026-11-28T16:39:06.604475Z",
+  "last_attempted_at": "2026-11-29T16:44:55.961344Z",
+  "last_fully_successful_at": "2026-11-29T16:44:55.961344Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -240,9 +240,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "eu-commission-digital--820a05d5832f1d06"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -423,7 +421,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--3f1f338a6b404a02"
+        "simon-willison--6fbab5f078f371f9"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -484,7 +482,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "ietf-webbotauth-wg--1bb81963cb177824"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -554,13 +554,20 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x-discovery--11ed15e06af4db3a",
+        "x-discovery--cdc97b20077e45a0"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-11-28-x-discovery-streamlivr-adopts-mcp-and-x402-following-33-9k-ai-crawler-requests.md"
+      ]
     }
   },
   "events_written": [],
-  "feed_items_written": [],
+  "feed_items_written": [
+    "content/feed/2026-11-28-x-discovery-streamlivr-adopts-mcp-and-x402-following-33-9k-ai-crawler-requests.md"
+  ],
   "provider": {
     "name": "gemini",
     "status": "ok",
@@ -568,13 +575,13 @@
   },
   "derived_errors": [],
   "daily_brief": {
-    "status": "quiet",
-    "edition_date": "2026-11-28",
-    "item_count": 0,
-    "path": "data/daily/2026-11-28.json"
+    "status": "published",
+    "edition_date": "2026-11-29",
+    "item_count": 1,
+    "path": "data/daily/2026-11-29.json"
   },
   "insight_threads": {
-    "thread_count": 394,
+    "thread_count": 397,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -584,9 +591,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 0,
+    "candidate_count": 2,
     "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.032665,
+    "estimated_tool_cost_usd": 0.029216,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

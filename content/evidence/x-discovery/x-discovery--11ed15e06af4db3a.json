@@ -1,0 +1,35 @@
+{
+  "evidence_id": "x-discovery--11ed15e06af4db3a",
+  "source": "x-discovery",
+  "source_url": "https://x.com/DailyAITechNews/status/2126773634697933205",
+  "supporting_urls": [
+    "https://t.co/ig5EU3GweZ"
+  ],
+  "published_at": "2026-11-28T20:22:02Z",
+  "detected_at": "2026-11-29T16:44:55.961344Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--11ed15e06af4db3a.json",
+  "content_hash": "sha256:64ea102e908fb54878bfd11f77e629673b7ee36a85f68c3393e6f3e912f89313",
+  "external_id": "2126773634697933205",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Cloudflare launches Search for Agents feature",
+  "content": "X author: @DailyAITechNews\n\nCloudflare shipped Search for Agents, a toggle that crawls a site and exposes Markdown passages at /.well-known/search for AI agents; beta includes monthly free allowances and paid overage pricing starting December 1, 2026, while respecting existing bot and firewall rules.\n\nLinked sources:\n- https://t.co/ig5EU3GweZ",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "DailyAITechNews",
+    "post_url": "https://x.com/DailyAITechNews/status/2126773634697933205",
+    "linked_urls": [
+      "https://t.co/ig5EU3GweZ"
+    ],
+    "provider_citations": [],
+    "front": "access-discovery",
+    "shadow": false,
+    "novelty": {
+      "outcome": "covered",
+      "matched": "feed:cf-changelog-ai-search-cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+      "reason": "This reports on the same launch of Cloudflare's Search for Agents feature exposing search endpoints for AI agents."
+    }
+  }
+}

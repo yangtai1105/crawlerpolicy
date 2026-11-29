@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--6fbab5f078f371f9",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "supporting_urls": [],
+  "published_at": "2026-11-28T17:45:40Z",
+  "detected_at": "2026-11-29T16:44:55.961344Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--6fbab5f078f371f9.json",
+  "content_hash": "sha256:48ea0979406df41d38ca8131c39757ea5eb314d4b8d4ecae08098df71b91265f",
+  "external_id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "content": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>\n<h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4>\n<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>\n<blockquote>\n<p><code>Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design</code></p>\n</blockquote>\n<p>It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.</p>\n<blockquote>\n<p><code>Make the kakapo a bit more realistic, especially the face (image search for references)</code></p>\n</blockquote>\n<p>Then:</p>\n<blockquote>\n<p>[IMAGE] <code>The text here doesn't fit the pi",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
