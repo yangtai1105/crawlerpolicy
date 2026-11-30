@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:44:55.961344+00:00",
+  "generated_at": "2026-11-30T20:51:57.828272+00:00",
   "entries": [
     {
       "slug": "gptbot",
@@ -7,9 +7,34 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "",
-      "days_since_last_change": 127,
+      "days_since_last_change": 128,
       "last_snapshot_date": "2026-07-25",
-      "user_agents": []
+      "user_agents": [
+        {
+          "name": "OAI-SearchBot",
+          "purpose": "Surface websites in search results in ChatGPT's search features.",
+          "scope": "ChatGPT search answers and surfacing websites in search results.",
+          "opt_out": "Disallow OAI-SearchBot in robots.txt."
+        },
+        {
+          "name": "OAI-AdsBot",
+          "purpose": "Validate safety and relevance of web pages submitted as ads on ChatGPT.",
+          "scope": "Pages submitted as ads on ChatGPT.",
+          "opt_out": "Not specified."
+        },
+        {
+          "name": "GPTBot",
+          "purpose": "Crawl content to train OpenAI's generative AI foundation models.",
+          "scope": "Crawls content that may be used in training generative AI foundation models.",
+          "opt_out": "Disallow GPTBot in robots.txt."
+        },
+        {
+          "name": "ChatGPT-User",
+          "purpose": "Perform user-initiated actions in ChatGPT and Custom GPTs.",
+          "scope": "Visits pages when users ask questions or interact via GPT Actions.",
+          "opt_out": "Robots.txt rules may not apply to user-initiated actions."
+        }
+      ]
     },
     {
       "slug": "claudebot",
@@ -17,32 +42,32 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "",
-      "days_since_last_change": 24,
+      "days_since_last_change": 25,
       "last_snapshot_date": "2026-11-05",
       "user_agents": [
         {
           "name": "Claude-Agent",
-          "purpose": "Browses the web to complete tasks on behalf of users.",
-          "scope": "Anthropic-hosted browsers used in Claude Duet to complete user tasks.",
+          "purpose": "Browses the web to complete tasks for users.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "ClaudeBot",
-          "purpose": "Collects web content to train and enhance generative AI models.",
-          "scope": "Public web content across websites and subdomains.",
-          "opt_out": "Disallow directive for User-agent ClaudeBot in robots.txt."
+          "purpose": "Collects web content for generative AI model training.",
+          "scope": "Public web content.",
+          "opt_out": "Add Disallow directive in robots.txt."
         },
         {
           "name": "Claude-User",
-          "purpose": "Retrieves web content in response to individual user queries in Claude.",
-          "scope": "Websites accessed through user-initiated requests.",
-          "opt_out": "Disallow directive for User-agent Claude-User in robots.txt."
+          "purpose": "Retrieves web content in response to Claude user queries.",
+          "scope": "Websites accessed through user-directed requests.",
+          "opt_out": "Add Disallow directive in robots.txt."
         },
         {
           "name": "Claude-SearchBot",
-          "purpose": "Analyzes online content to improve search response relevance and accuracy.",
-          "scope": "Online content indexed for search optimization.",
-          "opt_out": "Disallow directive for User-agent Claude-SearchBot in robots.txt."
+          "purpose": "Analyzes online content to enhance search response quality.",
+          "scope": "Web content indexed for search optimization.",
+          "opt_out": "Add Disallow directive in robots.txt."
         }
       ]
     },
@@ -52,74 +77,74 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "http://www.google.com/bot.html",
-      "days_since_last_change": 5,
+      "days_since_last_change": 6,
       "last_snapshot_date": "2026-11-24",
       "user_agents": [
         {
           "name": "Googlebot",
-          "purpose": "Finds information for Google Search indexes, product-specific crawls, and analysis.",
-          "scope": "Affects Google Search, Discover, Google Images, Video mode, and Google News.",
-          "opt_out": "Disallow Googlebot in robots.txt."
+          "purpose": "Finds information for building Google's search indexes and features.",
+          "scope": "Google Search, Discover, Google Images, Video mode, and Google News.",
+          "opt_out": "Disallow directive for Googlebot in robots.txt."
         },
         {
           "name": "Googlebot-Image",
-          "purpose": "Crawls images for Google products and Search features.",
-          "scope": "Affects Google Images, Discover, Video mode, and image features in Search.",
-          "opt_out": "Disallow Googlebot-Image or Googlebot in robots.txt."
+          "purpose": "Crawls images, logos, and favicons for Google products.",
+          "scope": "Google Images, Discover, Video mode, and image-presenting Search features.",
+          "opt_out": "Disallow directive for Googlebot-Image or Googlebot in robots.txt."
         },
         {
           "name": "Googlebot-Video",
-          "purpose": "Crawls videos for Google Search and dependent products.",
-          "scope": "Affects video-related Google Search features and products dependent on videos.",
-          "opt_out": "Disallow Googlebot-Video or Googlebot in robots.txt."
+          "purpose": "Crawls video content for Google Search features.",
+          "scope": "Video-related Google Search features and products dependent on videos.",
+          "opt_out": "Disallow directive for Googlebot-Video or Googlebot in robots.txt."
         },
         {
           "name": "Googlebot-News",
           "purpose": "Crawls content for the Google News product.",
-          "scope": "Affects Google News, news.google.com, and the Google News app.",
-          "opt_out": "Disallow Googlebot-News or Googlebot in robots.txt."
+          "scope": "Google News product, including news.google.com and the Google News app.",
+          "opt_out": "Disallow directive for Googlebot-News or Googlebot in robots.txt."
         },
         {
           "name": "Storebot-Google",
-          "purpose": "Crawls surfaces for Google Shopping.",
-          "scope": "Affects all surfaces of Google Shopping including Search Shopping tab.",
-          "opt_out": "Disallow Storebot-Google in robots.txt."
+          "purpose": "Crawls content for Google Shopping surfaces.",
+          "scope": "All surfaces of Google Shopping and Shopping tab in Google Search.",
+          "opt_out": "Disallow directive for Storebot-Google in robots.txt."
         },
         {
           "name": "Google-InspectionTool",
-          "purpose": "Performs crawls for Search testing tools.",
-          "scope": "Affects Rich Result Test and URL inspection in Search Console.",
-          "opt_out": "Disallow Google-InspectionTool or Googlebot in robots.txt."
+          "purpose": "Runs Search testing tools like Rich Result Test and URL inspection.",
+          "scope": "Search testing tools in Search Console; no effect on Google Search.",
+          "opt_out": "Disallow directive for Google-InspectionTool or Googlebot in robots.txt."
         },
         {
           "name": "GoogleOther",
-          "purpose": "Generic crawler used by product teams for internal research.",
-          "scope": "Fetches publicly accessible content for internal research without affecting specific products.",
-          "opt_out": "Disallow GoogleOther in robots.txt."
+          "purpose": "Fetches publicly accessible content for internal research and development.",
+          "scope": "Publicly accessible site content; does not affect any specific product.",
+          "opt_out": "Disallow directive for GoogleOther in robots.txt."
         },
         {
           "name": "GoogleOther-Image",
-          "purpose": "Fetches publicly accessible image URLs for internal research.",
-          "scope": "Fetches publicly accessible image URLs without affecting specific products.",
-          "opt_out": "Disallow GoogleOther-Image or GoogleOther in robots.txt."
+          "purpose": "Fetches publicly accessible image URLs for research and development.",
+          "scope": "Publicly accessible image URLs; does not affect any specific product.",
+          "opt_out": "Disallow directive for GoogleOther-Image or GoogleOther in robots.txt."
         },
         {
           "name": "GoogleOther-Video",
-          "purpose": "Fetches publicly accessible video URLs for internal research.",
-          "scope": "Fetches publicly accessible video URLs without affecting specific products.",
-          "opt_out": "Disallow GoogleOther-Video or GoogleOther in robots.txt."
+          "purpose": "Fetches publicly accessible video URLs for research and development.",
+          "scope": "Publicly accessible video URLs; does not affect any specific product.",
+          "opt_out": "Disallow directive for GoogleOther-Video or GoogleOther in robots.txt."
         },
         {
           "name": "Google-CloudVertexBot",
-          "purpose": "Crawls requested by site owners for building Vertex AI Agents.",
-          "scope": "Affects crawls requested for Vertex AI Agents with no effect on Search.",
-          "opt_out": "Disallow Google-CloudVertexBot or Googlebot in robots.txt."
+          "purpose": "Executes crawls requested by site owners for building Vertex AI Agents.",
+          "scope": "Vertex AI Agents; no effect on Google Search or other products.",
+          "opt_out": "Disallow directive for Google-CloudVertexBot or Googlebot in robots.txt."
         },
         {
           "name": "Google-Extended",
-          "purpose": "Used in a control capacity to manage crawling preferences.",
-          "scope": "Manages crawl preferences for content crawled by Google user agents.",
-          "opt_out": "Disallow Google-Extended in robots.txt."
+          "purpose": "Controls crawl preferences and effects on crawled content.",
+          "scope": "Used in a control capacity for crawled content.",
+          "opt_out": "Disallow directive for Google-Extended in robots.txt."
         }
       ]
     },
@@ -127,20 +152,20 @@
       "slug": "perplexitybot",
       "display_name": "Perplexity",
       "supports_robots_txt": true,
-      "supports_user_agent_opt_out": true,
+      "supports_user_agent_opt_out": null,
       "policy_url": "",
-      "days_since_last_change": 31,
+      "days_since_last_change": 32,
       "last_snapshot_date": "2026-10-29",
       "user_agents": [
         {
           "name": "PerplexityBot",
-          "purpose": "Collects and indexes web data to deliver search experience",
+          "purpose": "Collects and indexes data from the internet to deliver search experience.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "Perplexity-User",
-          "purpose": "Operates in response to user requests or automatically to collect web data",
+          "purpose": "Collects data and gathers information in response to user requests.",
           "scope": "",
           "opt_out": ""
         }
@@ -152,26 +177,26 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "http://www.apple.com/go/applebot",
-      "days_since_last_change": 85,
+      "days_since_last_change": 86,
       "last_snapshot_date": "2026-09-05",
       "user_agents": [
         {
           "name": "Applebot",
-          "purpose": "Powers search features across Apple products and collects data for AI models.",
-          "scope": "Crawls web content for Apple ecosystem search features including Spotlight, Siri, and Safari.",
-          "opt_out": "Disallow Applebot in robots.txt or use robots meta tags."
+          "purpose": "Powers search in Siri, Spotlight, Safari, and provides AI context and training data.",
+          "scope": "Search web crawling and rendering across the Apple ecosystem.",
+          "opt_out": "Disallow Applebot in robots.txt or use noindex robots meta tags."
         },
         {
           "name": "Applebot-Extended",
-          "purpose": "Allows publishers to control content use for training Apple foundation models.",
-          "scope": "Does not crawl webpages; controls training use of data crawled by Applebot.",
-          "opt_out": "Disallow Applebot-Extended in the robots.txt file."
+          "purpose": "Controls content usage for training Apple generative AI foundation models.",
+          "scope": "Does not crawl; controls training usage of data crawled by Applebot.",
+          "opt_out": "Disallow Applebot-Extended in robots.txt."
         },
         {
           "name": "iTMS",
           "purpose": "Crawls URLs associated with registered content on Apple Podcasts.",
           "scope": "Only crawls URLs associated with registered content on Apple Podcasts.",
-          "opt_out": "Not supported; iTMS does not follow robots.txt."
+          "opt_out": "Does not follow robots.txt."
         }
       ]
     },
@@ -181,57 +206,50 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "https://developers.facebook.com/documentation/sharing/llms.txt",
-      "days_since_last_change": 41,
+      "days_since_last_change": 42,
       "last_snapshot_date": "2026-10-19",
       "user_agents": [
         {
           "name": "FacebookExternalHit",
-          "purpose": "Crawl app or website content shared on Meta's family of apps.",
-          "scope": "Gathers, caches, and displays information about shared links like titles and images.",
-          "opt_out": "Disallow in robots.txt; might bypass for security or integrity checks."
+          "purpose": "Crawls content of apps or websites shared on Meta apps.",
+          "scope": "Content of an app or website shared on Facebook, Instagram, or Messenger.",
+          "opt_out": "Might bypass robots.txt when performing security or integrity checks."
         },
         {
           "name": "Meta-WebIndexer",
           "purpose": "Navigates the web to improve Meta AI search result quality.",
-          "scope": "Analyzes online content to enhance relevance, accuracy, and citations in Meta AI.",
-          "opt_out": "Configured via robots.txt disallow directives."
+          "scope": "Online content analyzed to enhance relevance and accuracy of Meta AI.",
+          "opt_out": "Add a disallow for the crawler to robots.txt."
         },
         {
           "name": "Meta-ExternalAds",
-          "purpose": "Crawls web for improving advertising and business-related products and services.",
-          "scope": "Crawls the web for advertising and business-related products and services.",
-          "opt_out": "Add a disallow directive for meta-externalads in robots.txt."
+          "purpose": "Crawls web content to improve advertising and business-related products.",
+          "scope": "Web content for advertising and other business-related products and services.",
+          "opt_out": "Add a disallow for meta-externalads to robots.txt."
         },
         {
           "name": "Meta-ExternalAgent",
-          "purpose": "Crawls web for training foundation AI models or improving products.",
-          "scope": "Training foundation AI models or improving products by indexing content directly.",
-          "opt_out": "Add a disallow directive for meta-externalagent in robots.txt."
+          "purpose": "Crawls the web for training foundation AI models and improving products.",
+          "scope": "Web content used for training foundation AI models or indexing content directly.",
+          "opt_out": "Add a disallow for meta-externalagent to robots.txt."
         },
         {
           "name": "Meta-ExternalFetcher",
           "purpose": "Fetches individual links at user request and evaluates agentic AI capabilities.",
-          "scope": "Fetches user-requested links and helps AI navigate websites to complete tasks.",
-          "opt_out": "May bypass robots.txt rules because it performs user-requested fetches."
+          "scope": "Individual links requested by users to help AI navigate websites.",
+          "opt_out": "May bypass robots.txt because it performs user-requested fetches."
         }
       ]
     },
     {
       "slug": "microsoft-bot-docs",
       "display_name": "Microsoft",
-      "supports_robots_txt": true,
-      "supports_user_agent_opt_out": true,
+      "supports_robots_txt": null,
+      "supports_user_agent_opt_out": null,
       "policy_url": "",
-      "days_since_last_change": 224,
+      "days_since_last_change": 225,
       "last_snapshot_date": "2026-04-19",
-      "user_agents": [
-        {
-          "name": "bingbot",
-          "purpose": "Crawls web pages to build index for Bing search and AI experiences.",
-          "scope": "Publicly accessible web content across the internet.",
-          "opt_out": "Disallow in robots.txt for User-agent bingbot."
-        }
-      ]
+      "user_agents": []
     },
     {
       "slug": "amazonbot",
@@ -239,26 +257,26 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "",
-      "days_since_last_change": 9,
+      "days_since_last_change": 10,
       "last_snapshot_date": "2026-11-20",
       "user_agents": [
         {
           "name": "Amazonbot",
-          "purpose": "Used to improve products and services and train Amazon AI models.",
-          "scope": "Web content crawled to improve services and train AI models.",
-          "opt_out": "Robots.txt directives or page-level robots meta tags."
+          "purpose": "Improves Amazon products and services and may train Amazon AI models.",
+          "scope": "Host-level web content.",
+          "opt_out": "Robots.txt disallow directives or page-level robots meta tags."
         },
         {
           "name": "Amzn-SearchBot",
-          "purpose": "Used to improve search experiences in Amazon products and services.",
-          "scope": "Content eligible for search experiences like Alexa; does not train generative AI.",
+          "purpose": "Improves search experiences in Amazon products and services like Alexa.",
+          "scope": "Search experiences; does not crawl for generative AI model training.",
           "opt_out": "Robots.txt directives or page-level robots meta tags."
         },
         {
           "name": "Amzn-User",
-          "purpose": "Supports user actions such as responding to Alexa queries with live info.",
-          "scope": "Live information fetched on the user's behalf; does not train generative AI.",
-          "opt_out": "May not follow all robots.txt directives because actions are user-initiated."
+          "purpose": "Supports user actions by fetching live web information on user's behalf.",
+          "scope": "Live web fetch for user actions; excludes generative AI model training.",
+          "opt_out": "May not follow all robots.txt directives as actions are user-initiated."
         }
       ]
     },
@@ -268,14 +286,14 @@
       "supports_robots_txt": true,
       "supports_user_agent_opt_out": true,
       "policy_url": "https://commoncrawl.org/faq/",
-      "days_since_last_change": 33,
+      "days_since_last_change": 34,
       "last_snapshot_date": "2026-10-27",
       "user_agents": [
         {
           "name": "CCBot",
-          "purpose": "Crawls web pages to provide an open dataset for research and analysis.",
-          "scope": "Randomly selected subset of the public web for research and analysis.",
-          "opt_out": "Disallow CCBot in robots.txt or request addition to the opt-out registry."
+          "purpose": "Web crawler collecting an open copy of the internet for research and analysis.",
+          "scope": "Samples and archives a randomly selected subset of the internet.",
+          "opt_out": "Add Disallow: / for User-agent CCBot in robots.txt or use opt-out registry."
         }
       ]
     },
@@ -285,7 +303,7 @@
       "supports_robots_txt": null,
       "supports_user_agent_opt_out": null,
       "policy_url": "",
-      "days_since_last_change": 29,
+      "days_since_last_change": 30,
       "last_snapshot_date": "2026-10-31",
       "user_agents": []
     },
@@ -295,12 +313,12 @@
       "supports_robots_txt": false,
       "supports_user_agent_opt_out": null,
       "policy_url": "",
-      "days_since_last_change": 6,
+      "days_since_last_change": 7,
       "last_snapshot_date": "2026-11-23",
       "user_agents": [
         {
           "name": "Google-CWS",
-          "purpose": "Requests URLs developers provide in metadata of Chrome extensions and themes.",
+          "purpose": "Requests URLs developers provide in Chrome extension and theme metadata.",
           "scope": "",
           "opt_out": ""
         },
@@ -312,13 +330,13 @@
         },
         {
           "name": "Google-GeminiNotebook",
-          "purpose": "Requests individual URLs users provided as sources for Gemini Notebook projects.",
+          "purpose": "Requests individual URLs Gemini Notebook users provide as sources.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "Google-NotebookLM",
-          "purpose": "Former agent requesting URLs provided by users as sources for projects.",
+          "purpose": "Former agent that requested URLs Gemini Notebook users provided as sources.",
           "scope": "",
           "opt_out": ""
         },
@@ -330,25 +348,25 @@
         },
         {
           "name": "AppEngine-Google",
-          "purpose": "Requests initiated by Google App Engine applications using the URL Fetch service.",
+          "purpose": "Initiates requests from applications hosted on Google App Engine.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "Google-Apps-Script",
-          "purpose": "Fetches external URLs and APIs for user-created scripts using UrlFetchApp.",
+          "purpose": "Fetches external URLs and APIs on behalf of user-created scripts.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "Google-Cloud-Tasks",
-          "purpose": "Dispatches asynchronous HTTP requests and scheduled webhooks to configured target endpoints.",
+          "purpose": "Dispatches asynchronous HTTP requests and scheduled webhooks to target endpoints.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "GoogleImageProxy",
-          "purpose": "Fetches external images embedded in emails and documents when a user opens them.",
+          "purpose": "Fetches external images embedded in emails and documents when users open them.",
           "scope": "",
           "opt_out": ""
         },
@@ -360,13 +378,13 @@
         },
         {
           "name": "Google-Pinpoint",
-          "purpose": "Requests individual URLs specified by users as sources for document collections.",
+          "purpose": "Requests individual URLs specified by Pinpoint users as collection sources.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "GoogleProducer",
-          "purpose": "Fetches and processes feeds explicitly supplied by publishers for Google News.",
+          "purpose": "Fetches and processes publisher-supplied feeds for Google News landing pages.",
           "scope": "",
           "opt_out": ""
         },
@@ -378,7 +396,7 @@
         },
         {
           "name": "google-speakr",
-          "purpose": "Deprecated agent that fetched and read out web pages using text-to-speech.",
+          "purpose": "Deprecated former agent used to fetch and read out web pages.",
           "scope": "",
           "opt_out": ""
         },
@@ -390,13 +408,13 @@
         },
         {
           "name": "Google Web Preview",
-          "purpose": "Fetches web pages to generate link preview thumbnails in Google products.",
+          "purpose": "Fetches web pages on demand to generate link preview thumbnails.",
           "scope": "",
           "opt_out": ""
         },
         {
           "name": "Chrome-Lighthouse",
-          "purpose": "Fetches web pages and subresources for PageSpeed Insights performance audits.",
+          "purpose": "Fetches web pages and subresources when running PageSpeed Insights performance audits.",
           "scope": "",
           "opt_out": ""
         }
@@ -408,307 +426,307 @@
       "supports_robots_txt": null,
       "supports_user_agent_opt_out": null,
       "policy_url": "",
-      "days_since_last_change": 17,
+      "days_since_last_change": 18,
       "last_snapshot_date": "2026-11-12",
       "user_agents": [
         {
           "name": "AGI Agent",
-          "purpose": "Navigates websites to complete user-directed tasks and online purchases.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Navigates websites to complete user-directed tasks like online purchases.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "AmazonBuyForMe",
-          "purpose": "Visits product pages and e-commerce websites to gather product info.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Gathers product info on e-commerce sites for Amazon Buy For Me service.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "CartAI Agentic Commerce",
           "purpose": "Accesses online stores to support user-directed shopping and checkout workflows.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "ChatGPT Agent",
           "purpose": "Navigates and interacts with websites to complete multi-step tasks for users.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Claude-Agent",
           "purpose": "Navigates websites and completes multi-step tasks on behalf of users.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "CledaraBot",
           "purpose": "Visits SaaS providers to complete customer-approved administrative tasks.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Dot",
           "purpose": "Researches websites and carries out ongoing tasks for users.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Google-Agent",
           "purpose": "Navigates the web and performs actions upon user request.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "GoogleAgent-Mariner",
           "purpose": "Navigates and interacts with websites to complete multi-step tasks for users.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Grok Bot",
-          "purpose": "Completes multi-step tasks across apps via browser, filesystem, and terminal.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Completes multi-step tasks across apps and websites for users.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "HarkBot",
-          "purpose": "Visits web pages for Hark users during research, form-filling, and account actions.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Visits web pages to carry out research, form-filling, and account actions.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Instinct",
-          "purpose": "Completes everyday tasks such as ordering groceries, booking travel, and appointments.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Completes everyday tasks such as ordering groceries and booking travel.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Kimi-Agent",
-          "purpose": "Browses websites while carrying out user-directed research and tasks.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Browses websites while carrying out user-directed research and other tasks.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Manus-User",
           "purpose": "Autonomously navigates websites, interprets content, and carries out tasks.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "MiniMaxAgent",
           "purpose": "Browses and uses online information to complete complex user-directed tasks.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Muse",
-          "purpose": "Uses web browser and connected apps to complete multi-step tasks.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Completes multi-step tasks such as form filling and booking travel.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "NovaAct",
           "purpose": "Navigates websites and completes multi-step tasks on behalf of users.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Payhawk Invoice Fetching Agent",
-          "purpose": "Retrieves invoices from supplier websites and attaches them to expense records.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Retrieves invoices from supplier websites for users.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "TwinAgent",
-          "purpose": "Performs tasks via API integration and browser automation control.",
-          "scope": "Uses an actual web browser to autonomously complete complex tasks on behalf of a human user",
+          "purpose": "Performs tasks via APIs and browser automation.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "AI2Bot-DeepResearchEval",
-          "purpose": "Retrieves resources to evaluate deep-research queries for Ai2 open-source models.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves resources to evaluate deep-research queries by Ai2 models.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "amazon-QBusiness",
           "purpose": "Fetches and indexes web content for Amazon Q Business applications.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Amzn-User",
-          "purpose": "Fetches web content to answer queries via Alexa and Amazon AI services.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches web content to answer user queries through Alexa and Amazon services.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "bigsur.ai",
-          "purpose": "Fetches website content to enable AI-powered agents and marketing solutions.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches website content to enable AI-powered web agents and sales assistants.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "ChatGPT-User",
           "purpose": "Visits websites when ChatGPT users request information to include links.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Claude-User",
-          "purpose": "Fetches website content in response to prompts to include in Claude answers.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Dispatched to fetch content for Claude AI assistant answers.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Diffbot-User",
           "purpose": "Fetches URLs on behalf of users interacting with Diffbot software.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "DuckAssistBot",
           "purpose": "Scans websites to collect content for DuckDuckGo AI-assisted answers.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "ElevenlabsBot",
-          "purpose": "Fetches pages added to or refreshed in ElevenLabs agents knowledge bases.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches pages added to ElevenLabs agents knowledge bases.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "ExaUser",
-          "purpose": "Retrieves live website content requested by users or Exa API apps.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves live website content on demand for users or Exa API apps.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "GeistHaus-PageFetcher",
-          "purpose": "Fetches web pages for AI systems supporting therapy and psychological assessment.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches web pages for AI therapy and assessment systems.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Gemini-Deep-Research",
-          "purpose": "Collects and scans resources used in Google Gemini Deep Research feature.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Collects and scans resources for Google Gemini Deep Research feature.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Google-GeminiNotebook",
-          "purpose": "Fetches user-added source URLs in Gemini Notebook for analysis and summarization.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches source URLs added to Gemini Notebook to analyze and summarize.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Google-NotebookLM",
-          "purpose": "Retrieves source URLs that users add to their notebooks.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves source URLs added by users to their notebooks.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "GoogleAgent-URLContext",
-          "purpose": "Retrieves web content on behalf of Gemini API users providing URLs.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves web content for Gemini API users providing URL context.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Haiku-SearchBot",
-          "purpose": "Retrieves webpages in response to requests through Haiku legal AI services.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves webpages in response to user requests in Haiku legal AI.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "kagi-fetcher",
           "purpose": "Fetches web content to answer user queries through Kagi AI tools.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Kimi-User",
           "purpose": "Fetches web content on behalf of users interacting with Kimi.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "KlaviyoAIBot",
-          "purpose": "Fetches pages from connected domains to power Kai Customer Agent feature.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches public pages from connected domains to power Kai Customer Agent.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Liner-User",
-          "purpose": "Fetches web content for Liner to answer user questions with citations.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches web content to answer user questions with cited information.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "LinerBot",
-          "purpose": "Gathers information from academic sources and websites for source-cited answers.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Gathers information from academic sources and websites for source citations.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "meta-externalfetcher",
-          "purpose": "Performs user-initiated fetches of individual links from AI assistant functions.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Performs user-initiated fetches of individual links from Meta AI assistant.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "MistralAI-User",
-          "purpose": "Performs web browsing and data gathering tasks for users in Le Chat.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Performs web browsing and data gathering tasks for Le Chat users.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Perplexity-User",
-          "purpose": "Retrieves webpages in response to user requests to answer questions.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves webpages on user request so Perplexity can answer questions.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "PhindBot",
-          "purpose": "Retrieves web pages to support Phind developer-focused search and answer engine.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Retrieves web pages to support Phind's search and answer engine.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Poggio-Citations",
-          "purpose": "Crawls web content to support AI sales enablement tools.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Crawls web pages for AI sales enablement tools and tailored narratives.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "QualifiedBot",
           "purpose": "Analyzes customer websites to provide context for AI-powered chatbots.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "Shap-User",
-          "purpose": "Accesses web content on behalf of users of Parallel Web Systems products.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Accesses web content for user-initiated requests in Parallel Web Systems products.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "TongyiBot",
-          "purpose": "Fetches web content for Tongyi Qianwen assistant and Qwen-generated answers.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches web content for Tongyi Qianwen assistant and Qwen answers.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "UseAI",
-          "purpose": "Crawls web content for user chat, web research, and tasks.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Performs web crawling and research for the Use AI workspace platform.",
+          "scope": "",
           "opt_out": ""
         },
         {
           "name": "YiyanBot",
-          "purpose": "Fetches web content for the yiyan.baidu.com assistant and ERNIE-generated answers.",
-          "scope": "Fetches website content in response to a user prompt, to include in an AI-generated answer",
+          "purpose": "Fetches web content for Baidu yiyan assistant and ERNIE answers.",
+          "scope": "",
           "opt_out": ""
         }
       ]
@@ -719,17 +737,17 @@
       "supports_robots_txt": null,
       "supports_user_agent_opt_out": null,
       "policy_url": "",
-      "days_since_last_change": 91,
+      "days_since_last_change": 92,
       "last_snapshot_date": "2026-08-30",
       "user_agents": []
     },
     {
       "slug": "rsl-standard",
       "display_name": "Really Simple Licensing",
-      "supports_robots_txt": true,
+      "supports_robots_txt": null,
       "supports_user_agent_opt_out": null,
-      "policy_url": "https://rslstandard.org/rsl",
-      "days_since_last_change": 29,
+      "policy_url": "",
+      "days_since_last_change": 30,
       "last_snapshot_date": "2026-10-31",
       "user_agents": []
     },
@@ -739,7 +757,7 @@
       "supports_robots_txt": null,
       "supports_user_agent_opt_out": null,
       "policy_url": "https://www.cloudflare.com/privacypolicy/",
-      "days_since_last_change": 4,
+      "days_since_last_change": 5,
       "last_snapshot_date": "2026-11-25",
       "user_agents": []
     }

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "cf-changelog-ai-gateway--b3b64e736dc7474d",
+  "source": "cf-changelog-ai-gateway",
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+  "supporting_urls": [],
+  "published_at": "2026-11-30T00:00:00Z",
+  "detected_at": "2026-11-30T20:51:57.828272Z",
+  "content_path": "content/evidence/cf-changelog-ai-gateway/cf-changelog-ai-gateway--b3b64e736dc7474d.json",
+  "content_hash": "sha256:b27dae3e971a8b4906d47331520d10b8da6eb8daa1d2749c4c8a39569f604419",
+  "external_id": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "AI Gateway - Send up to 10 custom metadata entries per request",
+  "content": "<p>AI Gateway now saves up to 10 <a href=\"https://developers.cloudflare.com/ai-gateway/observability/custom-metadata/\">custom metadata</a> entries per request, up from five. You can use the extra entries in log filtering, spend limits and dynamic routing conditions.</p>\n<p>Metadata that AI Gateway adds, such as the Access user ID <a href=\"https://developers.cloudflare.com/ai-gateway/observability/custom-metadata/#reserved-metadata\"><code>cf.user_id</code></a>, no longer counts toward the limit and no longer replaces your last entry.</p>\n<p>Custom metadata can be up to 12,288 bytes (12 KB) per request. If it is larger, AI Gateway removes entries from the end until the rest fit.</p>\n<figure class=\"nb-code-figure\"><pre class=\"astro-code astro-code-themes github-light github-dark nb-shiki-c6xiwz\" tabindex=\"0\"><code><span class=\"line\"><span class=\"nb-shiki-1t8gfj\">--header</span><span class=\"nb-shiki-mdbnqw\"> 'cf-aig-metadata: {\"team\": \"AI\", \"user\": 12345, \"project\": \"chat\", \"cost_center\": \"cc-42\", \"env\": \"prod\", \"region\": \"us\", \"tier\": \"pro\"}'</span></span></code></pre></figure>\n<p>For details, refer to <a href=\"https://developers.cloudflare.com/ai-gateway/observability/custom-metadata/\">Custom metadata</a>.</p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--48086d1a9f9b0881",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2127355034723647821",
+  "supporting_urls": [
+    "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-conde-nast-meta"
+  ],
+  "published_at": "2026-11-30T10:52:19Z",
+  "detected_at": "2026-11-30T20:51:57.828272Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--48086d1a9f9b0881.json",
+  "content_hash": "sha256:f5e7a0f871877f9292eaa137db0a4bb9e46c795c6bb38804a9e60fb2bdf3a07d",
+  "external_id": "2127355034723647821",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Condé Nast signs multi-year AI licensing deal with Meta",
+  "content": "X author: @pressgazette\n\nCondé Nast has signed a multi-year AI licensing deal with Meta. The deal was disclosed by ex-CEO Roger Lynch at an internal meeting.\n\nLinked sources:\n- https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-conde-nast-meta",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2127355034723647821",
+    "linked_urls": [
+      "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-conde-nast-meta"
+    ],
+    "provider_citations": [],
+    "front": "rights-markets",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the previously seen items mention Condé Nast's multi-year AI licensing deal with Meta."
+    },
+    "linked_articles": [
+      {
+        "url": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-conde-nast-meta",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-conde-nast-meta'\nFor more information check: https://devel"
+      }
+    ]
+  }
+}

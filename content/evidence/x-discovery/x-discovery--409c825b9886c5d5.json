@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--409c825b9886c5d5",
+  "source": "x-discovery",
+  "source_url": "https://x.com/CsIR_papers/status/2127498164290613372",
+  "supporting_urls": [
+    "https://arxiv.org/abs/2611.36714"
+  ],
+  "published_at": "2026-11-30T20:21:04Z",
+  "detected_at": "2026-11-30T20:51:57.828272Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--409c825b9886c5d5.json",
+  "content_hash": "sha256:1472f04fd376eae94c9fccd99507c181a4e36f4d54b41b7dfa187ab79226c733",
+  "external_id": "2127498164290613372",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "New paper on AI crawler access in robots.txt for AEO and GEO",
+  "content": "X author: @CsIR_papers\n\nResearchers Soroush Mehri, Mojtaba Ebadi, Maziar Gomrokchi and Mehrdad Mehrbod published a paper analyzing how startup websites treat AI search and training crawlers in their robots.txt files.\n\nLinked sources:\n- https://arxiv.org/abs/2611.36714",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "CsIR_papers",
+    "post_url": "https://x.com/CsIR_papers/status/2127498164290613372",
+    "linked_urls": [
+      "https://arxiv.org/abs/2611.36714"
+    ],
+    "provider_citations": [],
+    "front": "access-discovery",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the previously seen items cover this research paper analyzing startup robots.txt configurations for AI search and training crawlers."
+    },
+    "linked_articles": [
+      {
+        "url": "https://arxiv.org/abs/2611.36714",
+        "error": "ValueError: no article body in static HTML (28 chars)"
+      }
+    ]
+  }
+}

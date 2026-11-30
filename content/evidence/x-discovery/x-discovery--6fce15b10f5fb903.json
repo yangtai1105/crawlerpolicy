@@ -1,0 +1,52 @@
+{
+  "evidence_id": "x-discovery--6fce15b10f5fb903",
+  "source": "x-discovery",
+  "source_url": "https://x.com/Digiday/status/2127394901675348214",
+  "supporting_urls": [
+    "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/"
+  ],
+  "published_at": "2026-11-30T13:30:44Z",
+  "detected_at": "2026-11-30T20:51:57.828272Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--6fce15b10f5fb903.json",
+  "content_hash": "sha256:7a827530e97bed4db8856118478b4e9a944f545c2b3aa51c5291f791661b98b1",
+  "external_id": "2127394901675348214",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Guide to Google’s publisher AI licensing programs",
+  "content": "X author: @Digiday\n\nDigiday published a guide detailing Google’s expanding lineup of AI licensing programs for publishers, including payment structures and eligibility.\n\nLinked sources:\n- https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "Digiday",
+    "post_url": "https://x.com/Digiday/status/2127394901675348214",
+    "linked_urls": [
+      "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/"
+    ],
+    "provider_citations": [],
+    "front": "rights-markets",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the previously seen items cover Google's publisher AI licensing programs, payment models, or eligibility guidelines."
+    },
+    "linked_articles": [
+      {
+        "url": "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/",
+        "final_url": "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/",
+        "method": "readability",
+        "chars": 6120,
+        "sha256": "db65eea5b8bffda77396559200fb63df1ece274dc38fb737ebeec74a9990037e",
+        "saved_copy": "https://github.com/yangtai1105/crawlerpolicy-archive/blob/main/articles/2026-11-30/x-discovery--6fce15b10f5fb903-1.md"
+      }
+    ],
+    "fact_coverage": {
+      "figures_in_source": 10,
+      "figures_kept": 9,
+      "missing": [
+        "90%"
+      ]
+    }
+  }
+}
