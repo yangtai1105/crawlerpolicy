@@ -1,0 +1,21 @@
+{
+  "subject_kind": "front",
+  "subject_slug": "agents-identity",
+  "stance": "Agent identity is splitting into two competing architectures: platform-managed mediation that creates programmatic search interfaces and bypasses traditional crawl controls, versus an increasingly contested and legally encumbered standards track attempting cryptographic and anonymous attestation.",
+  "adoption_shape": "Cloudflare is aggressively shipping implementations across both fronts—hardening reference libraries for IETF Web Bot Auth specifications while deploying its own `.well-known/search` discovery mechanism—whereas Google has opted to entrench bilateral exceptions by formalizing six user-triggered fetchers that systematically bypass robots.txt.",
+  "new_entrants": "Cloudflare has moved into agent discovery and direct search routing with Search for Agents, seeking to control how visiting crawlers discover, query, and consume raw Markdown content at the domain edge.",
+  "watch_for": "Whether the mounting accumulation of IPR disclosures against the IETF Web Bot Auth Working Group's anonymous collection attestation draft stalls its standardization process or prompts alternative, royalty-free proposals.",
+  "built_from": [
+    "google-user-triggered-fetchers-google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl",
+    "ietf-webbotauth-wg-second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra",
+    "cf-changelog-ai-search-cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+    "ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+    "nist-caisi-nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u"
+  ],
+  "development_count": 8,
+  "generated_at": "2026-12-01T04:31:07.262294Z",
+  "merged_at": null
+}

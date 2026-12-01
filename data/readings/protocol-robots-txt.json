@@ -1,0 +1,14 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "robots-txt",
+  "stance": "Google is formalizing a structural carve-out from robots.txt by categorizing developer- and user-initiated infrastructure workflows as categorically exempt from the standard's crawl rules.",
+  "adoption_shape": "Google unilaterally codified exemptions across six of its utility and cloud services, reinforcing a operational divide between autonomous web crawlers that heed robots.txt and on-demand cloud platforms that disregard it.",
+  "new_entrants": "Google App Engine, Google Apps Script, Google Cloud Tasks, Google Image Proxy, Google Web Preview, and PageSpeed Insights were formally registered to control the visibility of their User-Agent strings and channel site owner disputes into Cloud abuse reporting workflows rather than robots.txt files.",
+  "watch_for": "The documentation or omission of additional Google developer and cloud runtime services under this robots.txt bypass classification.",
+  "built_from": [
+    "google-user-triggered-fetchers-google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl"
+  ],
+  "development_count": 1,
+  "generated_at": "2026-12-01T04:31:07.262294Z",
+  "merged_at": null
+}

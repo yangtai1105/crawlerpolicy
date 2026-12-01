@@ -1,0 +1,15 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "web-bot-auth",
+  "stance": "Web Bot Auth is presently bogged down in foundational cryptographic and serialization interoperability fixes rather than achieving production maturity across independent systems.",
+  "adoption_shape": "Movement is confined entirely to Cloudflare maintaining its reference implementation, demonstrating that protocol stabilization is still centralized in a single vendor attempting to reconcile specifications with standard runtimes like Node.js.",
+  "new_entrants": "No new corporate or crawler entrants have stepped in, leaving Cloudflare alone in attempting to assert control over RFC 9864 key identifier adoption and RFC 9421 signature base normalization.",
+  "watch_for": "The presence or absence of verifiers and signers outside of Cloudflare's reference library adopting the draft-01 RFC 9421 dictionary member vectors and RFC 9864 Ed25519 identifiers.",
+  "built_from": [
+    "web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+  ],
+  "development_count": 2,
+  "generated_at": "2026-12-01T04:31:07.262294Z",
+  "merged_at": null
+}

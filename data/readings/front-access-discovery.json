@@ -1,0 +1,17 @@
+{
+  "subject_kind": "front",
+  "subject_slug": "access-discovery",
+  "stance": "Access and discovery mechanisms are splitting between infrastructure-level routing endpoints that bypass traditional scraping and formal cryptographic standards governing anonymous crawling.",
+  "adoption_shape": "Platform gatekeepers are setting their own operational terms—Google by formalizing six user-triggered fetchers that bypass robots.txt and Cloudflare by standing up direct discovery endpoints and implementing RFC 9421 test vectors—while multi-stakeholder consensus lags inside the IETF's expanding draft process.",
+  "new_entrants": "Cloudflare has entered the direct discovery tier with Search for Agents, seeking to control how visiting automated crawlers retrieve raw Markdown by provisioning standardized endpoints at `/.well-known/search`.",
+  "watch_for": "The presence or absence of third-party platform implementations resolving the RFC 9421 dictionary serialization discrepancy and aligning with revision -03 of the IETF anonymous collection draft.",
+  "built_from": [
+    "google-user-triggered-fetchers-google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl",
+    "cf-changelog-ai-search-cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+    "ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+  ],
+  "development_count": 4,
+  "generated_at": "2026-12-01T04:31:07.262294Z",
+  "merged_at": null
+}
