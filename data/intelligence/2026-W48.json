@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "week": "2026-W48",
+  "generated_at": "2026-12-01T03:33:13.874112Z",
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-29",
+  "health_status": "healthy",
+  "coverage": {
+    "configured": 52,
+    "completed": 52,
+    "fetched": 52,
+    "analyzed": 52,
+    "published": 52,
+    "failed": 0,
+    "required_failed": 0
+  },
+  "thesis": "Web infrastructure and standards bodies are tightening cryptographic bot verification, anonymous collection attestation, and machine-readable discovery protocols to manage automated agent traffic.",
+  "executive_shifts": [
+    {
+      "headline": "Cloudflare Hardens Web Bot Auth Reference Implementations Against Parsing and Runtime Discrepancies",
+      "summary": "Cloudflare updated its Rust and TypeScript Web Bot Auth libraries to enforce RFC 9110 empty-host checks on Signature-Agent URIs, preventing silent coercion of malformed URIs. The repositories also added RFC 9421 test vectors to prevent false-positive denials from dictionary header serialization bugs and added support for the RFC 9864 'Ed25519' JWK algorithm identifier to maintain compatibility with Node.js crypto outputs.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u",
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+      ]
+    },
+    {
+      "headline": "IETF Advances Anonymous Crawler Attestation Draft Amid Growing IPR Disclosures",
+      "summary": "The IETF Web Bot Auth Working Group published revision -03 of its 'Attested Conduct for Anonymous Web Data Collection' draft, expanding the specification to 16 pages to outline tiered behavioral frameworks for crawlers operating without disclosing identity. Following a second IPR disclosure on revision -02, the updated revision -03 now reflects three associated IPR disclosures, which may affect open-source and cross-industry tooling depending on licensing terms.",
+      "evidence_event_ids": [
+        "ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+        "second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra"
+      ]
+    },
+    {
+      "headline": "Cloudflare and Google Formalize Agent Content Discovery and Fetcher Accountability",
+      "summary": "Cloudflare launched Search for Agents, automatically indexing site content and exposing a `/.well-known/search` endpoint that returns raw Markdown to reduce resource-intensive scraping. Separately, Google documented exact User-Agent strings, runtime behaviors, and abuse-reporting workflows for six user-triggered fetchers—such as Google App Engine and Google Apps Script—that generally bypass robots.txt rules.",
+      "evidence_event_ids": [
+        "cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+        "google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl"
+      ]
+    },
+    {
+      "headline": "NIST CAISSI Solicits Public Comment on Super-Intelligence Uplift Evaluation",
+      "summary": "NIST's Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) issued draft publication NIST SP 2400-801, 'Practices for Evaluating SI-Driven Uplift.' Open for comment through February 22, 2027, the voluntary guidelines aim to establish evaluation methods and benchmarks for measuring dual-use capabilities and risks in advanced AI systems.",
+      "evidence_event_ids": [
+        "nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva"
+      ]
+    }
+  ],
+  "material_developments": [
+    {
+      "track": "policy-regulation",
+      "material_change": true,
+      "event_ids": [
+        "nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva"
+      ],
+      "summary": "1 verified material development."
+    },
+    {
+      "track": "litigation-legal",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "search-discovery",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis"
+      ],
+      "summary": "1 verified material development."
+    },
+    {
+      "track": "access-controls",
+      "material_change": true,
+      "event_ids": [
+        "google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl",
+        "ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+        "cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+      ],
+      "summary": "3 verified material developments."
+    },
+    {
+      "track": "platform-ecosystem",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+        "google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl",
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u",
+        "cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+      ],
+      "summary": "4 verified material developments."
+    },
+    {
+      "track": "identity-authorization",
+      "material_change": true,
+      "event_ids": [
+        "ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u"
+      ],
+      "summary": "3 verified material developments."
+    },
+    {
+      "track": "licensing-monetization",
+      "material_change": true,
+      "event_ids": [
+        "second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra"
+      ],
+      "summary": "1 verified material development."
+    },
+    {
+      "track": "standards-protocols",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+        "nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva",
+        "ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u",
+        "cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial",
+        "second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra"
+      ],
+      "summary": "7 verified material developments."
+    },
+    {
+      "track": "asset-rights",
+      "material_change": true,
+      "event_ids": [
+        "second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra"
+      ],
+      "summary": "1 verified material development."
+    },
+    {
+      "track": "measurement-economics",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    }
+  ],
+  "intelligence_read": "Activity this week centers on formalizing how automated crawlers and AI agents authenticate, discover content, and undergo evaluation. Cloudflare hardened its Web Bot Auth reference implementations—enforcing strict RFC 9110 URI parsing, resolving RFC 9421 header serialization discrepancies, and supporting RFC 9864 Ed25519 JWK identifiers—while also launching a `/.well-known/search` endpoint that serves raw Markdown to visiting agents. Concurrently, the IETF Web Bot Auth Working Group advanced its anonymous collection attestation draft to revision -03 amid rising intellectual property disclosures, Google expanded documentation and abuse-reporting workflows for user-triggered fetchers that bypass robots.txt, and NIST CAISSI opened public comments on evaluating super-intelligence-driven uplift.",
+  "trend_deltas": [],
+  "actor_moves": [
+    {
+      "actor": "Cloudflare",
+      "direction": "As automated agents increasingly browse the live web, standardizing discovery endpoints like `/.well-known/search` and returning token-efficient Markdown provides an alternative to traditional, resource-intensive web scraping.",
+      "evidence_event_ids": [
+        "cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis",
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u",
+        "cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+      ]
+    },
+    {
+      "actor": "Google",
+      "direction": "User-triggered fetchers bypass robots.txt exclusions by design. Documenting exact User-Agent patterns and script identifiers allows site operators to track specific tenant origins and submit actionable abuse reports against offending Google Cloud projects.",
+      "evidence_event_ids": [
+        "google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl"
+      ]
+    },
+    {
+      "actor": "National Institute of Standards and Technology",
+      "direction": "As voluntary government standards increasingly define baseline compliance and national security screening criteria for frontier AI models, NIST SP 2400-801 will set the terms for how dual-use capabilities and risks are measured.",
+      "evidence_event_ids": [
+        "nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva"
+      ]
+    },
+    {
+      "actor": "NIST CAISSI",
+      "direction": "As voluntary government standards increasingly define baseline compliance and national security screening criteria for frontier AI models, NIST SP 2400-801 will set the terms for how dual-use capabilities and risks are measured.",
+      "evidence_event_ids": [
+        "nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva"
+      ]
+    },
+    {
+      "actor": "IETF Web Bot Auth Working Group",
+      "direction": "Balancing automated data collection with site protection often forces an unpalatable choice between invasive crawler tracking and blunt IP blocking; standardized attestation tiers offer a structured path for compliant anonymous collection.",
+      "evidence_event_ids": [
+        "ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+        "second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra"
+      ]
+    },
+    {
+      "actor": "IETF",
+      "direction": "Edge authentication protocols fail securely only when signing and verifying libraries share identical parsing semantics; permitting edge parsers to guess or normalize malformed identity URIs creates semantic ambiguities and potential spoofing vectors.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "question": "What primary evidence would make Litigation & Legal materially change?",
+      "tracks": [
+        "litigation-legal"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Measurement & Economics materially change?",
+      "tracks": [
+        "measurement-economics"
+      ]
+    }
+  ],
+  "source_ledger": [
+    {
+      "source": "cf-changelog-ai-search",
+      "tier": "primary",
+      "event_ids": [
+        "cloudflare-launches-search-for-agents-with-automated-indexing-and-well-known-dis"
+      ],
+      "latest_event_date": "2026-11-25T00:00:00Z"
+    },
+    {
+      "source": "google-user-triggered-fetchers",
+      "tier": "primary",
+      "event_ids": [
+        "google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl"
+      ],
+      "latest_event_date": "2026-11-23T19:53:27.881652Z"
+    },
+    {
+      "source": "nist-caisi",
+      "tier": "primary",
+      "event_ids": [
+        "nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva"
+      ],
+      "latest_event_date": "2026-11-25T18:27:10.486917Z"
+    },
+    {
+      "source": "ietf-webbotauth-wg",
+      "tier": "primary",
+      "event_ids": [
+        "ietf-web-bot-auth-wg-updates-anonymous-collection-attestation-draft-to-revision-",
+        "second-ipr-disclosure-filed-on-web-bot-auth-anonymous-collection-attestation-dra"
+      ],
+      "latest_event_date": "2026-11-25T18:27:10.486917Z"
+    },
+    {
+      "source": "web-bot-auth-repo",
+      "tier": "primary",
+      "event_ids": [
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u",
+        "cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+      ],
+      "latest_event_date": "2026-11-25T08:55:52Z"
+    }
+  ],
+  "reported_developments": [
+    {
+      "slug": "cloudflare-blog-cloudflare-launches-search-for-agents-with-rfc-10008-query-support",
+      "title": "Cloudflare launches Search for Agents with RFC 10008 QUERY support",
+      "source": "cloudflare-blog",
+      "source_tier": "specialist",
+      "primary_track": "access-controls",
+      "event_date": "2026-11-25T14:00:00Z",
+      "importance": 0.78,
+      "summary": "Cloudflare introduced Search for Agents, a dashboard toggle that automatically indexes zone content using AI Search and exposes a discovery endpoint under the customer domain. The feature advertises search metadata via HTML head tags or Markdown front matter, telling visiting agents to query the endpoint instead of crawling individual pages. It supports standard GET search requests alongside the newly standardized HTTP QUERY method defined in RFC 10008."
+    }
+  ],
+  "model_generated": true
+}
