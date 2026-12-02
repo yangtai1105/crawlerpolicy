@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--e3f72af2c314ec32",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/1/datasette/",
+  "supporting_urls": [],
+  "published_at": "2026-12-01T00:04:32Z",
+  "detected_at": "2026-12-02T05:26:09.282587Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--e3f72af2c314ec32.json",
+  "content_hash": "sha256:182cb536b07729074f91bb2b9f7d33c90b562fa0a5370c2ad0be38659f0cd860",
+  "external_id": "https://simonwillison.net/2026/Dec/1/datasette/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "datasette 1.0a45",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a45\">datasette 1.0a45</a></p>\n        <p>This alpha introduces a major new feature: <strong>many-to-many relationship</strong> display and editing across both tables and row pages.</p>\n<p>The <a href=\"https://docs.datasette.io/en/latest/many_to_many.html\">documentation</a> has details and screenshots, or you can watch a demo video <a href=\"https://github.com/simonw/datasette/pull/3133\">in the PR for the new feature</a>. Here's what it looks like on a table:</p>\n<p><img alt=\"A movies table in Datasette. A column headed &quot;people via movie_actors&quot; shows each movie's actors as pills split in two, such as &quot;Sigourney Weaver | Ripley&quot;, and a column headed &quot;genres via movie_genres&quot; shows plain pills such as &quot;Science fiction&quot;.\" src=\"https://docs.datasette.io/en/latest/_images/many-to-many-table.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

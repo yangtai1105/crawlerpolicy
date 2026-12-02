@@ -1,0 +1,19 @@
+{
+  "evidence_id": "x402-spec--5309a605be8dca5b",
+  "source": "x402-spec",
+  "source_url": "https://github.com/x402-foundation/x402/pull/4523",
+  "supporting_urls": [],
+  "published_at": "2026-12-01T12:27:00Z",
+  "detected_at": "2026-12-02T05:26:09.282587Z",
+  "content_path": "content/evidence/x402-spec/x402-spec--5309a605be8dca5b.json",
+  "content_hash": "sha256:39b6a984b46ce742f8afa4076b69bebce2b61f5dc813743f01480506ce96ee16",
+  "external_id": "pr:4523",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #4523: fix(spec): place builder-code a and s under info",
+  "content": "## Why\n\n`specs/extensions/builder_code.md` showed the client echo as `{ a, s }` on `extensions[\"builder-code\"]`, and the echo check read `PaymentPayload.extensions[\"builder-code\"].a`. The v2 extension object is `info` plus `schema` (`specs/x402-specification-v2.md`). The facilitators already read `a` and `s` from `info` (`extractClientExtension` in `typescript/packages/extensions/src/builder-code/facilitator.ts` and `go/extensions/buildercode/facilitator.go`, and `_extract_client_info` in `python/x402/extensions/builder_code/facilitator.py`). A flat echo settles with no app code in the suffix.\n\nFixes #4511.\n\n## What changed\n\n`PaymentPayload` examples, the protocol flow, and the echo-validation sentence now place `a` and `s` in `info`. The diagram in `docs/extensions/builder-code.mdx` matches.\n\n## Scope\n\nSpec and docs only. No SDK changes.\n\n## Tradeoffs\n\nThe payload has one shape. Clients that put `a` and `s` on the extension object itself do not match the facilitators.\n\n## Blast Radius\n\nClients written from the old `PaymentPayload` example need to send `info`. The SDK client, the resource-server declaration, and the facilitators already use `info`.\n\n## Verification\n\nBuilder-code unit tests pass: TypeScript 76, Go `extensions/buildercode`, Python 75.\n\nAI disclosure: automated by @phargen. Use your own judgement\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

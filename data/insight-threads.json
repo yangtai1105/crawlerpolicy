@@ -43,6 +43,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "adoption-of-cryptographic-agent-authentication-protocols-over-robots-txt",
+      "title": "Adoption Of Cryptographic Agent Authentication Protocols Over Robots Txt",
+      "thesis": "Traffic volume does not correlate with transactional intent: while ChatGPT dominates referral navigation (95.3%), transactional agent behavior is led by Meta's Muse (49%–58% of cart/checkout requests) and Anthropic's Claude (27%–30%), exposing the inadequacy of uniform site-wide bot policies.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-report-finds-ai-agents-outpaced-human-shoppers-during-peak-holiday-sale"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "adoption-of-http-query-method-for-agent-search",
       "title": "Adoption Of Http Query Method For Agent Search",
       "thesis": "By bundling link-discovery indexing with an automated standard endpoint at `/.well-known/search`, Cloudflare shifts agent access from unstructured site scraping to direct, edge-hosted API retrieval. Returning raw Markdown rather than generative completions ensures visiting agents receive source material suitable for their own context windows.",
@@ -554,6 +567,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "agentic-commerce-shift-toward-checkout-endpoints",
+      "title": "Agentic Commerce Shift Toward Checkout Endpoints",
+      "thesis": "Traffic volume does not correlate with transactional intent: while ChatGPT dominates referral navigation (95.3%), transactional agent behavior is led by Meta's Muse (49%–58% of cart/checkout requests) and Anthropic's Claude (27%–30%), exposing the inadequacy of uniform site-wide bot policies.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-report-finds-ai-agents-outpaced-human-shoppers-during-peak-holiday-sale"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "agentic-content-negotiation",
       "title": "Agentic Content Negotiation",
       "thesis": "Edge networks are attempting to shift agent behavior from full-site crawling to on-demand retrieval by standardizing discovery metadata and utilizing idempotent HTTP QUERY endpoints directly at the domain level.",
@@ -576,6 +602,19 @@
       "last_updated_at": "2026-09-28T16:29:28.092567Z",
       "related_feed_slugs": [
         "cloudflare-blog-cloudflare-reports-automated-traffic-surpassed-human-web-traffic-in-may-2026"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "agentic-least-privilege-enforcement",
+      "title": "Agentic Least Privilege Enforcement",
+      "thesis": "Edge and network security vendors are pivoting from standard bot and API perimeter protection toward identity, privilege, and runtime authority governance tailored specifically to autonomous agent workflows and protocols like MCP.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo"
       ],
       "verified_development_slugs": []
     },
@@ -1935,6 +1974,19 @@
       ]
     },
     {
+      "key": "crawler-to-referral-asymmetry-tracking",
+      "title": "Crawler To Referral Asymmetry Tracking",
+      "thesis": "Industry trade groups are shifting from ad-hoc crawler blocking to formalized playbooks that frame crawler access, licensing, and exposure risk as unified operational decisions.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "crawler-verification-mandates",
       "title": "Crawler Verification Mandates",
       "thesis": "Cloudflare is leveraging its position as both a traffic gatekeeper and AI proxy to standardize crawler behavior among AI search engines. By requiring search providers on its API hub to adhere to verified bot standards and zero-retention policies, Cloudflare creates a commercial incentive for retrieval services to follow structured crawling etiquette.",
@@ -2365,6 +2417,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "diagnostic-and-telemetry-feedback-loops-for-bot-authentication",
+      "title": "Diagnostic And Telemetry Feedback Loops For Bot Authentication",
+      "thesis": "Authentication frameworks are ineffective without standardized diagnostic feedback; expanding the verification outcome reporting draft highlights the working group's effort to standardize clear status signaling when bot signatures or credentials pass, fail, or encounter policy rejections.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ]
+    },
+    {
       "key": "differentiation-between-background-indexing-bots-and-user-agent-bots",
       "title": "Differentiation Between Background Indexing Bots And User Agent Bots",
       "thesis": "AI crawlers increasingly require granular network-level configurations because blended user-agent checks fail when automated and user-directed bots operate from separate IP infrastructure and encounter distinct mitigation tiers like Bot Fight Mode.",
@@ -2456,6 +2523,19 @@
       "last_updated_at": "2026-11-10T16:07:51.172582Z",
       "related_feed_slugs": [
         "human-blog-human-security-meta-and-openai-drive-90-of-surging-agentic-web-traffic"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "divergence-between-ai-discovery-referrals-and-ai-transactional-execution",
+      "title": "Divergence Between AI Discovery Referrals And AI Transactional Execution",
+      "thesis": "Traffic volume does not correlate with transactional intent: while ChatGPT dominates referral navigation (95.3%), transactional agent behavior is led by Meta's Muse (49%–58% of cart/checkout requests) and Anthropic's Claude (27%–30%), exposing the inadequacy of uniform site-wide bot policies.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-report-finds-ai-agents-outpaced-human-shoppers-during-peak-holiday-sale"
       ],
       "verified_development_slugs": []
     },
@@ -2771,6 +2851,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "enterprise-agent-governance",
+      "title": "Enterprise Agent Governance",
+      "thesis": "Edge and network security vendors are pivoting from standard bot and API perimeter protection toward identity, privilege, and runtime authority governance tailored specifically to autonomous agent workflows and protocols like MCP.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "enterprise-ai-automation",
       "title": "Enterprise AI Automation",
       "thesis": "AI agent architectures are shifting from ephemeral, stateless request-response loops toward persistent execution environments capable of sustaining long-running state across multi-step enterprise operations.",
@@ -3058,6 +3151,19 @@
       "last_updated_at": "2026-09-30T14:39:16.784317Z",
       "related_feed_slugs": [
         "cloudflare-blog-cloudflare-unveils-monetization-gateway-pay-per-use-and-cryptographic-bot-contro"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "granular-per-bot-access-governance",
+      "title": "Granular Per Bot Access Governance",
+      "thesis": "Industry trade groups are shifting from ad-hoc crawler blocking to formalized playbooks that frame crawler access, licensing, and exposure risk as unified operational decisions.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web"
       ],
       "verified_development_slugs": []
     },
@@ -3906,6 +4012,19 @@
       "verified_development_slugs": [
         "web-bot-auth-rust-verifier-hardened-against-future-dated-signatures"
       ]
+    },
+    {
+      "key": "multi-platform-shadow-agent-discovery",
+      "title": "Multi Platform Shadow Agent Discovery",
+      "thesis": "Edge and network security vendors are pivoting from standard bot and API perimeter protection toward identity, privilege, and runtime authority governance tailored specifically to autonomous agent workflows and protocols like MCP.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "multi-proposal-bot-verification",
@@ -5014,6 +5133,21 @@
       ]
     },
     {
+      "key": "standardization-of-crawler-cryptographic-verification",
+      "title": "Standardization Of Crawler Cryptographic Verification",
+      "thesis": "Authentication frameworks are ineffective without standardized diagnostic feedback; expanding the verification outcome reporting draft highlights the working group's effort to standardize clear status signaling when bot signatures or credentials pass, fail, or encounter policy rejections.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ]
+    },
+    {
       "key": "standardization-of-crawler-ip-disclosure-formats",
       "title": "Standardization Of Crawler IP Disclosure Formats",
       "thesis": "Alongside cryptographic verification methods like HTTP Message Signatures, IETF contributors are keeping complementary operational tracks alive—specifically standardized JSON formats for IP disclosure and behavioral best practices—ensuring identity and network verification can evolve in parallel.",
@@ -5324,6 +5458,19 @@
       "last_updated_at": "2026-11-19T17:05:06.465696Z",
       "related_feed_slugs": [
         "datadome-blog-datadome-launches-bot-and-agent-protection-via-amazon-cloudfront-functions-netwo"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "trade-association-publisher-playbooks",
+      "title": "Trade Association Publisher Playbooks",
+      "thesis": "Industry trade groups are shifting from ad-hoc crawler blocking to formalized playbooks that frame crawler access, licensing, and exposure risk as unified operational decisions.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-02T05:26:09.282587Z",
+      "last_updated_at": "2026-12-02T05:26:09.282587Z",
+      "related_feed_slugs": [
+        "x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web"
       ],
       "verified_development_slugs": []
     },

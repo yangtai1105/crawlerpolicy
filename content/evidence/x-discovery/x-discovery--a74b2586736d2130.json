@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--a74b2586736d2130",
+  "source": "x-discovery",
+  "source_url": "https://x.com/naqui_s/status/2127756098220470458",
+  "supporting_urls": [
+    "https://www.iabeurope.eu/"
+  ],
+  "published_at": "2026-12-01T13:26:00Z",
+  "detected_at": "2026-12-02T05:26:09.282587Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--a74b2586736d2130.json",
+  "content_hash": "sha256:9e457eff324afc00185bdf3fa2bf46e685a97a3fd66b0d8494486bf8be087a19",
+  "external_id": "2127756098220470458",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "IAB Europe Publisher Playbook for the Agentic Web cites Cloudflare Anthropic crawler-to-referral ratio",
+  "content": "X author: @naqui_s\n\nIAB Europe released a Publisher Playbook for the Agentic Web detailing how publishers can score AI exposure, set per-bot access rules via robots.txt or similar, select licensing models, and take 21 initial actions; it references Cloudflare data showing 38,065 Anthropic crawler requests per one referral.\n\nLinked sources:\n- https://www.iabeurope.eu/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "naqui_s",
+    "post_url": "https://x.com/naqui_s/status/2127756098220470458",
+    "linked_urls": [
+      "https://www.iabeurope.eu/"
+    ],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the previously seen items cover IAB Europe's release of the Publisher Playbook for the Agentic Web."
+    },
+    "linked_articles": [
+      {
+        "url": "https://www.iabeurope.eu/",
+        "error": "ValueError: no article body in static HTML (310 chars)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "a2a-spec--4195fcc48d996967",
+  "source": "a2a-spec",
+  "source_url": "https://github.com/a2aproject/A2A/pull/2399",
+  "supporting_urls": [],
+  "published_at": "2026-12-01T17:38:44Z",
+  "detected_at": "2026-12-02T05:26:09.282587Z",
+  "content_path": "content/evidence/a2a-spec/a2a-spec--4195fcc48d996967.json",
+  "content_hash": "sha256:a6229f63f3e196cd3489339fe497ff98f73d367aaeb82c5c19ab4809eb69d2e8",
+  "external_id": "pr:2399",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #2399: feat: add view field and list and get task requests (#2010)",
+  "content": "Clients polling a task after SendMessage with return_immediately have no way to skip artifacts on GetTask, so every poll can carry the full artifact payload. A plain bool defaulting to false keeps today's behavior (artifacts included) for every client and SDK, including those that ignore field presence.\r\n\r\nCloses #2010",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

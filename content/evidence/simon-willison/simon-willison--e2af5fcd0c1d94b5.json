@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--e2af5fcd0c1d94b5",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+  "supporting_urls": [],
+  "published_at": "2026-12-01T23:08:10Z",
+  "detected_at": "2026-12-02T05:26:09.282587Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--e2af5fcd0c1d94b5.json",
+  "content_hash": "sha256:c9aa55187369fe6555e00b052db4a1f2fb563ea970ea72622901725e240a6181",
+  "external_id": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "datasette 1.0a46",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a46\">datasette 1.0a46</a></p>\n        <p>The big new feature in this alpha is large CSV imports, which I demonstrate in <a href=\"https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/\">the first video</a> in a new advent calendar series that I'm planning on running up to Christmas.</p>\n<p>Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new <a href=\"https://docs.datasette.io/en/latest/many_to_many.html#seeing-related-rows\">many-to-many feature</a>, e.g. at the bottom of <a href=\"https://datasette.io/legislators/legislators/O000172\">this legislators database page for Alexandria Ocasio-Cortez</a>:</p>\n<p><img alt=\"Screenshot of a &quot;Related rows&quot; panel from a database web interface, listing three related tables with linked row IDs shown as pill-shaped buttons: &quot;Related rows&quot; heading, then &quot;legislator_terms where legislator_id = this 4 total&quot; with buttons &quot;44981&quot;, &quot;44980&quot;, &quot;44979&quot;, &quot;44978&quot;; then &quot;offices where legislator_id = this 2 total&quot; with buttons &quot;O000172-queens&quot;, &quot;O000172-bronx&quot;; then &quot;social_media where legislator_id = this 1 total&quot; with button &quot;O000172&quot;. The &quot;4 total&quot;, &quot;2 total&quot; and &quot;1 total&quot; text is underlined as links.\" src=\"https://static.s",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
