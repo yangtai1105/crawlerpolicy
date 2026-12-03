@@ -1,0 +1,33 @@
+---
+import Base from "../../layouts/Base.astro";
+import ExperimentLinks from "../../components/ExperimentLinks.astro";
+import { formatNewsDate, loadNews, type NewsItem } from "../../lib/news";
+
+export function getStaticPaths() {
+  return loadNews().map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+
+const { item } = Astro.props as { item: NewsItem };
+---
+
+<Base title={item.title} description={item.summary || `A short update from ${item.source}.`}>
+  <article class="container lab-page news-article">
+    <header class="lab-intro">
+      <p class="lab-kicker"><a href="/news">← All news</a></p>
+      <h1>{item.title}</h1>
+      <p class="lab-lede">{item.source}</p>
+    </header>
+    <dl class="lab-fact-list">
+      <div><dt>Source publication</dt><dd>{item.published_at ? <time datetime={item.published_at}>{formatNewsDate(item.published_at)}</time> : "Date unavailable"}</dd></div>
+      <div><dt>First seen</dt><dd><time datetime={item.detected_at}>{formatNewsDate(item.detected_at)}</time></dd></div>
+    </dl>
+    {item.summary && <><p class="lab-label">{item.summary_kind === "gemini" ? "AI-assisted summary" : "Source description"}</p><p>{item.summary}</p></>}
+    <p><a class="text-link" href={item.source_url}>Read the source ↗</a></p>
+    <footer class="news-article-footer"><ExperimentLinks /></footer>
+  </article>
+</Base>
+
+<style>
+  .news-article { max-width: 760px; }
+  .news-article-footer { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+</style>

@@ -1,0 +1,69 @@
+---
+import Base from "../../layouts/Base.astro";
+import { hasProductVerification, registry, roles } from "../../lib/lab";
+
+const operatorRows = [...registry.operators].sort((a, b) => a.name.localeCompare(b.name)).map((operator) => {
+  const bots = registry.bots.filter((bot) => bot.operator === operator.id);
+  return { operator, bots, verified: bots.filter(hasProductVerification).length };
+});
+---
+
+<Base title="Bot directory" description="Documented crawler and agent identities from major model developers and web platforms.">
+  <div class="container lab-page" data-operator-directory>
+    <header class="lab-intro">
+      <h1>Bot directory</h1>
+      <p class="lab-lede">Find an operator, product or request identity. Each entry links to the documentation behind its role and the evidence available to the lab.</p>
+    </header>
+    <div class="lab-filter directory-filter" hidden>
+      <label><span class="lab-label">Filter by operator, product or bot</span><input type="search" placeholder="e.g. Kimi or GPTBot" /></label>
+      <p class="lab-small" role="status" data-filter-count></p>
+    </div>
+    <div class="lab-table-wrap" role="region" aria-label="Operators and crawler identities" tabindex="0">
+      <table class="lab-table directory-table">
+        <thead><tr><th scope="col">Operator</th><th scope="col">Products</th><th scope="col">Crawler coverage</th><th scope="col">Verification coverage</th></tr></thead>
+        <tbody>
+          {operatorRows.map(({ operator, bots, verified }) => (
+            <tr data-filter-item={[operator.name, ...operator.models, ...bots.flatMap((bot) => [bot.name, bot.ua, bot.rep])].filter(Boolean).join(" ").toLowerCase()}>
+              <th scope="row"><a href={`/bots/${operator.id}`}>{operator.name} <span aria-hidden="true">→</span></a></th>
+              <td>{operator.models.join(", ") || "Operator reference"}</td>
+              <td>{roles.filter(({ id }) => bots.some((bot) => bot.roles.includes(id))).map(({ name }) => name).join(" · ") || "Registry record"}</td>
+              <td>{verified ? `${verified} of ${bots.length} product identities verifiable` : "Identity research"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="lab-small directory-note">Registry review <time datetime={registry.reviewed_at}>{registry.reviewed_at}</time> · <a class="text-link" href="https://knownagents.com/agents">Known Agents discovery directory ↗</a></p>
+  </div>
+</Base>
+
+<script>
+  const directory = document.querySelector<HTMLElement>("[data-operator-directory]");
+  const filter = directory?.querySelector<HTMLElement>(".directory-filter");
+  const search = filter?.querySelector<HTMLInputElement>("input");
+  const status = filter?.querySelector<HTMLElement>("[data-filter-count]");
+  if (directory && filter && search && status) {
+    const rows = [...directory.querySelectorAll<HTMLTableRowElement>("[data-filter-item]")];
+    const update = () => {
+      const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const row of rows) {
+        row.hidden = !terms.every((term) => row.dataset.filterItem?.includes(term));
+        if (!row.hidden) shown++;
+      }
+      status.textContent = `${shown} of ${rows.length} operators`;
+    };
+    filter.hidden = false;
+    search.addEventListener("input", update);
+    update();
+  }
+</script>
+
+<style>
+  .directory-filter { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-3) var(--space-5); margin-bottom: var(--space-4); }
+  .directory-filter[hidden] { display: none; }
+  .directory-filter input { box-sizing: border-box; width: min(22rem, 84vw); }
+  .directory-filter p { margin: 0; align-self: center; }
+  .directory-note { margin-top: var(--space-4); }
+  .directory-table { min-width: 570px; }
+</style>

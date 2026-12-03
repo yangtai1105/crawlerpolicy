@@ -1,0 +1,257 @@
+---
+import Base from "../../layouts/Base.astro";
+import HealthStrip from "../../components/HealthStrip.astro";
+import FrontCard from "../../components/FrontCard.astro";
+import FeedCard from "../../components/FeedCard.astro";
+import InsightThreadCard from "../../components/InsightThreadCard.astro";
+import TrackTag from "../../components/TrackTag.astro";
+import { loadHealth } from "../../lib/health";
+import { loadLatestIntelligence } from "../../lib/intelligence";
+import { FRONTS, frontForTrack, type Front } from "../../lib/taxonomy";
+import { findSource } from "../../lib/sources";
+import { loadCurrentEvents } from "../../lib/events";
+import { feedSection, loadFeedItems } from "../../lib/feed";
+import { loadLatestDailyBrief } from "../../lib/daily";
+import { loadInsightThreads } from "../../lib/insight-threads";
+
+const health = loadHealth();
+const issue = loadLatestIntelligence();
+const brief = loadLatestDailyBrief();
+const insightThreads = loadInsightThreads().slice(0, 6);
+const events = (await loadCurrentEvents()).filter((event) => event.data.change_kind === "material");
+const feedItems = await loadFeedItems();
+const feedBySlug = new Map(feedItems.map((item) => [item.data.slug, item]));
+const dailyItems = brief
+  ? brief.items.map((item) => feedBySlug.get(item.slug)).filter((item) => item !== undefined)
+  : feedItems.filter((item) => !item.data.backfilled).slice(0, 5);
+const dailySlugs = new Set(dailyItems.map((item) => item.data.slug));
+const lead = dailyItems[0];
+// Quiet-day fallback: when today's edition is empty, lead with the most
+// recent published record instead of a notice. The page otherwise opens on
+// "nothing happened" while 40 live records sit below it.
+// Selected by published_at (loadFeedItems()'s sort order, see
+// site/src/lib/feed.ts:32-34), but displayed below using event_date — those
+// are deliberately different fields (when the source published it vs. when
+// the development actually occurred) and are not interchangeable.
+const fallbackLead = lead
+  ? undefined
+  : (feedItems.find((item) => !item.data.backfilled) ?? feedItems[0]);
+const displayLead = lead ?? fallbackLead;
+const isQuietDay = !lead && Boolean(displayLead);
+if (fallbackLead) dailySlugs.add(fallbackLead.data.slug);
+const dailyRest = dailyItems.slice(1);
+const latest = feedItems.filter((item) => !dailySlugs.has(item.data.slug)).slice(0, 40);
+const activeFronts = new Set([
+  ...events.map((event) => frontForTrack(event.data.primary_track)),
+  ...feedItems.slice(0, 12).map((item) => frontForTrack(item.data.primary_track)),
+]);
+const editionDate = brief?.edition_date
+  ? new Date(`${brief.edition_date}T00:00:00Z`)
+  : displayLead?.data.detected_at;
+const publicationDate = editionDate?.toLocaleDateString("en-US", {
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const statusLabel = displayLead ? displayLead.data.status[0].toUpperCase() + displayLead.data.status.slice(1) : "Quiet edition";
+
+const frontCopy: Record<Front, string> = {
+  "access-discovery": "Who can discover, crawl, index, and answer from the open web — and under which controls.",
+  "agents-identity": "How autonomous agents identify themselves, request authority, and cross system boundaries.",
+  "rights-markets": "Where licensing standards, creator controls, and market mechanisms are converging or splitting.",
+  "governance-law": "The policy, regulatory, and litigation decisions reshaping machine access and downstream use.",
+  "measurement-economics": "What traffic, referral, conversion, and compensation evidence reveals about the emerging economy.",
+};
+---
+
+<Base title="Field Ledger archive" description="The archived daily brief on the AI and web ecosystem.">
+  <div class="container home">
+    <header class="edition-header">
+      <div>
+        <p class="utility-label">Field Ledger archive</p>
+        <h1>Daily Brief</h1>
+      </div>
+      {editionDate && <time datetime={editionDate.toISOString()}>{publicationDate}</time>}
+      <p class="edition-deck">The consequential changes in AI access, agent identity, content rights, governance, and the machine-traffic economy — selected for meaning, not volume.</p>
+    </header>
+
+    {displayLead ? (
+      <section class="daily-brief" aria-label="Today's brief">
+        <article class="lead-signal" data-status={displayLead.data.status}>
+          <div class="lead-meta">
+            <span class="lead-status">{statusLabel}</span>
+            <span>{findSource(displayLead.data.source)?.display_name ?? displayLead.data.source}</span>
+            <span>Lead development</span>
+          </div>
+          {isQuietDay && (
+            <p class="quiet-note">
+              The edition led with the most recently published development.
+            </p>
+          )}
+          <h2><a href={`/events/${displayLead.data.slug}`}>{displayLead.data.title}</a></h2>
+          <div class="lead-reading">
+            <div><p class="utility-label">Summary</p><p>{feedSection(displayLead.body, "Summary")}</p></div>
+            <div class="lead-why"><p class="utility-label">Why it matters</p><p>{feedSection(displayLead.body, "Why it matters")}</p></div>
+          </div>
+          <footer>
+            <div>{displayLead.data.tracks.map((track) => <TrackTag track={track} linked />)}</div>
+            <a href={`/events/${displayLead.data.slug}`}>Read the evidence and analysis →</a>
+          </footer>
+        </article>
+
+        {dailyRest.length > 0 && (
+          <div class="brief-supporting">
+            <p class="brief-rule"><span>Also in the edition</span></p>
+            {dailyRest.map((item) => (
+              <FeedCard
+                slug={item.data.slug}
+                title={item.data.title}
+                source={findSource(item.data.source)?.display_name ?? item.data.source}
+                publishedAt={item.data.published_at}
+                status={item.data.status}
+                summary={feedSection(item.body, "Summary")}
+                analyticalLabel="Why it matters"
+                analyticalText={feedSection(item.body, "Why it matters")}
+                tracks={[...item.data.tracks]}
+                backfilled={item.data.backfilled}
+              />
+            ))}
+          </div>
+        )}
+      </section>
+    ) : (
+      <section class="quiet-edition">
+        <div><p class="utility-label">Quiet edition</p><h2>This edition recorded no material development.</h2></div>
+        <p>{brief?.note ?? "Archived items are listed below."}</p>
+      </section>
+    )}
+
+    {health.status !== "healthy" && <HealthStrip health={health} compact />}
+
+    <section class="section insight-section">
+      <div class="section-heading">
+        <div><p class="utility-label">What is changing over time</p><h2>Developing insights</h2></div>
+        <p>Persistent interpretations built from repeated signals. Confidence rises only when direct evidence accumulates.</p>
+      </div>
+      {insightThreads.length ? (
+        <div class="insight-grid">{insightThreads.map((thread) => <InsightThreadCard thread={thread} />)}</div>
+      ) : (
+        <p class="empty-read">Insight threads will form as daily signals begin to reinforce one another.</p>
+      )}
+    </section>
+
+    <section class="section latest-section">
+      <div class="section-heading">
+        <div><p class="utility-label">Evidence ledger</p><h2>Latest from the field</h2></div>
+        <p>The broader stream: readable summaries, implications, and direct-source evidence without pretending every item is today’s headline.</p>
+      </div>
+      <div class="feed-list">
+        {latest.length ? latest.map((item) => (
+          <FeedCard
+            slug={item.data.slug}
+            title={item.data.title}
+            source={findSource(item.data.source)?.display_name ?? item.data.source}
+            publishedAt={item.data.published_at}
+            status={item.data.status}
+            summary={feedSection(item.body, "Summary")}
+            analyticalLabel={item.data.importance >= 0.7 ? "Why it matters" : "Insight"}
+            analyticalText={feedSection(item.body, item.data.importance >= 0.7 ? "Why it matters" : "Insight")}
+            tracks={[...item.data.tracks]}
+            backfilled={item.data.backfilled}
+          />
+        )) : (
+          <p class="empty-read">No additional signals are available yet.</p>
+        )}
+      </div>
+    </section>
+
+    <section class="section themes-section">
+      <div class="section-heading">
+        <div><p class="utility-label">Follow the structure</p><h2>Active themes</h2></div>
+        <a href="/fronts">Explore all themes →</a>
+      </div>
+      <div class="front-grid">
+        {FRONTS.map((front) => <FrontCard front={front} summary={frontCopy[front]} status={activeFronts.has(front) ? "active" : "quiet"} />)}
+      </div>
+    </section>
+
+    <section class="weekly-entry">
+      <div>
+        <p class="utility-label">Weekly intelligence</p>
+        <h2>{issue?.thesis ?? "The durable read begins after a complete evidence window."}</h2>
+      </div>
+      <div>
+        <p>{issue?.intelligence_read ?? "Daily signals become weekly intelligence only when verified evidence supports a durable shift. Reported stories and early signals remain visible without moving the conclusion."}</p>
+        <a href="/intelligence">Open the weekly read →</a>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .home { padding-top: var(--space-7); }
+  .edition-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-5) var(--space-8); align-items: end; padding: var(--space-4) 0 var(--space-6); border-top: 4px solid var(--clay-marker); border-bottom: 1px solid var(--quiet-rule); }
+  .edition-header h1 { max-width: 12ch; margin-top: var(--space-3); }
+  .edition-header time { align-self: start; color: var(--forest-block); font: 650 clamp(.8rem, 1.2vw, 1rem)/1.2 var(--font-mono); }
+  .edition-deck { grid-column: 1 / -1; max-width: 780px; margin: 0; color: var(--ink-muted); font-size: clamp(1rem, 1.5vw, 1.16rem); }
+  .daily-brief { padding-top: var(--space-6); }
+  .lead-signal { position: relative; padding: var(--space-6) 0 var(--space-7); border-top: 3px solid var(--ink); border-bottom: 1px solid var(--rule); background: transparent; color: var(--ink-body); }
+  .lead-meta { display: flex; flex-wrap: wrap; gap: var(--space-3); color: var(--ink-faint); font: 400 0.72rem var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; }
+  .lead-meta span + span::before { margin-right: var(--space-3); color: var(--rule-strong); content: "·"; }
+  .lead-status { color: var(--status-shipped); font-weight: 600; }
+  .lead-signal[data-status="reported"] .lead-status { color: var(--ink-muted); }
+  .lead-signal[data-status="signal"] .lead-status { color: var(--status-degraded); }
+  .quiet-note { margin: 0 0 var(--space-3); color: var(--ink-faint); font: 400 0.78rem var(--font-body); letter-spacing: 0.02em; }
+  .lead-signal h2 { max-width: 30ch; margin: var(--space-4) 0 var(--space-5); font-size: clamp(1.9rem, 3.2vw, 3.1rem); }
+  .lead-reading { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 6vw, 80px); max-width: 1000px; }
+  .lead-reading > div > p:last-child { max-width: 62ch; color: var(--ink-body); font-size: 1.05rem; }
+  .lead-reading .utility-label { color: var(--accent); }
+  .lead-why { padding-left: var(--space-5); border-left: 3px solid var(--clay-marker); }
+  .lead-why .utility-label { color: var(--accent); }
+  .lead-signal footer { display: flex; justify-content: space-between; gap: var(--space-5); align-items: end; margin-top: var(--space-7); padding-top: var(--space-4); border-top: 1px solid var(--rule); }
+  .lead-signal footer > div { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .lead-signal footer > a { color: var(--accent); font: 400 0.84rem var(--font-body); border-bottom: 1px solid var(--accent-soft); white-space: nowrap; }
+  .brief-supporting { position: relative; margin-top: var(--space-7); padding-left: var(--space-5); border-left: 2px solid var(--clay-marker); }
+  .brief-rule { margin: 0; color: var(--clay-marker); font: 600 .64rem/1.3 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+  .brief-rule span { display: inline-block; padding: 0 var(--space-3) var(--space-3) 0; background: var(--field-paper); }
+  .quiet-edition { display: grid; grid-template-columns: 1.2fr .8fr; gap: var(--space-8); margin-top: var(--space-6); padding: clamp(32px, 6vw, 72px); border: 1px solid var(--quiet-rule); border-left: 6px solid var(--evidence-mint); background: var(--paper-high); }
+  .quiet-edition h2 { max-width: 18ch; margin-top: var(--space-3); }
+  .quiet-edition > p { align-self: end; max-width: 56ch; margin: 0; color: var(--ink-muted); }
+  :global(.health-strip) { margin-top: var(--space-4); }
+  .section { padding-top: var(--space-9); }
+  .section-heading { display: flex; justify-content: space-between; gap: var(--space-6); align-items: end; margin-bottom: var(--space-6); }
+  .section-heading .utility-label { margin-bottom: var(--space-2); }
+  .section-heading > p { max-width: 49ch; margin: 0; color: var(--ink-muted); font-size: .82rem; }
+  .section-heading > a { color: var(--forest-block); font: 600 .68rem var(--font-mono); white-space: nowrap; }
+  .insight-section { margin-top: var(--space-7); padding: var(--space-7) var(--space-6); background: var(--paper-tint); }
+  .insight-section.section { padding-top: var(--space-7); }
+  .insight-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+  .feed-list { border-bottom: 1px solid var(--border-strong); }
+  .empty-read { max-width: 68ch; padding: var(--space-5) 0; border-top: 1px solid var(--quiet-rule); color: var(--ink-muted); }
+  .front-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-4); }
+  .front-grid > :global(article) { grid-column: span 2; }
+  .front-grid > :global(article:nth-child(4)), .front-grid > :global(article:nth-child(5)) { grid-column: span 3; }
+  .weekly-entry { display: grid; grid-template-columns: 1.25fr .75fr; gap: var(--space-8); margin-top: var(--space-9); padding: var(--space-8) var(--space-6); border-top: 1px solid var(--quiet-rule); border-bottom: 1px solid var(--quiet-rule); background: var(--paper-high); }
+  .weekly-entry h2 { max-width: 17ch; margin-top: var(--space-3); }
+  .weekly-entry > div:last-child { align-self: end; }
+  .weekly-entry > div:last-child p { color: var(--ink-muted); font-size: .88rem; }
+  .weekly-entry a { color: var(--clay-marker); font: 600 .68rem var(--font-mono); }
+  @media (max-width: 900px) { .insight-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 800px) {
+    .lead-reading, .weekly-entry, .quiet-edition { grid-template-columns: 1fr; gap: var(--space-5); }
+    .lead-signal footer, .section-heading { align-items: start; flex-direction: column; }
+    .front-grid { grid-template-columns: 1fr; }
+    .front-grid > :global(article), .front-grid > :global(article:nth-child(4)), .front-grid > :global(article:nth-child(5)) { grid-column: auto; }
+  }
+  @media (max-width: 620px) { .insight-grid { grid-template-columns: 1fr; } .insight-section { margin-inline: -14px; padding-inline: var(--space-5); } }
+  @media (max-width: 480px) {
+    .home { padding-top: var(--space-5); }
+    .edition-header { grid-template-columns: 1fr; gap: var(--space-3); }
+    .edition-header time { grid-row: 1; }
+    .lead-signal { padding: var(--space-5); }
+    .lead-signal h2 { margin-bottom: var(--space-6); }
+    .lead-signal footer > a { white-space: normal; }
+    .brief-supporting { padding-left: var(--space-3); }
+  }
+</style>

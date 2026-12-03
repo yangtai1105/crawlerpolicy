@@ -1,0 +1,9 @@
+---
+import { experimentLinks } from "../lib/lab";
+const { usage = false } = Astro.props;
+---
+<nav class="lab-inline-links" aria-label="Public experiment entrances">
+  {experimentLinks.filter((experiment) => usage || experiment.id !== "usage").map(({ url, title }) => (
+    <a href={url}>{title} experiment ↗</a>
+  ))}
+</nav>

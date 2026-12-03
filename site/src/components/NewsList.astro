@@ -1,0 +1,22 @@
+---
+import { formatNewsDate, type NewsItem } from "../lib/news";
+const { items } = Astro.props as { items: NewsItem[] };
+---
+{items.length ? (
+  <ol class="lab-news-list">
+    {items.map((item) => (
+      <li>
+        <p class="lab-label">{item.source} · <time datetime={item.published_at ?? item.detected_at}>{formatNewsDate(item.published_at ?? item.detected_at)}</time>{!item.published_at && " · first seen"}</p>
+        <h3><a href={`/news/${item.slug}`}>{item.title}</a></h3>
+        {item.summary && <p>{item.summary}</p>}
+      </li>
+    ))}
+  </ol>
+) : <p class="lab-empty">The first short brief will appear when an official source has a relevant update.</p>}
+
+<style>
+  .lab-news-list { display: grid; gap: 0; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); }
+  .lab-news-list li { padding-block: var(--space-5); border-bottom: 1px solid var(--rule); }
+  .lab-news-list p { margin: .4rem 0 0; }
+  .lab-news-list p.lab-label { margin: 0 0 .35rem; }
+</style>

@@ -1,0 +1,89 @@
+---
+import Base from "../../layouts/Base.astro";
+import { labEndpoints, registry, roles, verificationMethods, type Operator } from "../../lib/lab";
+
+export function getStaticPaths() {
+  return registry.operators.map((operator) => ({ params: { operator: operator.id }, props: { operator } }));
+}
+
+const { operator } = Astro.props as { operator: Operator };
+const bots = registry.bots.filter((bot) => bot.operator === operator.id);
+const policies = registry.policies.filter((policy) => policy.operator === operator.id);
+const scopes = { applies: "Documented for crawling", exception: "Documented exceptions apply", unknown: "Applicability unresolved" };
+---
+
+<Base title={operator.name} description={`Crawler roles, official verification methods and observations for ${operator.name}.`}>
+  <div class="container lab-page" data-operator-profile data-snapshot-url={labEndpoints.summary}>
+    <header class="lab-intro">
+      <p class="lab-kicker"><a href="/bots">← Bot directory</a></p>
+      <h1>{operator.name}</h1>
+      {operator.models.length > 0 && <p class="lab-lede">{operator.models.join(" · ")}</p>}
+      {operator.note && <p class="operator-note">{operator.note}</p>}
+      {operator.sources.length > 0 && <ul class="lab-source-list" aria-label="Operator references">{operator.sources.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}</ul>}
+    </header>
+
+    <section aria-labelledby="identities-heading">
+      <div class="lab-section-heading"><h2 id="identities-heading">Request identities</h2><a class="text-link" href="/experiments">Experiment evidence →</a></div>
+      {!bots.length && <p class="lab-empty">The directory is tracking this operator’s official disclosures. A request identity has yet to be established for the lab.</p>}
+      {bots.map((bot) => (
+        <article class="operator-identity" id={bot.id} data-profile-bot={bot.id}>
+          <header><h3>{bot.name}</h3><div class="operator-tags">{roles.filter((role) => bot.roles.includes(role.id)).map(({ name }) => <span class="lab-chip">{name}</span>)}</div></header>
+          {bot.note && <p>{bot.note}</p>}
+          <dl class="lab-fact-list">
+            <div><dt>Access role</dt><dd>{bot.kind.replaceAll("-", " ")}</dd></div>
+            <div><dt>Verification</dt><dd>{verificationMethods(bot).join(" · ") || "Identity research"}</dd></div>
+            <div><dt>HTTP token</dt><dd>{bot.ua ? <code>{bot.ua}</code> : "Unconfirmed"}</dd></div>
+            <div><dt>Robots.txt</dt><dd>{bot.rep && <><code>{bot.rep}</code><br /></>}{scopes[bot.repScope]}</dd></div>
+          </dl>
+          {bot.sources?.length ? <ul class="lab-source-list" aria-label={`${bot.name} references`}>{bot.sources.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}</ul> : null}
+          <p class="operator-observations lab-small" data-profile-observations>Awaiting published observations.</p>
+        </article>
+      ))}
+    </section>
+
+    {policies.length > 0 && (
+      <section class="lab-section" aria-labelledby="policies-heading">
+        <div class="lab-section-heading"><h2 id="policies-heading">Content usage policies</h2><a class="text-link" href="/usage-controls">Policy experiments →</a></div>
+        <ul class="lab-data-list">{policies.map((policy) => <li><h3><code>{policy.name}</code></h3><p>{policy.note}</p></li>)}</ul>
+      </section>
+    )}
+  </div>
+</Base>
+
+<script>
+  import { label, readLatestSnapshot, snapshotMessage } from "../../lib/lab-data";
+
+  const profile = document.querySelector<HTMLElement>("[data-operator-profile]");
+  if (profile?.dataset.snapshotUrl) {
+    const data = await readLatestSnapshot(profile.dataset.snapshotUrl);
+    if (data) {
+      for (const card of profile.querySelectorAll<HTMLElement>("[data-profile-bot]")) {
+        const botId = card.dataset.profileBot;
+        const panel = card.querySelector<HTMLElement>("[data-profile-observations]");
+        if (!botId || !panel) continue;
+        const rows = data.snapshot.results.filter((result) => result.bot_id === botId && result.allowed_gets + result.denied_gets + result.denied_heads + result.robots_gets > 0);
+        const protocols = data.snapshot.protocols.filter((result) => result.bot_id === botId);
+        const signatureCounts = ["wba", "poppy"] as const;
+        const details = [
+          ...rows.map((row) => {
+            const round = data.snapshot.rounds.find((entry) => entry.id === row.round_id);
+            return `${round?.host ?? row.round_id}: ${label(row.status)}`;
+          }),
+          ...signatureCounts.flatMap((protocol) => {
+            const count = protocols.filter((entry) => ["valid", "verified"].includes(entry[protocol])).reduce((total, entry) => total + entry.count, 0);
+            return count ? [`${count} verified ${protocol === "wba" ? "WBA" : "Poppy"} requests`] : [];
+          }),
+        ];
+        panel.textContent = `${details.length ? details.join(" · ") : "No published observations for this identity"}. ${snapshotMessage(data.snapshot, data.cached)}.`;
+      }
+    }
+  }
+</script>
+
+<style>
+  .operator-note { margin: var(--space-4) 0 0; }
+  .operator-identity { padding: var(--space-5); margin-bottom: var(--space-4); border: 1px solid var(--rule); background: var(--paper-high); }
+  .operator-identity header { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); align-items: baseline; }
+  .operator-identity p { margin: var(--space-3) 0 0; }
+  .operator-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+</style>

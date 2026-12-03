@@ -1,9 +1,6 @@
 name: Map Proposals
 
 on:
-  workflow_run:
-    workflows: ["Daily Check"]
-    types: [completed]
   workflow_dispatch: {}
 
 permissions:

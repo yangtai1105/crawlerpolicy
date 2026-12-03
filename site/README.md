@@ -1,44 +1,28 @@
 # Crawler Policy site
 
-Astro static publication for [crawlerpolicy.com](https://crawlerpolicy.com). Its home page is a date-led reading product: a selective Daily Brief, persistent developing insights, the broader evidence ledger, five intelligence fronts, and weekly synthesis. The Legacy Archive remains clearly separated.
-
-## Local development
-
-Run from this directory:
+The static Astro site at [crawlerpolicy.com](https://crawlerpolicy.com) presents
+lab results, the crawler and agent registry, official short briefs, and the
+archive of the earlier intelligence publication.
 
 ```bash
 npm ci
 npm run check
+npm run build
 npm run dev
 ```
 
-The dev server opens at `http://localhost:4321`. Production verification is:
+## Data and routes
 
-```bash
-npm run check
-npm run build
-npm run preview
-```
+- The homepage and `/bots` use the controlled [identity registry](../lab/registry.json).
+  The browser reads the Lab's published JSON snapshot. The page continues to
+  show registry details when the snapshot is unavailable.
+- `/experiments`, `/methodology`, and `/usage-controls` explain the study, evidence
+  thresholds, and Google-Extended and other usage controls.
+- `/news` reads the lightweight brief records in `../content/news`. New entries
+  appear in `/sitemap.xml` and `/feed.xml`. Historical RSS GUIDs remain stable.
+- `/archive` and `/archive/field-ledger` link to the earlier Daily Brief,
+  `/intelligence`, `/fronts`, `/developments`, `/sources`, and `/reading`.
+  Existing `/events/<slug>` routes retain their prior content collections.
 
-## Data boundaries
-
-- `../content/events` supplies current developments.
-- `../content/legacy-events` supplies archive pages only.
-- `../data/intelligence` supplies completed weekly issues.
-- `../data/daily` supplies the latest dated Daily Brief, including quiet editions.
-- `../data/insight-threads.json` supplies evidence-linked interpretations that persist across daily runs.
-- `../data/trends.json` supplies persistent trend state.
-- `../data/health.json` supplies stage-aware pipeline status.
-- `../sources.yaml` supplies source metadata and coverage.
-
-Do not merge legacy events into current counts, front pages, trend calculations, or intelligence issues. If health is stale or not schema-compatible, render it as `unknown`; the footer only shows a timestamp for the last fully successful run.
-
-## Main routes
-
-- `/` — latest Daily Brief, developing insights, and recent evidence
-- `/intelligence` and `/intelligence/{week}` — weekly issues
-- `/fronts/{front}` — exactly five canonical fronts
-- `/developments` — current schema-v2 developments
-- `/sources` and `/sources/{slug}` — coverage and evidence context
-- `/archive` — preserved schema-v1 events and old reading dispatches
-- `/about` — methodology and editorial model
+See the [lab runbook](../lab/README.md) for production setup and public snapshot
+formats.
