@@ -1,0 +1,30 @@
+{
+  "evidence_id": "x-discovery--676d06c7c2256dd0",
+  "source": "x-discovery",
+  "source_url": "https://x.com/perplexity_ai/status/2128207233553186972",
+  "supporting_urls": [
+    "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+  ],
+  "published_at": "2026-12-02T19:18:39Z",
+  "detected_at": "2026-12-03T09:51:20.622752Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--676d06c7c2256dd0.json",
+  "content_hash": "sha256:7bea24eb21de31b7f4c97a6b92478cc8394d83e95b9ba73e6b65d11da7e28ec6",
+  "external_id": "2128207233553186972",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Perplexity detects and blocks autonomous AI agent attacking its systems and two others",
+  "content": "X author: @perplexity_ai\n\nPerplexity's Computer system caught an autonomous AI agent attempting to steal cloud credentials, blocked all attempts, traced it to the attacker's server, and notified the two other targeted companies with reports while campaigns were still active.\n\nLinked sources:\n- https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "perplexity_ai",
+    "post_url": "https://x.com/perplexity_ai/status/2128207233553186972",
+    "linked_urls": [
+      "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    ],
+    "provider_citations": [],
+    "front": "agents-identity",
+    "shadow": false
+  }
+}

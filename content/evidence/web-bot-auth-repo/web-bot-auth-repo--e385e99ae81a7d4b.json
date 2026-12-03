@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--e385e99ae81a7d4b",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/208",
+  "supporting_urls": [],
+  "published_at": "2026-12-02T15:41:28Z",
+  "detected_at": "2026-12-03T09:51:20.622752Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--e385e99ae81a7d4b.json",
+  "content_hash": "sha256:19ea05925471f591daee86fb6880d39935724c14166477705d2539fc506b87e9",
+  "external_id": "pr:208",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #208: Fix/web bot auth release",
+  "content": "A couple of fix so that we correctly follow [draft -01](https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/01/)\n\n1. Nested signature coverage (Rust and Typescript). This is due to a change in language in the draft and suggestions.\n2. Rust signing example were slightly diverging. The selected member for signing is the value of `sig1=` (due to `;key=\"sig1\"`). Therefore, it includes only the inner value (that used to be the sole value of signature-agent header).\n3. Typescript now reject structured fields decimals for timestamping (they should be integer, [section 3.3.1 instead of 3.3.2 of RFC 8941](https://www.rfc-editor.org/rfc/rfc8941.html#name-items))\n\nThese changes will lead to a patch release in rust and a minor release in typescript (considering we are still in 0.x there)\n\nCloses #202, #203, #195",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

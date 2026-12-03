@@ -1,36 +1,36 @@
 {
-  "status": "degraded",
-  "last_attempted_at": "2026-12-02T05:26:09.282587Z",
-  "last_fully_successful_at": "2026-11-30T20:51:57.828272Z",
+  "status": "healthy",
+  "last_attempted_at": "2026-12-03T09:51:20.622752Z",
+  "last_fully_successful_at": "2026-12-03T09:51:20.622752Z",
   "coverage": {
     "configured": 52,
-    "completed": 51,
-    "fetched": 51,
-    "analyzed": 51,
-    "published": 51,
-    "failed": 1,
+    "completed": 52,
+    "fetched": 52,
+    "analyzed": 52,
+    "published": 52,
+    "failed": 0,
     "required_failed": 0
   },
   "stages": {
     "fetch": {
-      "ok": 51,
-      "failed": 1,
+      "ok": 52,
+      "failed": 0,
       "pending": 0
     },
     "evidence": {
-      "ok": 51,
-      "failed": 1,
+      "ok": 52,
+      "failed": 0,
       "pending": 0
     },
     "analysis": {
-      "ok": 51,
+      "ok": 52,
       "failed": 0,
-      "pending": 1
+      "pending": 0
     },
     "publish": {
-      "ok": 51,
+      "ok": 52,
       "failed": 0,
-      "pending": 1
+      "pending": 0
     }
   },
   "per_source": {
@@ -90,9 +90,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "meta-externalagent--31ab537c34055435"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -153,7 +151,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "cloudflare-blog--8aba33bf0f3a0ab3"
+        "cloudflare-blog--5d6dd87ab6354982"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -164,13 +162,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "datadome-blog--1ec24dcf4ccabb25"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-01-datadome-blog-datadome-report-finds-ai-agents-outpaced-human-shoppers-during-peak-holiday-sale.md"
-      ]
+      "feed_items_written": []
     },
     "akamai-blog": {
       "fetch": "ok",
@@ -179,38 +173,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--0e1eace7c31e109e"
+        "akamai-blog--88442452744b75e9",
+        "akamai-blog--9edae041fdbe6e6b"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-01-akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo.md"
-      ]
+      "feed_items_written": []
     },
     "fastly-blog": {
-      "fetch": "ok",
-      "evidence": "ok",
-      "analysis": "ok",
-      "publish": "ok",
-      "error": null,
-      "evidence_ids": [
-        "fastly-blog--903a62ec50e7948b"
-      ],
-      "events_written": [],
-      "feed_items_written": []
-    },
-    "imperva-blog": {
-      "fetch": "ok",
-      "evidence": "ok",
-      "analysis": "ok",
-      "publish": "ok",
-      "error": null,
-      "evidence_ids": [
-        "imperva-blog--899786a839cd9626"
-      ],
-      "events_written": [],
-      "feed_items_written": []
-    },
-    "human-blog": {
       "fetch": "ok",
       "evidence": "ok",
       "analysis": "ok",
@@ -220,6 +189,30 @@
       "events_written": [],
       "feed_items_written": []
     },
+    "imperva-blog": {
+      "fetch": "ok",
+      "evidence": "ok",
+      "analysis": "ok",
+      "publish": "ok",
+      "error": null,
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
+    },
+    "human-blog": {
+      "fetch": "ok",
+      "evidence": "ok",
+      "analysis": "ok",
+      "publish": "ok",
+      "error": null,
+      "evidence_ids": [
+        "human-blog--69ca8da1882160ee"
+      ],
+      "events_written": [],
+      "feed_items_written": [
+        "content/feed/2026-12-01-human-blog-human-security-measures-123x-surge-in-ai-shopping-agents-over-holiday-weekend.md"
+      ]
+    },
     "uk-cma": {
       "fetch": "ok",
       "evidence": "ok",
@@ -227,7 +220,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--0e9b89a4f36eb85e"
+        "uk-cma--ef16f232f7f3cfe5",
+        "uk-cma--e2439ac44b919747",
+        "uk-cma--53d18e166c955a4e",
+        "uk-cma--14744c157a059f46",
+        "uk-cma--77166688e845f4ad"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -259,16 +256,16 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--8fb0d695a9b2afdd",
-        "eu-commission-digital--282e7f8030a20824",
-        "eu-commission-digital--dd8ee17b1efdaaea",
-        "eu-commission-digital--b31b93b0dd8a13e0",
-        "eu-commission-digital--c8421dfea3b27079",
-        "eu-commission-digital--54d106358883aaef",
-        "eu-commission-digital--ffd4d3c612599538",
-        "eu-commission-digital--409482bcf42f158e",
-        "eu-commission-digital--bb2b81d90507c338",
-        "eu-commission-digital--d90816da8a28fe85"
+        "eu-commission-digital--6275094072fbadce",
+        "eu-commission-digital--21bbd301b2cee22f",
+        "eu-commission-digital--378b6ff0c4ab53d6",
+        "eu-commission-digital--0f899c23d31981e5",
+        "eu-commission-digital--c41113761beb3a17",
+        "eu-commission-digital--402dd44b07461e5e",
+        "eu-commission-digital--de98763727ab27bc",
+        "eu-commission-digital--7c2ab85b869499ff",
+        "eu-commission-digital--1236ca144946e4ea",
+        "eu-commission-digital--dc11bba1696300c2"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -284,12 +281,14 @@
       "feed_items_written": []
     },
     "news-media-alliance": {
-      "fetch": "failed",
-      "evidence": "failed",
-      "analysis": "pending",
-      "publish": "pending",
-      "error": "Client error '403 Forbidden' for url 'https://www.newsmediaalliance.org/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-      "evidence_ids": [],
+      "fetch": "ok",
+      "evidence": "ok",
+      "analysis": "ok",
+      "publish": "ok",
+      "error": null,
+      "evidence_ids": [
+        "news-media-alliance--b068c917ae07a375"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -309,9 +308,18 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "web-bot-auth-repo--e385e99ae81a7d4b",
+        "web-bot-auth-repo--fd2593fcdc1a3852",
+        "web-bot-auth-repo--dbcdbbc67681a626",
+        "web-bot-auth-repo--642674905f56a02c"
+      ],
+      "events_written": [
+        "content/events/2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01.md"
+      ]
     },
     "mcp-spec": {
       "fetch": "ok",
@@ -329,9 +337,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "a2a-spec--4195fcc48d996967"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -342,7 +348,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "ucp-spec--060eae8d326a8072"
+        "ucp-spec--9005e03c76478e93",
+        "ucp-spec--4ccce0a92633390a"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -353,9 +360,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x402-spec--5309a605be8dca5b"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -446,10 +451,12 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--888f6a179cc578b6"
+        "stratechery--f63e9a55a6c50f97"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-02-stratechery-aws-focuses-re-invent-announcements-on-agentic-computing-architecture-and-open-w.md"
+      ]
     },
     "simon-willison": {
       "fetch": "ok",
@@ -458,12 +465,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--88628b7f39bcd65d",
-        "simon-willison--e2af5fcd0c1d94b5",
-        "simon-willison--147f26b1c96e9edb",
-        "simon-willison--9a296b3a912bbec2",
-        "simon-willison--3829451f8b343f3e",
-        "simon-willison--e3f72af2c314ec32"
+        "simon-willison--6613fcd7549e7244",
+        "simon-willison--9177eb6f25386de4",
+        "simon-willison--15399f0331308fd3"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -474,9 +478,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-research--39980d9001293fc9"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -487,7 +489,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--739bd2b95f181578"
+        "openai-blog--7f71fd1beeb6a580",
+        "openai-blog--ae16ed01832345c2",
+        "openai-blog--f24f1ea1f77cccf4"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -529,13 +533,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "ietf-webbotauth-wg--f5469615e348b480"
+        "ietf-webbotauth-wg--d3012e058f5aed8c"
       ],
       "events_written": [
-        "content/events/2026-12-02-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
+        "content/events/2026-12-03-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
       ],
       "feed_items_written": [
-        "content/feed/2026-12-02-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
+        "content/feed/2026-12-03-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
       ]
     },
     "c2pa-specifications": {
@@ -605,22 +609,26 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--a74b2586736d2130"
+        "x-discovery--676d06c7c2256dd0",
+        "x-discovery--b874d234686b84c4",
+        "x-discovery--6b620cbaa376819d"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-01-x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web.md"
+        "content/feed/2026-12-02-x-discovery-ora-emerges-from-stealth-with-75m-valuation-of-435m-to-optimize-websites-for-ai-.md"
       ]
     }
   },
   "events_written": [
-    "content/events/2026-12-02-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
+    "content/events/2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01.md",
+    "content/events/2026-12-03-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-01-datadome-blog-datadome-report-finds-ai-agents-outpaced-human-shoppers-during-peak-holiday-sale.md",
-    "content/feed/2026-12-01-akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo.md",
-    "content/feed/2026-12-02-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md",
-    "content/feed/2026-12-01-x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web.md"
+    "content/feed/2026-12-01-human-blog-human-security-measures-123x-surge-in-ai-shopping-agents-over-holiday-weekend.md",
+    "content/feed/2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01.md",
+    "content/feed/2026-12-02-stratechery-aws-focuses-re-invent-announcements-on-agentic-computing-architecture-and-open-w.md",
+    "content/feed/2026-12-03-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md",
+    "content/feed/2026-12-02-x-discovery-ora-emerges-from-stealth-with-75m-valuation-of-435m-to-optimize-websites-for-ai-.md"
   ],
   "provider": {
     "name": "gemini",
@@ -630,12 +638,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-02",
-    "item_count": 4,
-    "path": "data/daily/2026-12-02.json"
+    "edition_date": "2026-12-03",
+    "item_count": 5,
+    "path": "data/daily/2026-12-03.json"
   },
   "insight_threads": {
-    "thread_count": 420,
+    "thread_count": 434,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -645,9 +653,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 1,
+    "candidate_count": 3,
     "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.092437,
+    "estimated_tool_cost_usd": 0.082882,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
