@@ -148,6 +148,19 @@
         "2026-12-02-x-discovery-ora-emerges-from-stealth-with-75m-valuation-of-435m-to-optimize-websites-for-ai-"
       ]
     },
+    "player:brave": {
+      "kind": "player",
+      "observed_name": "Brave",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--d92f79f30ca9af3e"
+      ],
+      "feed_slugs": [
+        "2026-12-04-x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping"
+      ]
+    },
     "player:browserbase": {
       "kind": "player",
       "observed_name": "Browserbase",
@@ -198,6 +211,19 @@
       ],
       "feed_slugs": [
         "2026-11-24-x-discovery-cais-and-experts-release-accountable-agents-framework-for-pseudonymous-agent-tra"
+      ]
+    },
+    "player:candr media": {
+      "kind": "player",
+      "observed_name": "Candr Media",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--2a6edfa00a3ca78d"
+      ],
+      "feed_slugs": [
+        "2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order"
       ]
     },
     "player:censys": {
@@ -319,6 +345,19 @@
       "feed_slugs": [
         "2026-10-25-c2pa-specifications-c2pa-releases-version-2-5-of-content-provenance-technical-specifications",
         "2026-11-10-c2pa-specifications-c2pa-adds-guidance-for-music-assets-to-provenance-specification-suite"
+      ]
+    },
+    "player:competition and markets authority": {
+      "kind": "player",
+      "observed_name": "Competition and Markets Authority",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--2a6edfa00a3ca78d"
+      ],
+      "feed_slugs": [
+        "2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order"
       ]
     },
     "player:condé nast": {
@@ -1027,6 +1066,19 @@
       ],
       "feed_slugs": [
         "2026-11-25-nist-caisi-nist-caissi-requests-public-comment-on-draft-sp-2400-801-on-si-driven-uplift-eva"
+      ]
+    },
+    "player:news corp": {
+      "kind": "player",
+      "observed_name": "News Corp",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--d92f79f30ca9af3e"
+      ],
+      "feed_slugs": [
+        "2026-12-04-x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping"
       ]
     },
     "player:nieman lab": {
@@ -1901,8 +1953,8 @@
       "kind": "protocol",
       "observed_name": "HTTP",
       "first_seen_at": "2026-10-13T15:36:53.900599Z",
-      "last_seen_at": "2026-11-25T18:27:10.486917Z",
-      "occurrences": 11,
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 13,
       "evidence_ids": [
         "datadome-blog--42fa450a86dba89a",
         "cloudflare-blog--5a2555e77804fad4",
@@ -1914,7 +1966,9 @@
         "ietf-webbotauth-wg--3ceab8e2d13a5934",
         "x-discovery--1630bd929527ed80",
         "google-user-triggered-fetchers--ec688633c7fe780b",
-        "cloudflare-blog--a3079668fb221868"
+        "cloudflare-blog--a3079668fb221868",
+        "google-extended--81725c6cada86bb6",
+        "google-user-triggered-fetchers--6e859c6ff76a181d"
       ],
       "feed_slugs": [
         "2026-10-13-datadome-blog-datadome-benchmark-finds-65-3-of-21-491-tested-sites-fail-to-stop-automated-bots",
@@ -1927,7 +1981,9 @@
         "2026-11-21-ietf-webbotauth-wg-ietf-web-bot-auth-wg-receives-draft-on-reporting-verification-outcomes",
         "2026-11-21-x-discovery-wikipedia-monetizes-ai-scrapes-and-x402-crosses-200-million-bot-payments",
         "2026-11-23-google-user-triggered-fetchers-google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl",
-        "2026-11-25-cloudflare-blog-cloudflare-launches-search-for-agents-with-rfc-10008-query-support"
+        "2026-11-25-cloudflare-blog-cloudflare-launches-search-for-agents-with-rfc-10008-query-support",
+        "2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation",
+        "2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching"
       ]
     },
     "protocol:http 402": {
@@ -2020,6 +2076,32 @@
       ],
       "feed_slugs": [
         "2026-10-26-akamai-blog-akamai-details-rise-of-silent-ai-agents-and-advocates-endpoint-level-cryptograph"
+      ]
+    },
+    "protocol:kya": {
+      "kind": "protocol",
+      "observed_name": "KYA",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "akamai-blog--d568bf4298305167"
+      ],
+      "feed_slugs": [
+        "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
+      ]
+    },
+    "protocol:mastercard agent pay": {
+      "kind": "protocol",
+      "observed_name": "Mastercard Agent Pay",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "akamai-blog--d568bf4298305167"
+      ],
+      "feed_slugs": [
+        "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
       ]
     },
     "protocol:mastercard agent pay for machines": {
@@ -2203,8 +2285,8 @@
       "kind": "protocol",
       "observed_name": "RFC 9421",
       "first_seen_at": "2026-10-20T13:22:00.882558Z",
-      "last_seen_at": "2026-11-25T18:27:10.486917Z",
-      "occurrences": 9,
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 10,
       "evidence_ids": [
         "web-bot-auth-repo--f60849145322fff0",
         "web-bot-auth-repo--f2800be0b3b43903",
@@ -2214,7 +2296,8 @@
         "web-bot-auth-repo--478630190caac379",
         "datadome-blog--da8d7906e0961578",
         "x-discovery--590af0057172938e",
-        "web-bot-auth-repo--31029b05cb6ff41a"
+        "web-bot-auth-repo--31029b05cb6ff41a",
+        "akamai-blog--d568bf4298305167"
       ],
       "feed_slugs": [
         "2026-10-19-web-bot-auth-repo-web-bot-auth-enforces-rfc-9421-duplicate-component-identifier-checks",
@@ -2225,7 +2308,8 @@
         "2026-11-05-web-bot-auth-repo-cloudflare-web-bot-auth-corrects-rsassa-pkcs1-v1-5-signature-algorithm-parameter",
         "2026-11-11-datadome-blog-meta-migrates-muse-agentic-browser-signatures-from-meta-com-to-muse-ai",
         "2026-11-17-x-discovery-google-details-bot-defense-verification-and-cryptographic-signatures-for-google-",
-        "2026-11-25-web-bot-auth-repo-cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial"
+        "2026-11-25-web-bot-auth-repo-cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial",
+        "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
       ]
     },
     "protocol:rfc 9651": {
@@ -2368,13 +2452,15 @@
       "kind": "protocol",
       "observed_name": "UCP",
       "first_seen_at": "2026-11-02T17:52:31.512194Z",
-      "last_seen_at": "2026-11-02T17:52:31.512194Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "ucp-spec--9f1e1582ff89ae60"
+        "ucp-spec--9f1e1582ff89ae60",
+        "akamai-blog--d568bf4298305167"
       ],
       "feed_slugs": [
-        "2026-11-02-ucp-spec-universal-commerce-protocol-backports-ask-capability-to-2026-08-25-release-branc"
+        "2026-11-02-ucp-spec-universal-commerce-protocol-backports-ask-capability-to-2026-08-25-release-branc",
+        "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
       ]
     },
     "protocol:uov": {
@@ -2388,6 +2474,19 @@
       ],
       "feed_slugs": [
         "2026-11-06-cloudflare-research-cloudflare-designs-post-quantum-anonymous-credentials-for-agent-rate-limiting-un"
+      ]
+    },
+    "protocol:visa tap": {
+      "kind": "protocol",
+      "observed_name": "Visa TAP",
+      "first_seen_at": "2026-12-04T16:40:00.398471Z",
+      "last_seen_at": "2026-12-04T16:40:00.398471Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "akamai-blog--d568bf4298305167"
+      ],
+      "feed_slugs": [
+        "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
       ]
     },
     "protocol:webmcp": {

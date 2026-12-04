@@ -554,6 +554,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "agentic-commerce-discovery",
+      "title": "Agentic Commerce Discovery",
+      "thesis": "Unlike traditional crawlers that identify via standard User-Agent headers and obey crawling directives, modern action-oriented AI agents default to masquerading as organic browser traffic, forcing site operators to shift from bot-blocking to granular behavioral governance across discovery, authentication, and checkout.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-reports-meta-muse-drives-majority-of-emerging-agentic-web-traffic"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "agentic-commerce-friction",
       "title": "Agentic Commerce Friction",
       "thesis": "Unlike traditional search crawlers and AI scrapers that declare bot identities and maintain published IP allowlists, emerging consumer agentic browsers blend into ordinary desktop traffic, forcing site operators to rely on client-side browser fingerprinting and behavioral intent analysis rather than declarative protocol-level controls.",
@@ -1013,6 +1026,19 @@
       "last_updated_at": "2026-10-31T14:19:26.797580Z",
       "related_feed_slugs": [
         "x-discovery-penske-media-and-chegg-appeal-dismissal-of-google-ai-overviews-lawsuit"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "ai-scraping-litigation-settlement",
+      "title": "AI Scraping Litigation Settlement",
+      "thesis": "By settling rather than proceeding to a final judgment, the dispute resolves privately, continuing the pattern where high-stakes questions about AI scraping rights and fair use avoid setting definitive judicial precedent.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping"
       ],
       "verified_development_slugs": []
     },
@@ -1599,6 +1625,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "carve-outs-from-robots-txt-enforcement-for-user-directed-real-time-fetching",
+      "title": "Carve Outs From Robots Txt Enforcement For User Directed Real Time Fetching",
+      "thesis": "By assigning Google Lens its own distinct user-agent token rather than routing fetches under generic Googlebot or generic proxy agents, Google gives server operators log visibility into user-initiated visual search queries.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ],
+      "verified_development_slugs": [
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ]
+    },
+    {
       "key": "cdn-crawler-tolling",
       "title": "CDN Crawler Tolling",
       "thesis": "The web is transitioning from voluntary opt-out signals like robots.txt to economic barriers where infrastructure providers and publishers directly enforce payment per crawl through protocols such as x402 and managed edge tolling.",
@@ -1942,6 +1983,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "crawler-consolidation",
+      "title": "Crawler Consolidation",
+      "thesis": "By delisting Storebot-Google, Google signals a shift in how shopping-related content is retrieved or managed in robots.txt, potentially consolidating shopping crawls under general Googlebot tokens or retiring the dedicated crawler identifier.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "google-extended-google-drops-storebot-google-from-common-crawlers-documentation"
+      ],
+      "verified_development_slugs": [
+        "google-drops-storebot-google-from-common-crawlers-documentation"
+      ]
+    },
+    {
       "key": "crawler-identity-spoofing",
       "title": "Crawler Identity Spoofing",
       "thesis": "Relying on user-agent strings for crawler governance has broken down: 80% of AI agents do not declare a reliable identity, and popular identifiers like Meta-ExternalAgent, GPTBot, and ClaudeBot are heavily spoofed to bypass static filters. At the same time, AI agents are shifting from passive crawling of public pages to deep transactional interactions across authentication and checkout flows, blurring the distinction between automated shopping assistants and credential-stuffing bots.",
@@ -2161,6 +2217,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "cryptographic-agent-verification",
+      "title": "Cryptographic Agent Verification",
+      "thesis": "Edge defenses are decoupling sender identity from operational permission: a cryptographic signature proves who operates an agent but does not prove consumer authorization or benevolent intent, shifting bot mitigation toward endpoint-specific behavioral boundaries.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "cryptographic-bot-authentication",
       "title": "Cryptographic Bot Authentication",
       "thesis": "Traditional bot defenses treat non-human automated traffic uniformly, but user-directed agents execute multi-step interactive workflows—such as cart operations and API calls—that break under conventional CAPTCHAs, per-IP rate limits, and endpoint-level filtering unless firewalls explicitly carve out deep, multi-layer exemptions.",
@@ -2359,6 +2428,19 @@
       "last_updated_at": "2026-11-06T15:41:50.881618Z",
       "related_feed_slugs": [
         "cloudflare-research-cloudflare-designs-post-quantum-anonymous-credentials-for-agent-rate-limiting-un"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "decoupling-of-search-impressions-from-referral-traffic",
+      "title": "Decoupling Of Search Impressions From Referral Traffic",
+      "thesis": "AI search visibility is structurally decoupling impression volume from referral traffic, shifting publisher calculus from direct referral ROI to defensive brand exposure and influence monetization that makes opting out economically prohibitive.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order"
       ],
       "verified_development_slugs": []
     },
@@ -2728,6 +2810,21 @@
         "datadome-blog-datadome-highlights-dynamic-intent-scoring-for-ai-agents-following-industry-reco"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "e-commerce-crawling",
+      "title": "E Commerce Crawling",
+      "thesis": "By delisting Storebot-Google, Google signals a shift in how shopping-related content is retrieved or managed in robots.txt, potentially consolidating shopping crawls under general Googlebot tokens or retiring the dedicated crawler identifier.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "google-extended-google-drops-storebot-google-from-common-crawlers-documentation"
+      ],
+      "verified_development_slugs": [
+        "google-drops-storebot-google-from-common-crawlers-documentation"
+      ]
     },
     {
       "key": "edge-assisted-crawling",
@@ -3211,6 +3308,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "granular-action-governance",
+      "title": "Granular Action Governance",
+      "thesis": "Unlike traditional crawlers that identify via standard User-Agent headers and obey crawling directives, modern action-oriented AI agents default to masquerading as organic browser traffic, forcing site operators to shift from bot-blocking to granular behavioral governance across discovery, authentication, and checkout.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-reports-meta-muse-drives-majority-of-emerging-agentic-web-traffic"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "granular-edge-access-control-for-ai",
       "title": "Granular Edge Access Control For AI",
       "thesis": "Edge security providers are formalizing the separation between unreciprocated content harvesting for model training and real-time proxy traffic acting on behalf of interactive users, shifting access control from binary IP-or-user-agent blocking to operational intent classification.",
@@ -3261,6 +3371,21 @@
         "x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "granular-user-agent-attribution-for-multi-modal-and-visual-search-features",
+      "title": "Granular User Agent Attribution For Multi Modal And Visual Search Features",
+      "thesis": "By assigning Google Lens its own distinct user-agent token rather than routing fetches under generic Googlebot or generic proxy agents, Google gives server operators log visibility into user-initiated visual search queries.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ],
+      "verified_development_slugs": [
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ]
     },
     {
       "key": "hardening-and-cross-runtime-parity-between-rust-and-typescript-bot-authentication-libraries",
@@ -4652,6 +4777,19 @@
       ]
     },
     {
+      "key": "protocol-neutral-edge-enforcement",
+      "title": "Protocol Neutral Edge Enforcement",
+      "thesis": "Edge defenses are decoupling sender identity from operational permission: a cryptographic signature proves who operates an agent but does not prove consumer authorization or benevolent intent, shifting bot mitigation toward endpoint-specific behavioral boundaries.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "proxy-attribution-transparency",
       "title": "Proxy Attribution Transparency",
       "thesis": "By incorporating developer platforms and automation runtimes like Apps Script and App Engine alongside visual proxies and diagnostic tools, Google explicitly expands its public taxonomy of user-triggered traffic that ignores robots.txt, shifting enforcement responsibility toward identifying embedded project IDs and filing abuse reports.",
@@ -4702,6 +4840,19 @@
       "last_updated_at": "2026-10-23T13:06:31.696700Z",
       "related_feed_slugs": [
         "x-discovery-news-media-alliance-demands-meta-withdraw-ai-scraping-terms-for-business-account"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "publisher-browser-licensing",
+      "title": "Publisher Browser Licensing",
+      "thesis": "By settling rather than proceeding to a final judgment, the dispute resolves privately, continuing the pattern where high-stakes questions about AI scraping rights and fair use avoid setting definitive judicial precedent.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping"
       ],
       "verified_development_slugs": []
     },
@@ -4758,6 +4909,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "publisher-reluctance-to-execute-ai-opt-outs-due-to-competitive-risk",
+      "title": "Publisher Reluctance To Execute AI Opt Outs Due To Competitive Risk",
+      "thesis": "AI search visibility is structurally decoupling impression volume from referral traffic, shifting publisher calculus from direct referral ROI to defensive brand exposure and influence monetization that makes opting out economically prohibitive.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "publisher-traffic-loss-disputes",
       "title": "Publisher Traffic Loss Disputes",
       "thesis": "Publishers challenging search engines over AI summaries face significant judicial resistance when attempting to claim breach of implied contract or economic entitlement in the absence of a binding, formal commercial agreement.",
@@ -4784,6 +4948,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "regional-agent-verification-friction",
+      "title": "Regional Agent Verification Friction",
+      "thesis": "Unlike traditional crawlers that identify via standard User-Agent headers and obey crawling directives, modern action-oriented AI agents default to masquerading as organic browser traffic, forcing site operators to shift from bot-blocking to granular behavioral governance across discovery, authentication, and checkout.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-reports-meta-muse-drives-majority-of-emerging-agentic-web-traffic"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "regulatory-attestation-barriers",
       "title": "Regulatory Attestation Barriers",
       "thesis": "Enterprise boundaries around agent access are segregating read-only discovery from transactional execution, driven by regulatory attestation requirements and disintermediation defense rather than mere server scraping load.",
@@ -4793,6 +4970,19 @@
       "last_updated_at": "2026-11-12T16:36:29.095235Z",
       "related_feed_slugs": [
         "x-discovery-united-airlines-blocks-personal-ai-agents-from-completing-flight-bookings"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "regulatory-mandated-platform-transparency",
+      "title": "Regulatory Mandated Platform Transparency",
+      "thesis": "AI search visibility is structurally decoupling impression volume from referral traffic, shifting publisher calculus from direct referral ROI to defensive brand exposure and influence monetization that makes opting out economically prohibitive.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order"
       ],
       "verified_development_slugs": []
     },
@@ -5443,6 +5633,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "stealth-agent-traffic",
+      "title": "Stealth Agent Traffic",
+      "thesis": "Unlike traditional crawlers that identify via standard User-Agent headers and obey crawling directives, modern action-oriented AI agents default to masquerading as organic browser traffic, forcing site operators to shift from bot-blocking to granular behavioral governance across discovery, authentication, and checkout.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-reports-meta-muse-drives-majority-of-emerging-agentic-web-traffic"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "stealth-crawler-regulation",
       "title": "Stealth Crawler Regulation",
       "thesis": "Publishers and content creators are coordinating broad multi-industry legislative coalitions to push statutory bans against deceptive or unannounced automated scraping.",
@@ -5661,6 +5864,19 @@
       "last_updated_at": "2026-10-31T14:19:26.797580Z",
       "related_feed_slugs": [
         "x-discovery-google-microsoft-anthropic-and-openai-back-shared-robots-txt-ai-training-opt-out"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "transactional-agent-delegation",
+      "title": "Transactional Agent Delegation",
+      "thesis": "Edge defenses are decoupling sender identity from operational permission: a cryptographic signature proves who operates an agent but does not prove consumer authorization or benevolent intent, shifting bot mitigation toward endpoint-specific behavioral boundaries.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-04T16:40:00.398471Z",
+      "last_updated_at": "2026-12-04T16:40:00.398471Z",
+      "related_feed_slugs": [
+        "akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
       ],
       "verified_development_slugs": []
     },

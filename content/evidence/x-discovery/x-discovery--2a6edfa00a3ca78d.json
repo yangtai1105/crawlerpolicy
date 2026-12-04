@@ -1,0 +1,59 @@
+{
+  "evidence_id": "x-discovery--2a6edfa00a3ca78d",
+  "source": "x-discovery",
+  "source_url": "https://x.com/Digiday/status/2128512270233715035",
+  "supporting_urls": [
+    "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/"
+  ],
+  "published_at": "2026-12-03T15:30:45Z",
+  "detected_at": "2026-12-04T16:40:00.398471Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--2a6edfa00a3ca78d.json",
+  "content_hash": "sha256:bba3be700acf48afd8b19e2cd0793ebd593d3818d4c03059fc575161d3a732e8",
+  "external_id": "2128512270233715035",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Publishers assess Google's new AI search click data",
+  "content": "X author: @Digiday\n\nPublishers are assessing Google's new AI search click data to inform traffic forecasts, GEO strategies and AI search opt-out decisions.\n\nLinked sources:\n- https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "Digiday",
+    "post_url": "https://x.com/Digiday/status/2128512270233715035",
+    "linked_urls": [
+      "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/"
+    ],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the previously seen items cover publishers assessing Google's new AI search click data for traffic forecasts and opt-out decisions."
+    },
+    "linked_articles": [
+      {
+        "url": "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/",
+        "final_url": "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/",
+        "method": "readability",
+        "chars": 13207,
+        "sha256": "fc852419179232df79f29571dc115615d694303d2cf54fe4e4ae4e01bd22dfd7",
+        "saved_copy": "https://github.com/yangtai1105/crawlerpolicy-archive/blob/main/articles/2026-12-03/x-discovery--2a6edfa00a3ca78d-1.md"
+      }
+    ],
+    "fact_coverage": {
+      "figures_in_source": 10,
+      "figures_kept": 2,
+      "missing": [
+        "25%",
+        "250,000",
+        "$20 million",
+        "50",
+        "90",
+        "65%",
+        "3,000",
+        "106,000"
+      ]
+    }
+  }
+}

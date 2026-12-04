@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--d92f79f30ca9af3e",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2128799834396148130",
+  "supporting_urls": [
+    "https://www.reuters.com/legal/litigation/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-ai-2026-12-03/"
+  ],
+  "published_at": "2026-12-04T10:33:26Z",
+  "detected_at": "2026-12-04T16:40:00.398471Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--d92f79f30ca9af3e.json",
+  "content_hash": "sha256:d52de7fa1456eb8a6099a36f57f21a98de1a6ecad53ba9b9523438e2cba8ca53",
+  "external_id": "2128799834396148130",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "News Corp and Brave settle copyright dispute",
+  "content": "X author: @pressgazette\n\nNews Corp and Brave have settled their US copyright dispute over news article scraping for AI. The settlement ends the litigation between the publisher and the AI browser company.\n\nLinked sources:\n- https://www.reuters.com/legal/litigation/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-ai-2026-12-03/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2128799834396148130",
+    "linked_urls": [
+      "https://www.reuters.com/legal/litigation/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-ai-2026-12-03/"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "No previously listed items cover the copyright dispute settlement between News Corp and Brave over AI news article scraping."
+    },
+    "linked_articles": [
+      {
+        "url": "https://www.reuters.com/legal/litigation/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-ai-2026-12-03/",
+        "error": "PermissionError: robots.txt disallows this URL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--dcfa4bd823ad394d",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+  "supporting_urls": [],
+  "published_at": "2026-12-03T23:59:21Z",
+  "detected_at": "2026-12-04T16:40:00.398471Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--dcfa4bd823ad394d.json",
+  "content_hash": "sha256:c030df34ebd317c004aed3a8483fbccc75f6504dd7aa6e549ba8ae777b2812b1",
+  "external_id": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+  "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column\">added in Datasette 1.0a47</a>), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>\n<p> </p>\n\n<p>In this video I used this <code>uvx</code> command to launch Datasette without needing to first install it:</p>\n<pre><code>uvx --pre datasette sightings.db --create --root\n</code></pre>\n<p>The <code>--pre</code> gets me the latest Datasette alpha, <code>--create</code> causes it to create that <code>sightings.db</code> database if it does not yet exist, and the <code>--root</code> option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

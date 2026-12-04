@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ucp-spec--e7820f5de9b82c0a",
+  "source": "ucp-spec",
+  "source_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/903",
+  "supporting_urls": [],
+  "published_at": "2026-12-03T21:35:49Z",
+  "detected_at": "2026-12-04T16:40:00.398471Z",
+  "content_path": "content/evidence/ucp-spec/ucp-spec--e7820f5de9b82c0a.json",
+  "content_hash": "sha256:8174862c3a55d945281dfaa89d3c69aafc449f5a240d68b00ada989075f14c5c",
+  "external_id": "pr:903",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #903: fix(schema): clean up Order directional annotations and webhook doc resolution",
+  "content": "## Summary\n\n`Order` (`dev.ucp.shopping.order`, defined in `source/schemas/shopping/order.json`) is a business-emitted current-state snapshot returned by `GET /orders/{id}` and pushed by the business via `order_event_webhook`; unlike `checkout.json` and `cart.json`, there are no client `create` or `update` request operations on `Order`.\n\nPreviously, `source/schemas/shopping/order.json` and several `dev.ucp.shopping.order` extension overlays carried stray `\"ucp_request\": \"omit\"` or redundant `\"ucp_response\": \"optional\"` annotations, and `main.py`'s `method_fields` macro resolved OpenAPI 3.1 `webhooks` `requestBody` schemas in the `request` direction rather than the `response` direction (Business to Platform).\n\nThis caused two concrete issues:\n1. **Order Event Webhook specification table (`docs/specification/shopping/order/index.md`)**: Because OpenAPI 3.1 webhooks declare their payload under `requestBody`, `method_fields('order_event_webhook', ...)` resolved `order.json` in request mode, stripping `currency`, `policies`, and `attribution` (as well as request-omitted fields on shared types) from the rendered **Order Event Webhook Inputs** table even though webhook deliveries carry the full `Order` snapshot.\n2. **Inconsistent Requirement column in schema reference tables**: `Order` and its overlays displayed `; omitted in requests` on a subset of fields while all other `Order` fields did not.\n\n## Changes\n- Remove the three stray `\"ucp_request\": \"omit\"` annotations from `currency`, `policies`, and `attribution` in `source/schemas/shopping/order.json`.\n- Remove the redundant `\"ucp_response\": \"optional\"` annotation from `$defs[\"dev.ucp.shopping.order\"].properties.payment` in `source/schemas/common/payment_terms.json`.\n- Remove matching copy-pasted `\"ucp_request\": \"omit\"` / redundant `\"ucp_response\": \"optional\"` annotations from the `dev.ucp.shopping.order` overlays in `source/schemas/shopping/policy_return.json` and `source/schemas/shopping/purchase_options.json`.\n- Update `main.py` (`_find_operation`, `_operation_directions`, `method_fields`) so OpenAPI `webhooks` bodies resolve in the `response` direction (Business-authored) while keeping the `**Inputs**` transport heading, with unit test coverage in `scripts/test_schema_tables.py`.\n- Document the `Business-authored entities` convention (including extensions targeting them) in `docs/documentation/schema-authoring.md`.\n\n## Verification\n- `ucp-schema lint source/` passes (`170 files checked, all passed`).\n- `uv run python scripts/test_schema_tables.py` passes (`95 passed, 0 failed`), including `test_webhook_body_resolves_as_response`.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
