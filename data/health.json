@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-04T16:40:00.398471Z",
-  "last_fully_successful_at": "2026-12-04T16:40:00.398471Z",
+  "last_attempted_at": "2026-12-05T16:50:23.637927Z",
+  "last_fully_successful_at": "2026-12-05T16:50:23.637927Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -60,15 +60,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "google-extended--81725c6cada86bb6"
-      ],
-      "events_written": [
-        "content/events/2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "perplexitybot": {
       "fetch": "ok",
@@ -156,9 +150,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-blog--9d87590d84b62def"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -178,16 +170,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "akamai-blog--7b66e36171047df9",
-        "akamai-blog--4ed603c8e0258288",
-        "akamai-blog--d568bf4298305167",
-        "akamai-blog--dde3f09af58a296a"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he.md"
-      ]
+      "feed_items_written": []
     },
     "fastly-blog": {
       "fetch": "ok",
@@ -205,9 +190,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "imperva-blog--d0d3c3c86d23c1a6"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -218,11 +201,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "human-blog--4b3ccf0245e48e79"
+        "human-blog--07ec9301dcc68cb3"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-11-25-human-blog-human-security-reports-meta-muse-drives-majority-of-emerging-agentic-web-traffic.md"
+        "content/feed/2026-12-01-human-blog-human-security-projects-150x-surge-in-agentic-retail-traffic-during-holiday-shop.md"
       ]
     },
     "uk-cma": {
@@ -231,17 +214,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "uk-cma--6c18e50fca91426b",
-        "uk-cma--f2757d7be557b0c6",
-        "uk-cma--d63427eb05eeb7ba",
-        "uk-cma--31578b0d0a5c1015",
-        "uk-cma--df8c2cdb0dc24756",
-        "uk-cma--95e729e3d167442d",
-        "uk-cma--b9ae5629523bf304",
-        "uk-cma--32c8149cc321054c",
-        "uk-cma--04df9c9ff88448ff"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -272,15 +245,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--dce34d3491260283",
-        "eu-commission-digital--47eca06ea11eea31",
-        "eu-commission-digital--04ab006b121908fe",
-        "eu-commission-digital--b7cc1ced3f4a79ab",
-        "eu-commission-digital--9afbafdd4e1733d2",
-        "eu-commission-digital--f127da1de7783b95",
-        "eu-commission-digital--a8d15f396795b775",
-        "eu-commission-digital--837e404c3ce56e89",
-        "eu-commission-digital--0df5a962f6e87211"
+        "eu-commission-digital--59a0fcce0bdba2e2",
+        "eu-commission-digital--935e3acd0ebd79f6",
+        "eu-commission-digital--88f1cad53c205fd2"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -321,7 +288,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "web-bot-auth-repo--9a7e87591c46c804"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -351,9 +320,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ucp-spec--e7820f5de9b82c0a"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -403,15 +370,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "google-user-triggered-fetchers--6e859c6ff76a181d"
-      ],
-      "events_written": [
-        "content/events/2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "nist-caisi": {
       "fetch": "ok",
@@ -460,11 +421,12 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--1181b97ba293f2e2",
-        "stratechery--9fb144c839603b39"
+        "stratechery--2afabe6539b5ae60"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-04-stratechery-stratechery-assesses-agentic-commerce-paradigms-and-aws-agent-infrastructure.md"
+      ]
     },
     "simon-willison": {
       "fetch": "ok",
@@ -473,8 +435,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--dcfa4bd823ad394d",
-        "simon-willison--e17b9fb9e044592f"
+        "simon-willison--69e90ece6d9f7f99",
+        "simon-willison--217cca183915da14",
+        "simon-willison--73f1ea6cd62ba6e2",
+        "simon-willison--0408b7d22ed9edba"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -495,11 +459,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "openai-blog--b2a1f3629273ec6e",
-        "openai-blog--17367a8e76a8459b",
-        "openai-blog--449a0a7240fd164e"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -529,9 +489,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "google-search-central-blog--557db325b6ab6f6a"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -542,10 +500,14 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "ietf-webbotauth-wg--df78bc6311ba5e69"
+        "ietf-webbotauth-wg--280a4afd84d4e949"
       ],
-      "events_written": [],
-      "feed_items_written": []
+      "events_written": [
+        "content/events/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
+      ]
     },
     "c2pa-specifications": {
       "fetch": "ok",
@@ -603,9 +565,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-radar-ai-insights--f814371978783c08"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -616,27 +576,26 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--d92f79f30ca9af3e",
-        "x-discovery--2a6edfa00a3ca78d"
+        "x-discovery--4d458427a53ac23d",
+        "x-discovery--e6a36bfe3dca3556",
+        "x-discovery--30a0a06a2673a5a5"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-04-x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping.md",
-        "content/feed/2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order.md"
+        "content/feed/2026-12-05-x-discovery-search-engine-land-highlights-assistive-agent-optimization-for-ai-driven-purchas.md",
+        "content/feed/2026-12-05-x-discovery-previsible-data-shows-chatgpt-directs-28-8-of-referral-traffic-to-internal-site-.md"
       ]
     }
   },
   "events_written": [
-    "content/events/2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation.md",
-    "content/events/2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching.md"
+    "content/events/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation.md",
-    "content/feed/2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he.md",
-    "content/feed/2026-11-25-human-blog-human-security-reports-meta-muse-drives-majority-of-emerging-agentic-web-traffic.md",
-    "content/feed/2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching.md",
-    "content/feed/2026-12-04-x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping.md",
-    "content/feed/2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order.md"
+    "content/feed/2026-12-01-human-blog-human-security-projects-150x-surge-in-agentic-retail-traffic-during-holiday-shop.md",
+    "content/feed/2026-12-04-stratechery-stratechery-assesses-agentic-commerce-paradigms-and-aws-agent-infrastructure.md",
+    "content/feed/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md",
+    "content/feed/2026-12-05-x-discovery-search-engine-land-highlights-assistive-agent-optimization-for-ai-driven-purchas.md",
+    "content/feed/2026-12-05-x-discovery-previsible-data-shows-chatgpt-directs-28-8-of-referral-traffic-to-internal-site-.md"
   ],
   "provider": {
     "name": "gemini",
@@ -646,24 +605,24 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-04",
+    "edition_date": "2026-12-05",
     "item_count": 5,
-    "path": "data/daily/2026-12-04.json"
+    "path": "data/daily/2026-12-05.json"
   },
   "insight_threads": {
-    "thread_count": 450,
+    "thread_count": 459,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
     "status": "ok",
-    "proposed": 1,
+    "proposed": 0,
     "error": ""
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 2,
+    "candidate_count": 3,
     "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.108108,
+    "estimated_tool_cost_usd": 0.108685,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

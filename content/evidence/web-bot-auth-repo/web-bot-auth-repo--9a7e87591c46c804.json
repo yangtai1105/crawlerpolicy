@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--9a7e87591c46c804",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/219",
+  "supporting_urls": [],
+  "published_at": "2026-12-04T17:08:01Z",
+  "detected_at": "2026-12-05T16:50:23.637927Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--9a7e87591c46c804.json",
+  "content_hash": "sha256:0d36061adbdf84f663f33ecc4d554225db8512f1a3297532bd1a60ef2f8b3a54",
+  "external_id": "pr:219",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #219: ML-DSA-44",
+  "content": "Well, a large change, which I spitted across multiple commits.\r\n\r\nThe main goal is to have ML-DSA-44 support. This also includes having multi signature ed25519/ml-dsa-44 support on the same header.\r\n\r\nThis PR does:\r\n1. update typescript library\r\n2. generate test vectors\r\n3. update rust library\r\n4. refactor rust library to allow multi signature support\r\n5. ensure that rust support multiple crypto stacks (not only rust crypto)\r\n6. update the demo website to support ml-dsa and multiple signatures\r\nsuperseed #218 \r\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

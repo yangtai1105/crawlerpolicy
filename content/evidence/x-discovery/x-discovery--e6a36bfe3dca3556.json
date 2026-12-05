@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--e6a36bfe3dca3556",
+  "source": "x-discovery",
+  "source_url": "https://x.com/sengineland/status/2129007594459005181",
+  "supporting_urls": [
+    "https://searchengineland.com/ai-agents-are-expanding-seos-role-from-discovery-to-purchase-503124"
+  ],
+  "published_at": "2026-12-05T00:19:00Z",
+  "detected_at": "2026-12-05T16:50:23.637927Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--e6a36bfe3dca3556.json",
+  "content_hash": "sha256:0e1deeb62cff903ae05ddfaa37bf3da408ba1d53bcabf3487ed2a83736ad64e7",
+  "external_id": "2129007594459005181",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "AI agents expanding SEO role from discovery through purchase and fulfillment",
+  "content": "X author: @sengineland\n\nSearch Engine Land published analysis on how AI agents handling purchases require assistive agent optimization (AAO) extending beyond initial discovery.\n\nLinked sources:\n- https://searchengineland.com/ai-agents-are-expanding-seos-role-from-discovery-to-purchase-503124",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "sengineland",
+    "post_url": "https://x.com/sengineland/status/2129007594459005181",
+    "linked_urls": [
+      "https://searchengineland.com/ai-agents-are-expanding-seos-role-from-discovery-to-purchase-503124"
+    ],
+    "provider_citations": [],
+    "front": "agents-identity",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "This is the first coverage of Search Engine Land's analysis on assistive agent optimization (AAO) and the shifting scope of SEO across the full purchase cycle."
+    },
+    "linked_articles": [
+      {
+        "url": "https://searchengineland.com/ai-agents-are-expanding-seos-role-from-discovery-to-purchase-503124",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://searchengineland.com/ai-agents-are-expanding-seos-role-from-discovery-to-purchase-503124'\nFor more information check: https://developer.m"
+      }
+    ]
+  }
+}

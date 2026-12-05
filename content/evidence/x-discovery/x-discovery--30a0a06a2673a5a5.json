@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--30a0a06a2673a5a5",
+  "source": "x-discovery",
+  "source_url": "https://x.com/sengineland/status/2129244589961732510",
+  "supporting_urls": [
+    "https://searchengineland.com/guide/internal-site-search-is-the-new-landing-page-for-ai-referral-traffic"
+  ],
+  "published_at": "2026-12-05T16:00:44Z",
+  "detected_at": "2026-12-05T16:50:23.637927Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--30a0a06a2673a5a5.json",
+  "content_hash": "sha256:2fd75dcf10545b623f6fce597ad8741536a6d8a2603eafaa6b1e0a14663ab407",
+  "external_id": "2129244589961732510",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "ChatGPT sends 28.8% of referral traffic to internal site search pages",
+  "content": "X author: @sengineland\n\nPer Previsible data reported by Search Engine Land, ChatGPT directs 28.8% of its referral traffic to publishers' internal /search?q= pages.\n\nLinked sources:\n- https://searchengineland.com/guide/internal-site-search-is-the-new-landing-page-for-ai-referral-traffic",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "sengineland",
+    "post_url": "https://x.com/sengineland/status/2129244589961732510",
+    "linked_urls": [
+      "https://searchengineland.com/guide/internal-site-search-is-the-new-landing-page-for-ai-referral-traffic"
+    ],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the listed items cover Previsible's findings on ChatGPT directing nearly 29% of its referral traffic to internal site search pages."
+    },
+    "linked_articles": [
+      {
+        "url": "https://searchengineland.com/guide/internal-site-search-is-the-new-landing-page-for-ai-referral-traffic",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://searchengineland.com/guide/internal-site-search-is-the-new-landing-page-for-ai-referral-traffic'\nFor more information check: https://deve"
+      }
+    ]
+  }
+}
