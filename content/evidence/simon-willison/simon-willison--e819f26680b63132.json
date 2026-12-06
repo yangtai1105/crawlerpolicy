@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--e819f26680b63132",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "supporting_urls": [],
+  "published_at": "2026-12-05T23:12:52Z",
+  "detected_at": "2026-12-06T16:50:19.188821Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--e819f26680b63132.json",
+  "content_hash": "sha256:5bb7de6b93efc3bded16cb25e31fcfb97bab90e00a09deb74248830e65cafc58",
+  "external_id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "datasette-llm 0.2a0",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>\n<pre><code>datasette llm keys set openai\n# Paste key here\n</code></pre>\n<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or <code>uv tool install datasette</code> followed by the plugin then LLM would not be on your <code>$PATH</code>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

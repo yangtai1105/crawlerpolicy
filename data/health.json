@@ -1,14 +1,14 @@
 {
-  "status": "healthy",
-  "last_attempted_at": "2026-12-05T16:50:23.637927Z",
+  "status": "degraded",
+  "last_attempted_at": "2026-12-06T16:50:19.188821Z",
   "last_fully_successful_at": "2026-12-05T16:50:23.637927Z",
   "coverage": {
     "configured": 52,
-    "completed": 52,
+    "completed": 51,
     "fetched": 52,
-    "analyzed": 52,
-    "published": 52,
-    "failed": 0,
+    "analyzed": 51,
+    "published": 51,
+    "failed": 1,
     "required_failed": 0
   },
   "stages": {
@@ -18,19 +18,19 @@
       "pending": 0
     },
     "evidence": {
-      "ok": 52,
+      "ok": 51,
       "failed": 0,
-      "pending": 0
+      "pending": 1
     },
     "analysis": {
-      "ok": 52,
+      "ok": 51,
       "failed": 0,
-      "pending": 0
+      "pending": 1
     },
     "publish": {
-      "ok": 52,
+      "ok": 51,
       "failed": 0,
-      "pending": 0
+      "pending": 1
     }
   },
   "per_source": {
@@ -200,13 +200,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "human-blog--07ec9301dcc68cb3"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-01-human-blog-human-security-projects-150x-surge-in-agentic-retail-traffic-during-holiday-shop.md"
-      ]
+      "feed_items_written": []
     },
     "uk-cma": {
       "fetch": "ok",
@@ -244,11 +240,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "eu-commission-digital--59a0fcce0bdba2e2",
-        "eu-commission-digital--935e3acd0ebd79f6",
-        "eu-commission-digital--88f1cad53c205fd2"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -288,9 +280,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "web-bot-auth-repo--9a7e87591c46c804"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -420,13 +410,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stratechery--2afabe6539b5ae60"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-04-stratechery-stratechery-assesses-agentic-commerce-paradigms-and-aws-agent-infrastructure.md"
-      ]
+      "feed_items_written": []
     },
     "simon-willison": {
       "fetch": "ok",
@@ -435,10 +421,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--69e90ece6d9f7f99",
-        "simon-willison--217cca183915da14",
-        "simon-willison--73f1ea6cd62ba6e2",
-        "simon-willison--0408b7d22ed9edba"
+        "simon-willison--ab6fd9b3d2a28c17",
+        "simon-willison--e819f26680b63132",
+        "simon-willison--8ddebf0bfcfcc5dd"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -499,15 +484,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ietf-webbotauth-wg--280a4afd84d4e949"
-      ],
-      "events_written": [
-        "content/events/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "c2pa-specifications": {
       "fetch": "ok",
@@ -571,32 +550,17 @@
     },
     "x-discovery": {
       "fetch": "ok",
-      "evidence": "ok",
-      "analysis": "ok",
-      "publish": "ok",
+      "evidence": "pending",
+      "analysis": "pending",
+      "publish": "pending",
       "error": null,
-      "evidence_ids": [
-        "x-discovery--4d458427a53ac23d",
-        "x-discovery--e6a36bfe3dca3556",
-        "x-discovery--30a0a06a2673a5a5"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-05-x-discovery-search-engine-land-highlights-assistive-agent-optimization-for-ai-driven-purchas.md",
-        "content/feed/2026-12-05-x-discovery-previsible-data-shows-chatgpt-directs-28-8-of-referral-traffic-to-internal-site-.md"
-      ]
+      "feed_items_written": []
     }
   },
-  "events_written": [
-    "content/events/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md"
-  ],
-  "feed_items_written": [
-    "content/feed/2026-12-01-human-blog-human-security-projects-150x-surge-in-agentic-retail-traffic-during-holiday-shop.md",
-    "content/feed/2026-12-04-stratechery-stratechery-assesses-agentic-commerce-paradigms-and-aws-agent-infrastructure.md",
-    "content/feed/2026-12-05-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-.md",
-    "content/feed/2026-12-05-x-discovery-search-engine-land-highlights-assistive-agent-optimization-for-ai-driven-purchas.md",
-    "content/feed/2026-12-05-x-discovery-previsible-data-shows-chatgpt-directs-28-8-of-referral-traffic-to-internal-site-.md"
-  ],
+  "events_written": [],
+  "feed_items_written": [],
   "provider": {
     "name": "gemini",
     "status": "ok",
@@ -604,10 +568,10 @@
   },
   "derived_errors": [],
   "daily_brief": {
-    "status": "published",
-    "edition_date": "2026-12-05",
-    "item_count": 5,
-    "path": "data/daily/2026-12-05.json"
+    "status": "quiet",
+    "edition_date": "2026-12-06",
+    "item_count": 0,
+    "path": "data/daily/2026-12-06.json"
   },
   "insight_threads": {
     "thread_count": 459,
@@ -620,11 +584,11 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 3,
-    "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.108685,
+    "candidate_count": 1,
+    "x_search_calls": 4,
+    "estimated_tool_cost_usd": 0.094264,
     "sources_configured": 1,
-    "sources_completed": 1,
+    "sources_completed": 0,
     "sources_failed": 0,
     "sources_skipped_by_cap": 0
   }
