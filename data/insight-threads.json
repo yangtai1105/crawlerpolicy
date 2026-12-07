@@ -1968,6 +1968,21 @@
       ]
     },
     {
+      "key": "continued-proliferation-of-modular-specification-drafts-within-the-ietf-web-bot-auth-wg",
+      "title": "Continued Proliferation Of Modular Specification Drafts Within The Ietf Web Bot Auth Wg",
+      "thesis": "The introduction of provider initiation assertions indicates an evolving focus on how automated sessions originate, complementing ongoing working group efforts around message signatures, identity anchors, and capacity management.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-07T21:27:20.230979Z",
+      "last_updated_at": "2026-12-07T21:27:20.230979Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft"
+      ]
+    },
+    {
       "key": "contractual-normalization-of-web-scraping",
       "title": "Contractual Normalization Of Web Scraping",
       "thesis": "Platform terms of service are increasingly adapting legal language to provide explicit contractual authorization for automated data ingestion, bridging the gap between platform operations and web scraping for model training and indexing.",
@@ -2415,6 +2430,19 @@
         "cloudflare-web-bot-auth-corrects-rsassa-pkcs1-v1-5-signature-algorithm-parameter",
         "cloudflare-web-bot-auth-enforces-rfc-9110-empty-host-checks-on-signature-agent-u"
       ]
+    },
+    {
+      "key": "dataset-provenance-auditing",
+      "title": "Dataset Provenance Auditing",
+      "thesis": "Relying strictly on direct CCBot identifiers often fails to detect Common Crawl material in downstream AI training sets, requiring more nuanced testing methodologies to trace web crawl data through training pipelines.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-07T21:27:20.230979Z",
+      "last_updated_at": "2026-12-07T21:27:20.230979Z",
+      "related_feed_slugs": [
+        "x-discovery-common-crawl-releases-guide-on-testing-ai-training-sets-for-ccbot-data"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "declarative-content-retention-tracking",
@@ -5726,6 +5754,21 @@
       ]
     },
     {
+      "key": "standardizing-provider-initiation-and-provenance-mechanisms-for-automated-web-clients",
+      "title": "Standardizing Provider Initiation And Provenance Mechanisms For Automated Web Clients",
+      "thesis": "The introduction of provider initiation assertions indicates an evolving focus on how automated sessions originate, complementing ongoing working group efforts around message signatures, identity anchors, and capacity management.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-07T21:27:20.230979Z",
+      "last_updated_at": "2026-12-07T21:27:20.230979Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft"
+      ]
+    },
+    {
       "key": "standards-convergence",
       "title": "Standards Convergence",
       "thesis": "Cryptographic authentication across modern runtimes requires verifier libraries to tolerate both legacy JOSE registrations and newer RFC algorithm identifiers to prevent ecosystem fragmentation between standard Node.js crypto outputs and verification gateways.",
@@ -5972,6 +6015,19 @@
       "last_updated_at": "2026-12-02T05:26:09.282587Z",
       "related_feed_slugs": [
         "x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "training-data-detection-methodologies",
+      "title": "Training Data Detection Methodologies",
+      "thesis": "Relying strictly on direct CCBot identifiers often fails to detect Common Crawl material in downstream AI training sets, requiring more nuanced testing methodologies to trace web crawl data through training pipelines.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-07T21:27:20.230979Z",
+      "last_updated_at": "2026-12-07T21:27:20.230979Z",
+      "related_feed_slugs": [
+        "x-discovery-common-crawl-releases-guide-on-testing-ai-training-sets-for-ccbot-data"
       ],
       "verified_development_slugs": []
     },

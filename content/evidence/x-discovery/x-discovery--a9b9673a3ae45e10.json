@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--a9b9673a3ae45e10",
+  "source": "x-discovery",
+  "source_url": "https://x.com/CommonCrawl/status/2129944911038632107",
+  "supporting_urls": [
+    "https://commoncrawl.org/"
+  ],
+  "published_at": "2026-12-07T14:23:33Z",
+  "detected_at": "2026-12-07T21:27:20.230979Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--a9b9673a3ae45e10.json",
+  "content_hash": "sha256:84269be0fafdaf5c8bd1ff5cd7f903be1499b2ed70ceeb8a358958fc0c0ce39b",
+  "external_id": "2129944911038632107",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Common Crawl publishes guidance on testing its impact on AI answers",
+  "content": "X author: @CommonCrawl\n\nCommon Crawl Foundation published a guide by Stephen Burns explaining why most CCBot-only tests return empty results and how to design effective tests to detect use of Common Crawl data in AI training.\n\nLinked sources:\n- https://commoncrawl.org/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "CommonCrawl",
+    "post_url": "https://x.com/CommonCrawl/status/2129944911038632107",
+    "linked_urls": [
+      "https://commoncrawl.org/"
+    ],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Common Crawl's newly published guide on testing AI training data impacts is not covered by any previously seen items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://commoncrawl.org/",
+        "error": "ValueError: no article body in static HTML (63 chars)"
+      }
+    ]
+  }
+}
