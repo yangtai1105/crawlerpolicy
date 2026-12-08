@@ -1,0 +1,15 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "robots-txt",
+  "stance": "The authority of robots.txt is being constrained as platform operators shift fetching mechanisms into user-directed categories that explicitly bypass standard exclusion directives while reducing visibility into dedicated commercial crawlers.",
+  "adoption_shape": "Google selectively dismantled documentation for its specialized shopping crawler Storebot-Google while preserving entries for Googlebot and GoogleOther, concentrating formal robots.txt management around core crawl engines and away from dedicated product scraping.",
+  "new_entrants": "Google-Lens has entered documentation as a designated user-triggered fetcher, securing URL-fetching capability for image-driven search inputs under a mechanism that operates outside robots.txt rules.",
+  "watch_for": "Whether Google re-establishes explicit robots.txt parameters for shopping retrieval or continues reclassifying specialized search functions into user-triggered, rule-exempt fetcher categories.",
+  "built_from": [
+    "google-extended-google-drops-storebot-google-from-common-crawlers-documentation",
+    "google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+  ],
+  "development_count": 2,
+  "generated_at": "2026-12-08T03:23:56.637363Z",
+  "merged_at": null
+}

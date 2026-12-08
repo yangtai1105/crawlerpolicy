@@ -1,0 +1,16 @@
+{
+  "subject_kind": "front",
+  "subject_slug": "access-discovery",
+  "stance": "The access and discovery landscape is bifurcating between formal cryptographic verification protocols and platform-level crawler carve-outs that bypass traditional site governance.",
+  "adoption_shape": "While the IETF continues institutional work on bot authentication reporting across intermediaries, Google is actively reorganizing its footprint by removing Storebot-Google from crawler directives while keeping core Googlebot and GoogleOther tiers intact.",
+  "new_entrants": "Google-Lens has entered documentation as a specialized user-agent to handle direct user-supplied URL queries in visual search, operating beyond standard robots.txt controls.",
+  "watch_for": "Whether operators deploying user-triggered agents like Google-Lens begin integrating with the IETF Web Bot Auth reporting mechanism or continue handling automated verification through unilateral documentation.",
+  "built_from": [
+    "ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+    "google-extended-google-drops-storebot-google-from-common-crawlers-documentation",
+    "google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+  ],
+  "development_count": 3,
+  "generated_at": "2026-12-08T03:23:56.637363Z",
+  "merged_at": null
+}
