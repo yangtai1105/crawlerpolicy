@@ -1733,6 +1733,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "cdn-operated-change-verification-to-curb-redundant-crawler-bandwidth",
+      "title": "CDN Operated Change Verification To Curb Redundant Crawler Bandwidth",
+      "thesis": "Instead of waiting for crawlers to discover rarely linked URLs or burn resources re-crawling unchanged pages, Cloudflare is acting as a centralized discovery broker by aggregating network traffic telemetry into push-style indexing hints for compliant AI bots.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "cloudflare-blog-cloudflare-defaults-all-domains-into-ai-discovery-insight-sharing"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "cdn-search-indexing",
       "title": "CDN Search Indexing",
       "thesis": "Content delivery networks are evolving from defensive gatekeepers that restrict AI scrapers into selective discovery facilitators that feed network-level traffic and change metadata directly to search engines to optimize crawl efficiency.",
@@ -1996,6 +2009,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "copyright-management-information-litigation",
+      "title": "Copyright Management Information Litigation",
+      "thesis": "Appellate revival of metadata-removal claims indicates that legal challenges targeting the removal of copyright management information during automated scraping pipelines remain a viable avenue against AI training practices.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "x-discovery-raw-story-and-alternet-win-appeal-in-openai-training-scraping-lawsuit"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "court-validation-of-verbatim-llm-memorization-claims",
       "title": "Court Validation Of Verbatim Llm Memorization Claims",
       "thesis": "Judicial scrutiny is focusing directly on verbatim output generation as sufficient ground to sustain copyright infringement claims against AI developers past the motion-to-dismiss threshold.",
@@ -2077,6 +2103,21 @@
       ],
       "verified_development_slugs": [
         "google-drops-storebot-google-from-common-crawlers-documentation"
+      ]
+    },
+    {
+      "key": "crawler-identity-discovery",
+      "title": "Crawler Identity Discovery",
+      "thesis": "Draft expirations highlight which peripheral concepts fail to maintain author activity or WG consensus, filtering out standalone discovery mechanisms while the group concentrates momentum on cryptographic message signing, verification reporting, and conduct attestations.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
       ]
     },
     {
@@ -2380,38 +2421,59 @@
       ]
     },
     {
+      "key": "cryptographic-bot-identity",
+      "title": "Cryptographic Bot Identity",
+      "thesis": "Emerging cryptographic bot registry specifications are standardizing how automated agents attest to crawler policies, converting adherence assertions like RFC 9309 robots.txt compliance into strict, type-checked boolean metadata.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0"
+      ]
+    },
+    {
       "key": "cryptographic-bot-verification",
       "title": "Cryptographic Bot Verification",
-      "thesis": "General-purpose RFC 9421 HTTP signature validity is no longer sufficient for crawler authentication; verifiers are tightening application-layer constraints that strictly isolate Web Bot Auth traffic from other signature use cases and prevent attackers from detaching bot identity claims from the underlying signature.",
+      "thesis": "Reference integrations for emerging bot verification standards are vulnerable to silent build breakages from upstream dependency updates unless protected by language-specific continuous integration workflows.",
       "direction": "developing",
       "confidence": "high",
       "first_observed_at": "2026-09-02T12:35:00.275423Z",
-      "last_updated_at": "2026-11-06T15:41:50.881618Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
       "related_feed_slugs": [
         "ietf-webbotauth-wg-ietf-web-bot-auth-wg-officially-adopts-http-message-signatures-protocol-draft",
         "cloudflare-blog-cloudflare-unveils-monetization-gateway-pay-per-use-and-cryptographic-bot-contro",
-        "web-bot-auth-repo-web-bot-auth-caddy-example-enforces-draft-00-tag-expiration-and-signature-agent-"
+        "web-bot-auth-repo-web-bot-auth-caddy-example-enforces-draft-00-tag-expiration-and-signature-agent-",
+        "web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
       ],
       "verified_development_slugs": [
         "ietf-web-bot-auth-wg-officially-adopts-http-message-signatures-protocol-draft",
-        "web-bot-auth-caddy-example-enforces-draft-00-tag-expiration-and-signature-agent-"
+        "web-bot-auth-caddy-example-enforces-draft-00-tag-expiration-and-signature-agent-",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
       ]
     },
     {
       "key": "cryptographic-crawler-authentication",
       "title": "Cryptographic Crawler Authentication",
-      "thesis": "Cryptographic authentication across modern runtimes requires verifier libraries to tolerate both legacy JOSE registrations and newer RFC algorithm identifiers to prevent ecosystem fragmentation between standard Node.js crypto outputs and verification gateways.",
+      "thesis": "Supporting multi-signature requests during cryptographic migrations introduces downgrade risks; strict fallback rules ensure verifiers fail closed on any validation or network error once a key is resolved, preventing attackers from stripping or corrupting higher-priority post-quantum signatures to force fallback to legacy algorithms.",
       "direction": "developing",
       "confidence": "high",
       "first_observed_at": "2026-11-06T15:41:50.881618Z",
-      "last_updated_at": "2026-11-25T18:27:10.486917Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
       "related_feed_slugs": [
         "web-bot-auth-repo-web-bot-auth-verifier-disallows-shared-hmac-signatures",
-        "web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve"
+        "web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
       ],
       "verified_development_slugs": [
         "web-bot-auth-verifier-disallows-shared-hmac-signatures",
-        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve"
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
       ]
     },
     {
@@ -2567,6 +2629,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "default-opt-out-data-sharing-models-from-edge-infrastructure-providers",
+      "title": "Default Opt Out Data Sharing Models From Edge Infrastructure Providers",
+      "thesis": "Instead of waiting for crawlers to discover rarely linked URLs or burn resources re-crawling unchanged pages, Cloudflare is acting as a centralized discovery broker by aggregating network traffic telemetry into push-style indexing hints for compliant AI bots.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "cloudflare-blog-cloudflare-defaults-all-domains-into-ai-discovery-insight-sharing"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "defensive-agent-exclusion",
       "title": "Defensive Agent Exclusion",
       "thesis": "Enterprise defense against automated systems is shifting from general web crawlers to delegated transactional agents, replacing blanket bans with gated architectures, signed profiles, and financial caps.",
@@ -2578,6 +2653,21 @@
         "x-discovery-major-enterprises-restrict-third-party-ai-agents-as-walmart-introduces-agent-gat"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "defensive-api-design-to-support-ongoing-cryptographic-algorithm-additions-without-breaking-semver",
+      "title": "Defensive API Design To Support Ongoing Cryptographic Algorithm Additions Without Breaking Semver",
+      "thesis": "By applying non-exhaustive enum attributes prior to 1.0, the implementation decouples protocol extension from major library version bumps, signaling that the cryptographic identity specification expects frequent additions to supported algorithms and error states.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0"
+      ]
     },
     {
       "key": "defensive-key-management",
@@ -2799,6 +2889,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "distinction-between-malicious-bots-and-commercial-ai-agents",
+      "title": "Distinction Between Malicious Bots And Commercial AI Agents",
+      "thesis": "Anti-bot vendors are repositioning enforcement telemetry from technical metrics like blocked requests to dollar-denominated financial impacts to justify security spend during procurement reviews.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "divergence-between-ai-discovery-referrals-and-ai-transactional-execution",
       "title": "Divergence Between AI Discovery Referrals And AI Transactional Execution",
       "thesis": "Traffic volume does not correlate with transactional intent: while ChatGPT dominates referral navigation (95.3%), transactional agent behavior is led by Meta's Muse (49%–58% of cart/checkout requests) and Anthropic's Claude (27%–30%), exposing the inadequacy of uniform site-wide bot policies.",
@@ -2933,6 +3036,34 @@
       "verified_development_slugs": [
         "google-drops-storebot-google-from-common-crawlers-documentation"
       ]
+    },
+    {
+      "key": "early-structural-validation-before-remote-key-resolution",
+      "title": "Early Structural Validation Before Remote Key Resolution",
+      "thesis": "By pushing component and parameter requirements ahead of key resolution, edge verifiers avoid expensive cryptographic key lookups for incoming bot requests that fail structural policy requirements.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va"
+      ]
+    },
+    {
+      "key": "economic-framing-of-bot-mitigation",
+      "title": "Economic Framing Of Bot Mitigation",
+      "thesis": "Anti-bot vendors are repositioning enforcement telemetry from technical metrics like blocked requests to dollar-denominated financial impacts to justify security spend during procurement reviews.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "edge-assisted-crawling",
@@ -3222,16 +3353,20 @@
     {
       "key": "fail-closed-edge-security",
       "title": "Fail Closed Edge Security",
-      "thesis": "Cryptographic authentication across modern runtimes requires verifier libraries to tolerate both legacy JOSE registrations and newer RFC algorithm identifiers to prevent ecosystem fragmentation between standard Node.js crypto outputs and verification gateways.",
-      "direction": "emerging",
+      "thesis": "By migrating from single-header truncation via HeaderMap::get to complete aggregation via HeaderMap::get_all, the verifier eliminates parser-differential vulnerabilities where dropped or truncated header lines could allow invalid signatures to be processed.",
+      "direction": "developing",
       "confidence": "high",
       "first_observed_at": "2026-11-25T18:27:10.486917Z",
-      "last_updated_at": "2026-11-25T18:27:10.486917Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
       "related_feed_slugs": [
-        "web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve"
+        "web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-"
       ],
       "verified_development_slugs": [
-        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve"
+        "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-"
       ]
     },
     {
@@ -3934,6 +4069,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "licensing-precedent-undermining-fair-use",
+      "title": "Licensing Precedent Undermining Fair Use",
+      "thesis": "Publishers are sharpening their legal strategy against AI labs by establishing an active commercial licensing market (such as deals with Amazon) to systematically undermine fair use defenses predicated on transformative non-competing use.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "local-news-ai-scraping-litigation",
       "title": "Local News AI Scraping Litigation",
       "thesis": "The litigation highlights the legal boundary between unprotected factual reporting and actionable infringement in AI content networks, focusing on the reuse of original photography and systematic text reproduction by automated aggregation pipelines.",
@@ -4286,6 +4434,19 @@
       ]
     },
     {
+      "key": "model-disgorgement-demands",
+      "title": "Model Disgorgement Demands",
+      "thesis": "Publishers are sharpening their legal strategy against AI labs by establishing an active commercial licensing market (such as deals with Amazon) to systematically undermine fair use defenses predicated on transformative non-competing use.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "monetization-of-delegated-machine-agents-via-ads-and-apis",
       "title": "Monetization Of Delegated Machine Agents Via Ads And Apis",
       "thesis": "Platform responses to delegated agentic commerce are diverging sharply between defensive blocking and partnership exploration, with DoorDash treating early agent traffic as a nascent advertising and distribution channel rather than hostile scraping.",
@@ -4392,6 +4553,19 @@
       "last_updated_at": "2026-10-31T20:51:06.172555Z",
       "related_feed_slugs": [
         "akamai-blog-akamai-intelligence-report-details-agentic-web-exploits-and-unauthenticated-mcp-"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "network-level-indexing-signals-replacing-link-graph-discovery",
+      "title": "Network Level Indexing Signals Replacing Link Graph Discovery",
+      "thesis": "Instead of waiting for crawlers to discover rarely linked URLs or burn resources re-crawling unchanged pages, Cloudflare is acting as a centralized discovery broker by aggregating network traffic telemetry into push-style indexing hints for compliant AI bots.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "cloudflare-blog-cloudflare-defaults-all-domains-into-ai-discovery-insight-sharing"
       ],
       "verified_development_slugs": []
     },
@@ -4725,6 +4899,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "post-quantum-algorithm-migration",
+      "title": "Post Quantum Algorithm Migration",
+      "thesis": "Supporting multi-signature requests during cryptographic migrations introduces downgrade risks; strict fallback rules ensure verifiers fail closed on any validation or network error once a key is resolved, preventing attackers from stripping or corrupting higher-priority post-quantum signatures to force fallback to legacy algorithms.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
+      ]
+    },
+    {
       "key": "post-quantum-cryptographic-preparation-moving-into-application-layer-edge-access-controls",
       "title": "Post Quantum Cryptographic Preparation Moving Into Application Layer Edge Access Controls",
       "thesis": "By decoupling parameter selection from protocol design via multivariate quadratic schemes and VOLE-in-the-Head zero-knowledge proofs, edge platforms can construct issuer-hiding endorsements that verify an agent's legitimacy across an anchor set without exposing who authorized it.",
@@ -4978,6 +5167,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "publisher-ai-litigation-expansion",
+      "title": "Publisher AI Litigation Expansion",
+      "thesis": "Publishers are sharpening their legal strategy against AI labs by establishing an active commercial licensing market (such as deals with Amazon) to systematically undermine fair use defenses predicated on transformative non-competing use.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "publisher-browser-licensing",
       "title": "Publisher Browser Licensing",
       "thesis": "By settling rather than proceeding to a final judgment, the dispute resolves privately, continuing the pattern where high-stakes questions about AI scraping rights and fair use avoid setting definitive judicial precedent.",
@@ -5069,6 +5271,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "quantification-of-web-scraping-losses",
+      "title": "Quantification Of Web Scraping Losses",
+      "thesis": "Anti-bot vendors are repositioning enforcement telemetry from technical metrics like blocked requests to dollar-denominated financial impacts to justify security spend during procurement reviews.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "rapid-consumer-adoption-of-shopping-agents-during-peak-holiday-retail-events",
       "title": "Rapid Consumer Adoption Of Shopping Agents During Peak Holiday Retail Events",
       "thesis": "Current measurement frameworks define agentic commerce around who executes the final transaction, failing to account for the primary emerging consumer behavior where autonomous agents synthesize solutions, identify niche suppliers, and construct shopping carts while delegating final payment confirmation to human users.",
@@ -5094,6 +5309,21 @@
       ],
       "verified_development_slugs": [
         "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ]
+    },
+    {
+      "key": "reference-implementation-conformance",
+      "title": "Reference Implementation Conformance",
+      "thesis": "Reference integrations for emerging bot verification standards are vulnerable to silent build breakages from upstream dependency updates unless protected by language-specific continuous integration workflows.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
       ]
     },
     {
@@ -5250,6 +5480,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "robots-exclusion-protocol-modernization",
+      "title": "Robots Exclusion Protocol Modernization",
+      "thesis": "Emerging cryptographic bot registry specifications are standardizing how automated agents attest to crawler policies, converting adherence assertions like RFC 9309 robots.txt compliance into strict, type-checked boolean metadata.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0"
+      ]
+    },
+    {
       "key": "robots-txt-commercial-protocols",
       "title": "Robots Txt Commercial Protocols",
       "thesis": "The deal marks a transition from bilateral, flat-fee AI licensing contracts toward collective, value-based clearinghouses using segmented royalty pools, which prevent high-value vertical content from being diluted by high-volume general web crawls.",
@@ -5300,6 +5545,21 @@
         "human-blog-human-security-measures-123x-surge-in-ai-shopping-agents-over-holiday-weekend"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "rust-reference-implementations-for-bot-authentication-stabilizing-ahead-of-1-0-release",
+      "title": "Rust Reference Implementations For Bot Authentication Stabilizing Ahead Of 1 0 Release",
+      "thesis": "By applying non-exhaustive enum attributes prior to 1.0, the implementation decouples protocol extension from major library version bumps, signaling that the cryptographic identity specification expects frequent additions to supported algorithms and error states.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0"
+      ]
     },
     {
       "key": "screen-scraping-mitigations",
@@ -5679,6 +5939,21 @@
       ]
     },
     {
+      "key": "standardization-of-required-signature-coverage-for-bot-requests",
+      "title": "Standardization Of Required Signature Coverage For Bot Requests",
+      "thesis": "By pushing component and parameter requirements ahead of key resolution, edge verifiers avoid expensive cryptographic key lookups for incoming bot requests that fail structural policy requirements.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va"
+      ],
+      "verified_development_slugs": [
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va"
+      ]
+    },
+    {
       "key": "standardization-of-well-known-agent-discovery",
       "title": "Standardization Of Well Known Agent Discovery",
       "thesis": "By bundling link-discovery indexing with an automated standard endpoint at `/.well-known/search`, Cloudflare shifts agent access from unstructured site scraping to direct, edge-hosted API retrieval. Returning raw Markdown rather than generative completions ensures visiting agents receive source material suitable for their own context windows.",
@@ -5781,6 +6056,21 @@
       ],
       "verified_development_slugs": [
         "cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve"
+      ]
+    },
+    {
+      "key": "standards-pruning",
+      "title": "Standards Pruning",
+      "thesis": "Draft expirations highlight which peripheral concepts fail to maintain author activity or WG consensus, filtering out standalone discovery mechanisms while the group concentrates momentum on cryptographic message signing, verification reporting, and conduct attestations.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
       ]
     },
     {
@@ -6028,6 +6318,19 @@
       "last_updated_at": "2026-12-07T21:27:20.230979Z",
       "related_feed_slugs": [
         "x-discovery-common-crawl-releases-guide-on-testing-ai-training-sets-for-ccbot-data"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "training-data-scraping-disputes",
+      "title": "Training Data Scraping Disputes",
+      "thesis": "Appellate revival of metadata-removal claims indicates that legal challenges targeting the removal of copyright management information during automated scraping pipelines remain a viable avenue against AI training practices.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-08T20:02:39.460118Z",
+      "last_updated_at": "2026-12-08T20:02:39.460118Z",
+      "related_feed_slugs": [
+        "x-discovery-raw-story-and-alternet-win-appeal-in-openai-training-scraping-lawsuit"
       ],
       "verified_development_slugs": []
     },

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--3b643ea03091bd1e",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/225",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T09:21:02Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--3b643ea03091bd1e.json",
+  "content_hash": "sha256:a889dee53e2dd474a77e6239b36791ad5e2c3b247194d9dcd6e000247284ada7",
+  "external_id": "pr:225",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #225: fix: fall back past a signature whose key the verifier does not know",
+  "content": "Closes #224. Thanks for writing up the design questions. Here is how this PR answers each one.\n\n**1. Unknown key vs resolver failure (TypeScript).** The resolver can now return `undefined` for a key it does not know, and that is the only case where `verify()` moves on to the next signature. A thrown error (a directory timeout or 5xx, say) rejects the request with `ResolverFailed` right away, so an outage does not trigger a second directory fetch. This is additive: on main, a resolver that throws for an unknown key already fails, and it still does. Only resolvers that opt in by returning `undefined` get the fallback. The README example and the demo worker now return `undefined` for a missing key.\n\n**2. Ties at lower ranks.** Labels are grouped by rank. If fallback reaches a rank with more than one signature, `verify()` throws `LabelRequired`, the same as a tie at the top rank, and never picks by wire order. There is a test with two Ed25519 signatures behind an unknown ML-DSA-44 key; passing `label` still verifies.\n\n**3. Rust parity.** New `WebBotAuthVerifier::parse_with_keyring(message, &keyring, algorithms)` selects the highest-precedence signature whose `keyid` is in the keyring and keeps `allowed_algorithms` enforced. It fails closed on ties at the rank it reaches and returns `NoSuchKey` when no key is known. It shares the selection code with `parse_with_algorithms`, so `parse()` behaves exactly as before. The `parse_all` doc points to it.\n\nThe security constraint from the issue holds in both languages: once a key resolves, any later failure (bad signature, policy, coverage, keyid mismatch) rejects the request. The tests include a tampered ML-DSA-44 signature with both keys known, which must not fall back to Ed25519.\n\nTests: TypeScript 80/80 in web-bot-auth plus the other three suites; Rust 60 with all features and 38 without defaults; build, fmt, clippy, prettier and oxlint clean.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

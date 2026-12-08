@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--93552e809bd2f0fd",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/222",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T08:36:36Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--93552e809bd2f0fd.json",
+  "content_hash": "sha256:99e0a5a04431f076bbaf7156c8b747a82d1bd2cab8ad2649496d4258fbc190c0",
+  "external_id": "pr:222",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #222: fix(caddy-plugin): accept signatures that cover @target-uri",
+  "content": "The draft requires a signature to cover `@authority` or `@target-uri`. The verify profile lists `@authority` in `RequiredFields`, so a signature that covers `@target-uri` instead is rejected. This drops it from `RequiredFields` and checks that one of the two is covered, without parameters, before verifying. Two table cases added (one accepted, one rejected).\n\nBuilt into Caddy and run against the conformance suite in legacy String mode (the dictionary form is still blocked by #189): 8 of 8 scored cases pass, including the new one.\n\nThis branch is stacked on #221 so the example compiles; only the last commit (e1f2155) is new here. I will rebase once #221 is in.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

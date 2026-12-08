@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--f2e4275fcec538a8",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/229",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T16:05:07Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--f2e4275fcec538a8.json",
+  "content_hash": "sha256:85bc240a9c0b3f7376188929b6d7ba3545012ec5ec2da2d73bb9278e1ce80a78",
+  "external_id": "pr:229",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #229: feat(rust)!: mark extensible public enums #[non_exhaustive]",
+  "content": "Marks public algorithm, key, and error enums in web-bot-auth #[non_exhaustive] ahead of 1.0 so future algorithms and error variants do not break semver.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--a364d86a4833bdaa",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/7/llm/",
+  "supporting_urls": [],
+  "published_at": "2026-12-07T23:57:32Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--a364d86a4833bdaa.json",
+  "content_hash": "sha256:729da30ad724ecedb7c70771d7582642cf3a17889e1b0f26578af16829b21e6f",
+  "external_id": "https://simonwillison.net/2026/Dec/7/llm/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p>\nI've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p>I demonstrate the two biggest features to land in LLM this year, both <a href=\"https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning\">from LLM 0.32 in August</a>.</p>\n<p>The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.</p>\n<p>The second is the <a href=\"https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it\">llm openai endpoint</a> command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to <code>uvx</code> you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via <code>llama-server</code> describe <a href=\"https://static.simonwillison.net/static/2026/pelicans.jpg\">a photograph</a> I took of some pelicans:</p>\n<pre><code>uvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --r",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ucp-spec--26a8cebb4bece088",
+  "source": "ucp-spec",
+  "source_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1177",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T15:13:45Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/ucp-spec/ucp-spec--26a8cebb4bece088.json",
+  "content_hash": "sha256:aae0894538975d8195b6ac97dc1bc63840f48a42b4e0b8c381d037e1d13230a8",
+  "external_id": "pr:1177",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #1177: fix: fixes service bindings that reject valid UCP errors",
+  "content": "Resource-less errors are already part of UCP’s error model (#216, #200). Checkout and Cart received success-or-error responses, and #195 later fixed `get_product` for the same issue, but we missed catalog search/lookup. Location and Ask subsequently shipped with the same success-only pattern.\n\nThese bindings require `products`, `locations`, or `answer` even when capability negotiation fails before a resource exists. Strict clients therefore reject otherwise valid UCP errors. This PR pays down that conformance debt. It repairs the service bindings without introducing a new error model or making success fields optional.\n\n---\n\nThe changes are split into two commits:\n\n1/ **Add the missing coverage.** Automatically discover REST 2xx JSON response schemas and OpenRPC result schemas, follow references offline, and verify that each accepts one independently validated `ErrorResponse` fixture. The test checks authored service declarations, not generated output. There is no operation allowlist or expected result count. Against the original bindings, it finds **11 failures**.\n\n2/ **Repair the contracts.** Add the existing error alternative to catalog search/lookup, location search/lookup, and Ask in both REST and MCP—ten declarations. Fix `action.ready`’s overlapping `oneOf` branches. Its documented empty acknowledgement accepted any object, including errors. Restrict it to `{}` so an error matches only the error branch.\n\n## Why the documentation changes?\n\nThe renderer presents `oneOf` responses as alternatives rather than inline success field tables. Named, schema-derived response sections preserve links to those field details instead of leaving an anonymous `object` alternative.\n\n---\n\n## Checklist\n\n- [x] **Core Protocol**: Changes to the base communication layer, global context, or breaking refactors. (Requires Technical Council approval)\n- [x] **Capability**: New schemas (Discovery, Cart, etc.) or extensions. (Requires Maintainer approval)\n- [x] **Documentation**: Updates to README, or documentations regarding schema or capabilities.\n- [x] I have followed the [Contributing Guide](https://github.com/Universal-Commerce-Protocol/.github/blob/main/CONTRIBUTING.md)\n- [x] I have updated the documentation (if applicable).\n- [x] My changes pass all local linting and formatting checks.\n- [x] I have added tests that prove my fix is effective or that my feature works.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

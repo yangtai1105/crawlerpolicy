@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--50c370f223c067ab",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/211",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T09:32:21Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--50c370f223c067ab.json",
+  "content_hash": "sha256:14027a54c296954fa9b556ffe42cb2c7e04936030baf887c869815dda792e75b",
+  "external_id": "pr:211",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #211: feat(http-message-sig): support the @query-param component",
+  "content": "Fixes #210.\r\n\r\n`http-message-sig` now derives `@query-param` as [Section 2.2.8 of RFC 9421](https://www.rfc-editor.org/rfc/rfc9421#section-2.2.8) describes instead of rejecting it with `UnsupportedFeature`. The query is parsed and re-encoded with `URLSearchParams`. A missing or repeated parameter is an error, and `name` is required on `@query-param` and rejected elsewhere.\r\n\r\nThe exported `ComponentParameters` type now types `req`, `key` and `name`, as `SignatureParameters` does for `created` or `keyid`. Runtime behavior is unchanged, but a wrong type such as `{ key: 1 }` is now a compile error too.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

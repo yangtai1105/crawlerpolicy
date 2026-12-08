@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--68591c7d811baa38",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/221",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T08:36:19Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--68591c7d811baa38.json",
+  "content_hash": "sha256:298748462c9764993aee8a08cb1f7a3768d7c2d0d889161219353c8ce74fc331",
+  "external_id": "pr:221",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #221: fix(caddy-plugin): restore a buildable dependency set and build it in CI",
+  "content": "`go build ./...` in `examples/caddy-plugin` has failed since the examples dependency bump in ce5e54f (14 Nov): quic-go v0.65.0 drops `h3qlog.DefaultConnectionTracer`, which Caddy v2.11.9 uses, and go.step.sm/crypto v0.92.0 no longer builds smallstep/certificates v0.30.2. The Pull Request workflow has no Go job, so the Dependabot PR passed.\n\nThis pins quic-go, go-jose/v4, go.step.sm/crypto and smallstep/cli-utils to the versions Caddy v2.11.9 requires, and adds a `test-go` job (build, vet, test) for the example so the next bump that breaks it fails its own PR. Plugin code is unchanged. Locally: build, vet and tests pass; govulncheck reports no reachable vulnerabilities.\n\nFound while running the implementations listed in the draft against its current text; results are in https://github.com/frostyhand/webbotauth-conformance/blob/main/results/2026-12/FINDINGS.md\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

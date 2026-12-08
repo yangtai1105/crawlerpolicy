@@ -1,0 +1,51 @@
+{
+  "evidence_id": "x-discovery--bee1eb0360e287b5",
+  "source": "x-discovery",
+  "source_url": "https://x.com/arstechnica/status/2130382908812927379",
+  "supporting_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+  ],
+  "published_at": "2026-12-08T19:24:00Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--bee1eb0360e287b5.json",
+  "content_hash": "sha256:aca6dcf3cdbcf7e9f002ba03da7dd7856b026e97889f40a042330456f478d448",
+  "external_id": "2130382908812927379",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "NYT sues Musk’s xAI/SpaceXSI over Grok training data",
+  "content": "X author: @arstechnica\n\nThe New York Times filed a multi-billion dollar copyright infringement lawsuit against Elon Musk’s xAI (referred to as SpaceXSI in some coverage) alleging Grok was designed to steal and reconstruct news stories from its content for AI training.\n\nLinked sources:\n- https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "arstechnica",
+    "post_url": "https://x.com/arstechnica/status/2130382908812927379",
+    "linked_urls": [
+      "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "No previously seen items cover The New York Times filing a copyright infringement lawsuit against xAI over Grok training data."
+    },
+    "linked_articles": [
+      {
+        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "final_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "method": "readability",
+        "chars": 2116,
+        "sha256": "427bf43cacdf3dbcab85d7b784bf58801e136eee7654b03316fd639eb40e7168",
+        "saved_copy": "https://github.com/yangtai1105/crawlerpolicy-archive/blob/main/articles/2026-12-08/x-discovery--bee1eb0360e287b5-1.md",
+        "archived_copy": "https://web.archive.org/web/20261208194410/https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+      }
+    ],
+    "fact_coverage": {
+      "figures_in_source": 0,
+      "figures_kept": 0,
+      "missing": []
+    }
+  }
+}

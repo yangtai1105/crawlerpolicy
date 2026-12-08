@@ -1,0 +1,35 @@
+{
+  "evidence_id": "x-discovery--dbaa2ec982f1ec14",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2130276301617443229",
+  "supporting_urls": [
+    "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/"
+  ],
+  "published_at": "2026-12-08T12:20:23Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--dbaa2ec982f1ec14.json",
+  "content_hash": "sha256:e7d485244550735dd0b04fc9d99b610b757838695c2f9f158ebbd18c6baf4ff2",
+  "external_id": "2130276301617443229",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "NYT launches lawsuit against Elon Musk’s SpaceXSI over AI training",
+  "content": "X author: @pressgazette\n\nThe New York Times has filed a multi-billion dollar copyright lawsuit against Elon Musk’s SpaceXSI, claiming misuse of its articles for AI training; it is reportedly the first US publisher to sue the company.\n\nLinked sources:\n- https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2130276301617443229",
+    "linked_urls": [
+      "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "covered",
+      "matched": "feed:x-discovery-cond-nast-enters-multi-year-ai-licensing-agreement-with-meta",
+      "reason": "links the same page as x-discovery"
+    }
+  }
+}

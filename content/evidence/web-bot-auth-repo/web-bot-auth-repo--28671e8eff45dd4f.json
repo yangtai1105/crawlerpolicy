@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--28671e8eff45dd4f",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/235",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T16:36:07Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--28671e8eff45dd4f.json",
+  "content_hash": "sha256:0ff311aa55ba4427acf787111a192ccf677c596da18790716be901c163b8caf9",
+  "external_id": "pr:235",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #235: fix(verification-workers): reject custom ports in discovery fetch",
+  "content": "Align `fetchResource` with `validateDirectoryURL` in `proxy-directory.ts` by rejecting non-default ports.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

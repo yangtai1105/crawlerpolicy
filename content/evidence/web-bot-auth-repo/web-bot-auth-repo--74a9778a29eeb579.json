@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--74a9778a29eeb579",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/230",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T16:05:36Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--74a9778a29eeb579.json",
+  "content_hash": "sha256:e567f27eb4497cc1bf57fc26a97a69f4321b4728ccc1e0a6b70cd4ad1e8bdcda",
+  "external_id": "pr:230",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #230: fix!: accept boolean rfc9309-compliance in Signature Agent Cards",
+  "content": "Fixes #214. Changes rfc9309-compliance to a boolean per draft-meunier-webbotauth-registry-04 in both Rust and TypeScript, and updates the demo worker card.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

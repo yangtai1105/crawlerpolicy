@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--c37f914693275d92",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/209",
+  "supporting_urls": [],
+  "published_at": "2026-12-08T09:21:33Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--c37f914693275d92.json",
+  "content_hash": "sha256:e40be9afd1e525cdbc974a7230b5f8699633f0e3a67d0b17792be469558045df",
+  "external_id": "pr:209",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #209: feat(web-bot-auth): let verify require components and parameters",
+  "content": "Related to #165.\n\n`verify()` hard-coded `requiredComponents: []`, so a deployment that needs more coverage (e.g. `content-digest`) or a `nonce` could only check it in `validate`, after the resolver had already fetched the key.\n\n`VerifyOptions` now takes `requiredComponents` and `requiredParameters`, which are passed to the `http-message-sig` policy and checked before the resolver runs. `requiredParameters` only adds to `created`, `expires`, `keyid` and `tag`.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

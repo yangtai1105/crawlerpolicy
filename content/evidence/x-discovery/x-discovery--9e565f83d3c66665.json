@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--9e565f83d3c66665",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2130319046973231562",
+  "supporting_urls": [
+    "https://pressgazette.co.uk/media_law/two-news-outlets-lose-copyright-claim-against-openai-over-scraping-of-content/"
+  ],
+  "published_at": "2026-12-08T15:10:14Z",
+  "detected_at": "2026-12-08T20:02:39.460118Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--9e565f83d3c66665.json",
+  "content_hash": "sha256:7b4d39ac840cbc9e9237fbe6996e0c7e731a08aff41ec0c4d1387197fea37d2b",
+  "external_id": "2130319046973231562",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Raw Story and AlterNet win appeal in copyright case against OpenAI",
+  "content": "X author: @pressgazette\n\nRaw Story and AlterNet successfully appealed the dismissal of their copyright lawsuit against OpenAI over scraping and removal of titles/author names from content used in training data.\n\nLinked sources:\n- https://pressgazette.co.uk/media_law/two-news-outlets-lose-copyright-claim-against-openai-over-scraping-of-content/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2130319046973231562",
+    "linked_urls": [
+      "https://pressgazette.co.uk/media_law/two-news-outlets-lose-copyright-claim-against-openai-over-scraping-of-content/"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "No previously seen items cover the copyright lawsuit or appeal by Raw Story and AlterNet against OpenAI."
+    },
+    "linked_articles": [
+      {
+        "url": "https://pressgazette.co.uk/media_law/two-news-outlets-lose-copyright-claim-against-openai-over-scraping-of-content/",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://pressgazette.co.uk/media_law/two-news-outlets-lose-copyright-claim-against-openai-over-scraping-of-content/'\nFor more information check: "
+      }
+    ]
+  }
+}
