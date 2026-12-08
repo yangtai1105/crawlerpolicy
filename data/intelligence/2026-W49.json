@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "week": "2026-W49",
+  "generated_at": "2026-12-08T02:46:48.079228Z",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-06",
+  "health_status": "healthy",
+  "coverage": {
+    "configured": 52,
+    "completed": 52,
+    "fetched": 52,
+    "analyzed": 52,
+    "published": 52,
+    "failed": 0,
+    "required_failed": 0
+  },
+  "thesis": "The web ecosystem is simultaneously advancing cryptographic bot authentication standards and updating legacy user-agent definitions to clarify crawler access controls.",
+  "executive_shifts": [
+    {
+      "headline": "IETF Accelerates Cryptographic Bot Verification Outcome Reporting",
+      "summary": "The IETF Web Bot Auth Working Group published revisions 01, 02, and 03 of the 'Reporting Web Bot Auth Verification Outcomes' Internet-Draft between November 30 and December 4, 2026, expanding the document from 13 to 18 pages. Standardized diagnostic signaling enables automated agents and crawlers to determine whether access denials stem from broken signatures, expired keys, syntax errors, or deliberate policy exclusion.",
+      "evidence_event_ids": [
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ]
+    },
+    {
+      "headline": "Cloudflare Aligns Web Bot Auth Libraries with IETF Draft-01",
+      "summary": "Cloudflare updated its Rust and TypeScript Web Bot Auth reference implementations to match the IETF draft-01 HTTP signature specification. The changes add nested signature coverage, align dictionary member selection, and enforce integer timestamps over RFC 8941 decimals in TypeScript to prevent false-positive edge blocks through exact cross-language compliance.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01"
+      ]
+    },
+    {
+      "headline": "Google Reconfigures Documented Crawler and Fetcher User-Agents",
+      "summary": "Google documented a dedicated 'Google-Lens' user-triggered fetcher for visual and URL searches that generally ignores robots.txt, allowing site owners to distinguish explicit user queries from background scraping. Concurrently, Google removed 'Storebot-Google' from its common crawlers documentation, leaving webmasters who rely on that token for Google Shopping access controls at risk of operating on obsolete assumptions.",
+      "evidence_event_ids": [
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching",
+        "google-drops-storebot-google-from-common-crawlers-documentation"
+      ]
+    }
+  ],
+  "material_developments": [
+    {
+      "track": "policy-regulation",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "litigation-legal",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "search-discovery",
+      "material_change": true,
+      "event_ids": [
+        "google-drops-storebot-google-from-common-crawlers-documentation",
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ],
+      "summary": "2 verified material developments."
+    },
+    {
+      "track": "access-controls",
+      "material_change": true,
+      "event_ids": [
+        "google-drops-storebot-google-from-common-crawlers-documentation",
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ],
+      "summary": "5 verified material developments."
+    },
+    {
+      "track": "platform-ecosystem",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01"
+      ],
+      "summary": "1 verified material development."
+    },
+    {
+      "track": "identity-authorization",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ],
+      "summary": "4 verified material developments."
+    },
+    {
+      "track": "licensing-monetization",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "standards-protocols",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ],
+      "summary": "4 verified material developments."
+    },
+    {
+      "track": "asset-rights",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "measurement-economics",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    }
+  ],
+  "intelligence_read": "Activity this week centers on bot identification across both cryptographic protocols and traditional HTTP user-agent strings. At the standards and edge implementation layers, the IETF Web Bot Auth Working Group rapidly iterated on its verification outcome reporting draft through three consecutive revisions, while Cloudflare aligned its Rust and TypeScript reference libraries with the draft-01 HTTP signature specification. Meanwhile, Google updated its crawler documentation by removing the commerce-focused Storebot-Google entry and adding a dedicated Google-Lens user-triggered fetcher that generally ignores robots.txt rules.",
+  "trend_deltas": [],
+  "actor_moves": [
+    {
+      "actor": "Google",
+      "direction": "Webmasters relying on dedicated Storebot-Google directives to partition search visibility from commerce shopping crawls risk operating on obsolete access control assumptions if Google has retired or merged the crawler token.",
+      "evidence_event_ids": [
+        "google-drops-storebot-google-from-common-crawlers-documentation",
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ]
+    },
+    {
+      "actor": "Cloudflare",
+      "direction": "As the IETF formalizes cryptographic bot identification, maintaining exact cross-language compliance prevents false-positive blocks and ensures legitimate automated agents can authenticate reliably at the edge.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01"
+      ]
+    },
+    {
+      "actor": "IETF",
+      "direction": "As the IETF formalizes cryptographic bot identification, maintaining exact cross-language compliance prevents false-positive blocks and ensures legitimate automated agents can authenticate reliably at the edge.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ]
+    },
+    {
+      "actor": "IETF Web Bot Auth Working Group",
+      "direction": "Without standardized error and outcome reporting, cryptographic client authentication creates operational dead-ends where crawlers cannot tell whether access was denied due to a broken signature or deliberate exclusion.",
+      "evidence_event_ids": [
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "question": "What primary evidence would make Policy & Regulation materially change?",
+      "tracks": [
+        "policy-regulation"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Litigation & Legal materially change?",
+      "tracks": [
+        "litigation-legal"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Licensing & Monetization materially change?",
+      "tracks": [
+        "licensing-monetization"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Asset Rights materially change?",
+      "tracks": [
+        "asset-rights"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Measurement & Economics materially change?",
+      "tracks": [
+        "measurement-economics"
+      ]
+    }
+  ],
+  "source_ledger": [
+    {
+      "source": "google-extended",
+      "tier": "primary",
+      "event_ids": [
+        "google-drops-storebot-google-from-common-crawlers-documentation"
+      ],
+      "latest_event_date": "2026-12-04T16:40:00.398471Z"
+    },
+    {
+      "source": "google-user-triggered-fetchers",
+      "tier": "primary",
+      "event_ids": [
+        "google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+      ],
+      "latest_event_date": "2026-12-04T16:40:00.398471Z"
+    },
+    {
+      "source": "web-bot-auth-repo",
+      "tier": "primary",
+      "event_ids": [
+        "cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01"
+      ],
+      "latest_event_date": "2026-12-02T15:41:28Z"
+    },
+    {
+      "source": "ietf-webbotauth-wg",
+      "tier": "primary",
+      "event_ids": [
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+      ],
+      "latest_event_date": "2026-12-05T16:50:23.637927Z"
+    }
+  ],
+  "reported_developments": [
+    {
+      "slug": "human-blog-human-security-measures-123x-surge-in-ai-shopping-agents-over-holiday-weekend",
+      "title": "HUMAN Security Measures 123x Surge in AI Shopping Agents Over Holiday Weekend",
+      "source": "human-blog",
+      "source_tier": "specialist",
+      "primary_track": "measurement-economics",
+      "event_date": "2026-12-01T00:00:00Z",
+      "importance": 0.8,
+      "summary": "AI agent requests across ecommerce sites surged 123x during the 2026 Thanksgiving-to-Cyber Monday shopping weekend compared to 2025, reaching approximately 1 in every 120 requests observed by the HUMAN Defense Platform. Meta's Muse accounted for 78% of all agent requests and 59% of agent-driven orders, while Grok placed 17% of orders despite representing only 4.5% of overall agent traffic. HUMAN Security observed a strict correlation between session request depth and purchase conversion, warning retailers that blanket bot-blocking rules turn away high-intent buying agents while uncalibrated rate limits inadvertently throttle top-converting tools."
+    },
+    {
+      "slug": "akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he",
+      "title": "Akamai Adds Verification Tiers for AI Agents Across Signatures and Behavioral Heuristics",
+      "source": "akamai-blog",
+      "source_tier": "specialist",
+      "primary_track": "identity-authorization",
+      "event_date": "2026-12-03T14:00:00Z",
+      "importance": 0.76,
+      "summary": "Akamai has updated its Bot & Agent Control and Web Security Analytics platforms to classify incoming automated traffic by verification method, distinguishing between cryptographically signed requests and signal-verified heuristics. The framework defines four confidence tiers—Unknown, Suspected, Declared, and Verified—to evaluate whether delegated AI agents can browse, authenticate, or execute transactions. Akamai reported that 37% of customers seeing AI bots were actively mitigating at least one AI bot category by November 2026, up from 11% a year earlier."
+    },
+    {
+      "slug": "news-media-alliance-apple-agrees-to-commercial-news-partnerships-for-siri-ai",
+      "title": "Apple Agrees to Commercial News Partnerships for Siri AI",
+      "source": "news-media-alliance",
+      "source_tier": "specialist",
+      "primary_track": "licensing-monetization",
+      "event_date": "2026-11-30T16:49:21Z",
+      "importance": 0.75,
+      "summary": "Apple has announced commercial partnerships with a broad group of news publishers. The agreements are designed to supply publisher news content directly into Siri AI responses."
+    },
+    {
+      "slug": "akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo",
+      "title": "Akamai Unveils Agent Security Platform to Govern Autonomous Enterprise and Employee AI Agents",
+      "source": "akamai-blog",
+      "source_tier": "specialist",
+      "primary_track": "identity-authorization",
+      "event_date": "2026-12-01T14:00:00Z",
+      "importance": 0.72,
+      "summary": "Akamai announced Akamai Agent Security, a dedicated platform designed to discover, govern, and protect autonomous AI agents built across cloud ecosystems or adopted by employees. The offering pairs with Akamai Workforce Protector to track agent inventory, enforce least privilege, and prevent prompt manipulation across multiple AI platforms. Commercial availability for Akamai Agent Security is scheduled for the first quarter of 2027."
+    },
+    {
+      "slug": "datadome-blog-datadome-report-finds-ai-agents-outpaced-human-shoppers-during-peak-holiday-sale",
+      "title": "DataDome Report Finds AI Agents Outpaced Human Shoppers During Peak Holiday Sales",
+      "source": "datadome-blog",
+      "source_tier": "specialist",
+      "primary_track": "measurement-economics",
+      "event_date": "2026-12-01T13:59:47Z",
+      "importance": 0.72,
+      "summary": "During Black Friday 2026, AI agent requests on retail sites grew 47% compared to 28% for human traffic, with checkout page activity surging 77%. Meta's Muse and Anthropic's Claude accounted for the majority of transactional cart and checkout requests, while OpenAI's ChatGPT dominated upstream AI referral traffic. The empirical data highlights a operational shift from passive web scraping toward automated transactional execution during peak retail periods."
+    },
+    {
+      "slug": "human-blog-human-security-projects-150x-surge-in-agentic-retail-traffic-during-holiday-shop",
+      "title": "HUMAN Security Projects 150x Surge in Agentic Retail Traffic During Holiday Shopping",
+      "source": "human-blog",
+      "source_tier": "specialist",
+      "primary_track": "measurement-economics",
+      "event_date": "2026-12-01T00:00:00Z",
+      "importance": 0.65,
+      "summary": "HUMAN Security Chief Strategy Officer John Searby projected that AI agent-generated retail traffic will surge up to 150 times compared to the prior year during Cyber Week. Discussing findings from the firm's 'State of Agentic Traffic' report on NYSE Live, Searby noted that personal AI shopping agents are increasingly automating search, price comparison, and checkout tasks. The development highlights a structural transition forcing retailers to build dual-audience architectures catering to both human visitors and automated agents."
+    }
+  ],
+  "model_generated": true
+}
