@@ -347,6 +347,19 @@
         "2026-10-22-akamai-blog-akamai-advocates-layer-3-and-4-microsegmentation-to-map-and-control-autonomous-a"
       ]
     },
+    "player:cma": {
+      "kind": "player",
+      "observed_name": "CMA",
+      "first_seen_at": "2026-12-09T23:06:42.036876Z",
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "uk-cma--7cf068c54250b8b8"
+      ],
+      "feed_slugs": [
+        "2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa"
+      ]
+    },
     "player:cnn": {
       "kind": "player",
       "observed_name": "CNN",
@@ -392,13 +405,15 @@
       "kind": "player",
       "observed_name": "Competition and Markets Authority",
       "first_seen_at": "2026-12-04T16:40:00.398471Z",
-      "last_seen_at": "2026-12-04T16:40:00.398471Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "x-discovery--2a6edfa00a3ca78d"
+        "x-discovery--2a6edfa00a3ca78d",
+        "uk-cma--a577bab7b0cfa70b"
       ],
       "feed_slugs": [
-        "2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order"
+        "2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order",
+        "2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
       ]
     },
     "player:condé nast": {
@@ -1857,6 +1872,21 @@
         "2026-11-05-web-bot-auth-repo-cloudflare-web-bot-auth-corrects-rsassa-pkcs1-v1-5-signature-algorithm-parameter"
       ]
     },
+    "player:whatsapp": {
+      "kind": "player",
+      "observed_name": "WhatsApp",
+      "first_seen_at": "2026-12-09T23:06:42.036876Z",
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 2,
+      "evidence_ids": [
+        "uk-cma--7cf068c54250b8b8",
+        "uk-cma--a577bab7b0cfa70b"
+      ],
+      "feed_slugs": [
+        "2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ]
+    },
     "player:wikipedia": {
       "kind": "player",
       "observed_name": "Wikipedia",
@@ -1887,17 +1917,19 @@
       "kind": "player",
       "observed_name": "xAI",
       "first_seen_at": "2026-10-18T12:27:30.284320Z",
-      "last_seen_at": "2026-12-08T20:02:39.460118Z",
-      "occurrences": 3,
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 4,
       "evidence_ids": [
         "x-discovery--575795a51d9ff9e6",
         "human-blog--7698e634ea20e8f9",
-        "x-discovery--bee1eb0360e287b5"
+        "x-discovery--bee1eb0360e287b5",
+        "human-blog--d5dc5d2b7ca2ea71"
       ],
       "feed_slugs": [
         "2026-10-17-x-discovery-major-web-platforms-and-banks-ramp-up-blocks-against-autonomous-ai-agents",
         "2026-11-09-human-blog-human-security-meta-and-openai-drive-90-of-surging-agentic-web-traffic",
-        "2026-12-08-x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction"
+        "2026-12-08-x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction",
+        "2026-12-09-human-blog-human-security-agentic-traffic-grew-173-in-november-as-meta-muse-took-74-share"
       ]
     },
     "player:yahoo": {
@@ -2006,6 +2038,19 @@
         "2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01"
       ]
     },
+    "protocol:draft-ietf-webbotauth-httpsig-protocol-01": {
+      "kind": "protocol",
+      "observed_name": "draft-ietf-webbotauth-httpsig-protocol-01",
+      "first_seen_at": "2026-12-09T23:06:42.036876Z",
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "web-bot-auth-repo--4348911c8b3685f2"
+      ],
+      "feed_slugs": [
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
+      ]
+    },
     "protocol:draft-mckenna-webbotauth-collection-attestation-00": {
       "kind": "protocol",
       "observed_name": "draft-mckenna-webbotauth-collection-attestation-00",
@@ -2036,15 +2081,17 @@
       "kind": "protocol",
       "observed_name": "Ed25519",
       "first_seen_at": "2026-11-06T15:41:50.881618Z",
-      "last_seen_at": "2026-12-08T20:02:39.460118Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 3,
       "evidence_ids": [
         "web-bot-auth-repo--478630190caac379",
-        "web-bot-auth-repo--3b643ea03091bd1e"
+        "web-bot-auth-repo--3b643ea03091bd1e",
+        "web-bot-auth-repo--4348911c8b3685f2"
       ],
       "feed_slugs": [
         "2026-11-05-web-bot-auth-repo-cloudflare-web-bot-auth-corrects-rsassa-pkcs1-v1-5-signature-algorithm-parameter",
-        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
+        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
       ]
     },
     "protocol:eip-3009": {
@@ -2297,13 +2344,15 @@
       "kind": "protocol",
       "observed_name": "ML-DSA-44",
       "first_seen_at": "2026-12-08T20:02:39.460118Z",
-      "last_seen_at": "2026-12-08T20:02:39.460118Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "web-bot-auth-repo--3b643ea03091bd1e"
+        "web-bot-auth-repo--3b643ea03091bd1e",
+        "web-bot-auth-repo--4348911c8b3685f2"
       ],
       "feed_slugs": [
-        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
+        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
       ]
     },
     "protocol:mole": {
@@ -2416,6 +2465,19 @@
         "2026-11-25-cloudflare-blog-cloudflare-launches-search-for-agents-with-rfc-10008-query-support"
       ]
     },
+    "protocol:rfc 3986": {
+      "kind": "protocol",
+      "observed_name": "RFC 3986",
+      "first_seen_at": "2026-12-09T23:06:42.036876Z",
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "web-bot-auth-repo--4348911c8b3685f2"
+      ],
+      "feed_slugs": [
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
+      ]
+    },
     "protocol:rfc 8941": {
       "kind": "protocol",
       "observed_name": "RFC 8941",
@@ -2450,8 +2512,8 @@
       "kind": "protocol",
       "observed_name": "RFC 9421",
       "first_seen_at": "2026-10-20T13:22:00.882558Z",
-      "last_seen_at": "2026-12-08T20:02:39.460118Z",
-      "occurrences": 12,
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 13,
       "evidence_ids": [
         "web-bot-auth-repo--f60849145322fff0",
         "web-bot-auth-repo--f2800be0b3b43903",
@@ -2464,7 +2526,8 @@
         "web-bot-auth-repo--31029b05cb6ff41a",
         "akamai-blog--d568bf4298305167",
         "web-bot-auth-repo--efa1f25584bdda61",
-        "web-bot-auth-repo--c37f914693275d92"
+        "web-bot-auth-repo--c37f914693275d92",
+        "web-bot-auth-repo--a44747fbfba88fc9"
       ],
       "feed_slugs": [
         "2026-10-19-web-bot-auth-repo-web-bot-auth-enforces-rfc-9421-duplicate-component-identifier-checks",
@@ -2478,7 +2541,8 @@
         "2026-11-25-web-bot-auth-repo-cloudflare-web-bot-auth-adds-rfc-9421-test-vectors-to-prevent-header-base-serial",
         "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he",
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
-        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va"
+        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields"
       ]
     },
     "protocol:rfc 9651": {
@@ -2507,6 +2571,19 @@
       ],
       "feed_slugs": [
         "2026-11-25-web-bot-auth-repo-cloudflare-web-bot-auth-accepts-rfc-9864-ed25519-identifier-in-jwk-signer-and-ve"
+      ]
+    },
+    "protocol:rfc 9964": {
+      "kind": "protocol",
+      "observed_name": "RFC 9964",
+      "first_seen_at": "2026-12-09T23:06:42.036876Z",
+      "last_seen_at": "2026-12-09T23:06:42.036876Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "web-bot-auth-repo--4348911c8b3685f2"
+      ],
+      "feed_slugs": [
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
       ]
     },
     "protocol:rpc": {

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--4348911c8b3685f2",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/237",
+  "supporting_urls": [],
+  "published_at": "2026-12-09T14:42:31Z",
+  "detected_at": "2026-12-09T23:06:42.036876Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--4348911c8b3685f2.json",
+  "content_hash": "sha256:3f277216f5fedb3a1fde587818551e84b154ad3874a4b6b129bcafe0097e4a24",
+  "external_id": "pr:237",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #237: chore(release): Rust 0.9.0 and TypeScript 0.x",
+  "content": "Prepares the next 0.x releases for the Rust crates and TypeScript packages.\n\n## Changelog\n\n### Rust — `web-bot-auth` `0.9.0` & `http-signature-directory` `0.9.0`\n- **Breaking**: mark extensible public enums `#[non_exhaustive]`.\n- **Breaking**: `rfc9309-compliance` in Signature Agent Cards is now boolean (legacy array support removed).\n- Add ML-DSA-44 support, verifier algorithm precedence, and fallback past unknown keys.\n- Add pluggable `CryptoBackend` behind the `rust_crypto` feature and `FromStr` for `Algorithm`.\n- Align verification with `draft-ietf-webbotauth-httpsig-protocol-01`, fail closed on multi-line signature/directory headers, and tighten `Signature-Agent` URI/authority validation.\n\n### TypeScript — `jsonwebkey-thumbprint` `0.2.0`\n- Add RFC 9964 `AKP` JWK thumbprint support (required for ML-DSA-44).\n\n### TypeScript — `http-message-sig` `0.4.0`\n- Add ML-DSA-44 support and verifier algorithm precedence.\n- Support `@query-param` with RFC 3986 percent-encoding.\n- Align verification with `draft-ietf-webbotauth-httpsig-protocol-01`, exclude fragments from `@target-uri`, and restrict ASCII checks to covered fields.\n\n### TypeScript — `web-bot-auth` `0.3.0`\n- **Breaking**: align key discovery with `draft-ietf-webbotauth-httpsig-protocol-01`.\n- **Breaking**: `rfc9309-compliance` in Signature Agent Cards is now boolean (legacy array support removed).\n- Add ML-DSA-44 support, verifier algorithm precedence, fallback past unknown keys, and required components/parameters in `verify`.\n- Tighten `Signature-Agent` URI/authority validation and normalize Ed25519 JWKs for signer import.\n- Bump dependencies to `http-message-sig@^0.4.0` and `jsonwebkey-thumbprint@^0.2.0`.\n\n## Post-merge steps\n- **Rust**: `deploy-rust` in `.github/workflows/pullrequest.yml` publishes `web-bot-auth` and `http-signature-directory` on merge to `main`.\n- **TypeScript**: @thibmeu will need to push the npm release tags on the merged `main` commit (publish `jsonwebkey-thumbprint` and `http-message-sig` before `web-bot-auth`):\n  ```bash\n  git tag jsonwebkey-thumbprint@0.2.0\n  git tag http-message-sig@0.4.0\n  git push cloudflare jsonwebkey-thumbprint@0.2.0 http-message-sig@0.4.0\n  # once published on npm:\n  git tag web-bot-auth@0.3.0\n  git push cloudflare web-bot-auth@0.3.0\n  ```",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

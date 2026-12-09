@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--22a781a96d971108",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "supporting_urls": [],
+  "published_at": "2026-12-09T04:01:29Z",
+  "detected_at": "2026-12-09T23:06:42.036876Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--22a781a96d971108.json",
+  "content_hash": "sha256:44fae70d076779e85834538aae2c09791527afef6361bc8520560c8e4703665e",
+  "external_id": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+  "content": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new <a href=\"https://atproto.com/guides/spaces\">Spaces mechanism</a>, which entered public beta <a href=\"https://atproto.com/blog/the-spaces-public-beta-is-now-live\">on December 1st</a>.</p>\n<p>Here's what I see when I'm signed in:</p>\n<p><img alt=\"Screenshot of the dbshare.town web app. Top navigation: dbshare.town logo, Explore, a &quot;+ New database&quot; button and a user avatar menu. Heading: Publish SQLite databases to your PDS. Text: dbshare.town is a place to share databases you create or curate: city budgets, bird counts, side-project scrapers. Your databases live in your own ATProto account (highlighted), under the handle you already use. Find what others have published, like the ones you love, and open any of them in the browser to start digging. To the right is a large blue circle logo showing a building with a flag. Tabs: Explore, Your databases 2 (selected), Liked 0. A",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

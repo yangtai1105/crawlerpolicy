@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-08T20:02:39.460118Z",
-  "last_fully_successful_at": "2026-12-08T20:02:39.460118Z",
+  "last_attempted_at": "2026-12-09T23:06:42.036876Z",
+  "last_fully_successful_at": "2026-12-09T23:06:42.036876Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -151,12 +151,12 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "cloudflare-blog--3bd8524d8a7207eb"
+        "cloudflare-blog--11b1fab333f17421",
+        "cloudflare-blog--019b1e53b23ea080",
+        "cloudflare-blog--084200ca95a0b223"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-08-cloudflare-blog-cloudflare-defaults-all-domains-into-ai-discovery-insight-sharing.md"
-      ]
+      "feed_items_written": []
     },
     "datadome-blog": {
       "fetch": "ok",
@@ -164,13 +164,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "datadome-blog--b150737e7dc796e3"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-08-datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings.md"
-      ]
+      "feed_items_written": []
     },
     "akamai-blog": {
       "fetch": "ok",
@@ -179,7 +175,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--f9c5cb39adf2d8b3"
+        "akamai-blog--db481db5aa2bdafb",
+        "akamai-blog--85d58756c5f56ab9"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -200,7 +197,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "imperva-blog--e302b458dcae94df"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -210,9 +209,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "human-blog--d5dc5d2b7ca2ea71",
+        "human-blog--781141e4677d9316"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-09-human-blog-human-security-agentic-traffic-grew-173-in-november-as-meta-muse-took-74-share.md",
+        "content/feed/2026-12-08-human-blog-human-security-holiday-report-shows-68-scraping-surge-and-shift-to-ai-agents.md"
+      ]
     },
     "uk-cma": {
       "fetch": "ok",
@@ -221,11 +226,20 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--f2197ede56657106",
-        "uk-cma--532d926717d3bd6f"
+        "uk-cma--7cf068c54250b8b8",
+        "uk-cma--a577bab7b0cfa70b",
+        "uk-cma--7383daa8bb60013d",
+        "uk-cma--af604792ee4faaec",
+        "uk-cma--56398c968cae3036"
       ],
-      "events_written": [],
-      "feed_items_written": []
+      "events_written": [
+        "content/events/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
+        "content/events/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
+        "content/feed/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
+      ]
     },
     "uk-cma-google-search-case": {
       "fetch": "ok",
@@ -254,16 +268,16 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--956107dd294cca09",
-        "eu-commission-digital--3ffbf28ea31a6de9",
-        "eu-commission-digital--098e1ad4d3fb9527",
-        "eu-commission-digital--1d3607d1ef4fc481",
-        "eu-commission-digital--c950da32e02bffb7",
-        "eu-commission-digital--07a772ad22412368",
-        "eu-commission-digital--3de84281bd8c7efb",
-        "eu-commission-digital--81a279c6807e0f88",
-        "eu-commission-digital--f4cb26c48d65fd84",
-        "eu-commission-digital--ed5ccc7105df1bad"
+        "eu-commission-digital--ff9762adcf035d6c",
+        "eu-commission-digital--adcd102cadf2d0fd",
+        "eu-commission-digital--a250bcd740c6a3fa",
+        "eu-commission-digital--dbf64ce7c1587528",
+        "eu-commission-digital--2c0a0a40c6d72a53",
+        "eu-commission-digital--440650762ea75c61",
+        "eu-commission-digital--c2dbfa437f0fd79e",
+        "eu-commission-digital--984b886016829d13",
+        "eu-commission-digital--7e2bd61a9cfbbfe5",
+        "eu-commission-digital--977961177a2d3ab1"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -275,7 +289,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "us-ftc-federal-register--2da786b7b5d0eac1"
+        "us-ftc-federal-register--de7431b4de386612"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -286,9 +300,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "news-media-alliance--97ea17178d7b91c2"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -309,32 +321,16 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "web-bot-auth-repo--28671e8eff45dd4f",
-        "web-bot-auth-repo--efa1f25584bdda61",
-        "web-bot-auth-repo--74a9778a29eeb579",
-        "web-bot-auth-repo--f2e4275fcec538a8",
-        "web-bot-auth-repo--7b1521cb9ed0ac31",
-        "web-bot-auth-repo--c37f914693275d92",
-        "web-bot-auth-repo--50c370f223c067ab",
-        "web-bot-auth-repo--3b643ea03091bd1e",
-        "web-bot-auth-repo--93552e809bd2f0fd",
-        "web-bot-auth-repo--68591c7d811baa38"
+        "web-bot-auth-repo--4348911c8b3685f2",
+        "web-bot-auth-repo--a44747fbfba88fc9"
       ],
       "events_written": [
-        "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-.md",
-        "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0.md",
-        "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0.md",
-        "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va.md",
-        "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot.md",
-        "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin.md"
+        "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
+        "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
       ],
       "feed_items_written": [
-        "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-.md",
-        "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0.md",
-        "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0.md",
-        "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va.md",
-        "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot.md",
-        "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin.md"
+        "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
+        "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
       ]
     },
     "mcp-spec": {
@@ -363,12 +359,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ucp-spec--544be45d48e42535",
-        "ucp-spec--db7f2c3f4ecb24c6",
-        "ucp-spec--26a8cebb4bece088",
-        "ucp-spec--8c0949a8ce180a54"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -458,9 +449,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stripe-blog--57cac79f0c8bc919"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -471,7 +460,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--998e916363f23e93"
+        "stratechery--007f5abe53212637"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -483,9 +472,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--f6e065110e674cd3",
-        "simon-willison--a364d86a4833bdaa",
-        "simon-willison--b753d73b21f29c71"
+        "simon-willison--dab33c5203f31300",
+        "simon-willison--22a781a96d971108",
+        "simon-willison--be59ecd00e9aa30a",
+        "simon-willison--8f2a5eab8a08172c"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -507,8 +497,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--6489d018ed2b2a75",
-        "openai-blog--6834c3748c637403"
+        "openai-blog--f36ba6eab1cc62a5",
+        "openai-blog--23487e71dee7742b",
+        "openai-blog--bb982fb2abd47a75"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -550,14 +541,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "ietf-webbotauth-wg--7c6641616553d807"
+        "ietf-webbotauth-wg--73f428d4bfa4cfa9"
       ],
-      "events_written": [
-        "content/events/2026-12-08-ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-08-ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft.md"
-      ]
+      "events_written": [],
+      "feed_items_written": []
     },
     "c2pa-specifications": {
       "fetch": "ok",
@@ -615,7 +602,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-radar-ai-insights--3d746a72be9d22cc"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -625,41 +614,24 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x-discovery--bee1eb0360e287b5",
-        "x-discovery--dbaa2ec982f1ec14",
-        "x-discovery--dcd16cf7da76a239",
-        "x-discovery--9e565f83d3c66665",
-        "x-discovery--d77e03da9bf05b6d"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-08-x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction.md",
-        "content/feed/2026-12-08-x-discovery-raw-story-and-alternet-win-appeal-in-openai-training-scraping-lawsuit.md"
-      ]
+      "feed_items_written": []
     }
   },
   "events_written": [
-    "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-.md",
-    "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0.md",
-    "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0.md",
-    "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va.md",
-    "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot.md",
-    "content/events/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin.md",
-    "content/events/2026-12-08-ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft.md"
+    "content/events/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
+    "content/events/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md",
+    "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
+    "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-08-cloudflare-blog-cloudflare-defaults-all-domains-into-ai-discovery-insight-sharing.md",
-    "content/feed/2026-12-08-datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings.md",
-    "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-.md",
-    "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0.md",
-    "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0.md",
-    "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va.md",
-    "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot.md",
-    "content/feed/2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin.md",
-    "content/feed/2026-12-08-ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft.md",
-    "content/feed/2026-12-08-x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction.md",
-    "content/feed/2026-12-08-x-discovery-raw-story-and-alternet-win-appeal-in-openai-training-scraping-lawsuit.md"
+    "content/feed/2026-12-09-human-blog-human-security-agentic-traffic-grew-173-in-november-as-meta-muse-took-74-share.md",
+    "content/feed/2026-12-08-human-blog-human-security-holiday-report-shows-68-scraping-surge-and-shift-to-ai-agents.md",
+    "content/feed/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
+    "content/feed/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md",
+    "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
+    "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
   ],
   "provider": {
     "name": "gemini",
@@ -669,12 +641,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-08",
+    "edition_date": "2026-12-09",
     "item_count": 5,
-    "path": "data/daily/2026-12-08.json"
+    "path": "data/daily/2026-12-09.json"
   },
   "insight_threads": {
-    "thread_count": 484,
+    "thread_count": 498,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -684,9 +656,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 5,
-    "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.140971,
+    "candidate_count": 0,
+    "x_search_calls": 4,
+    "estimated_tool_cost_usd": 0.071496,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

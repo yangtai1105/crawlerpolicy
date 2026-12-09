@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--a44747fbfba88fc9",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/231",
+  "supporting_urls": [],
+  "published_at": "2026-12-09T13:36:38Z",
+  "detected_at": "2026-12-09T23:06:42.036876Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--a44747fbfba88fc9.json",
+  "content_hash": "sha256:84a01fc7cee01f1994bb680cf09ce431f9654db3ea6b157e2c61bc24785571e8",
+  "external_id": "pr:231",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #231: fix(http-message-sig): check ASCII on covered fields only, for Request and descriptor alike",
+  "content": "Follows up on the evaluation in #207 (findings 2 and 3).\n\nRFC 9421 Section 2.5 step 4 requires the signature base to be ASCII. `http-message-sig` checked this when it snapshotted a descriptor, so the check applied to every field of a descriptor, covered or not, and never to a Fetch `Request` or `Response`. Two results:\n\n- A covered non-ASCII field on a `Request` went into the base as UTF-8. A header holding `café` was signed over the bytes `63 61 66 C3 A9`, which no verifier reading the wire byte `E9` would rebuild. It is now rejected with `MalformedField`, the same as a descriptor.\n- A descriptor carrying a non-ASCII field that the signature does not cover was refused. A signed request whose User-Agent contains `café` failed with `MalformedField` as a `RequestDescriptor`, but verified as a `Request`. It now verifies either way.\n\nThe check moves from the snapshot to field extraction, so it runs on exactly the fields that enter the base. The guard against newlines in covered descriptor fields (the existing injection test) is unchanged.\n\nTwo tests, both failing on main: a covered non-ASCII field on a `Request` is rejected, and a descriptor with a non-ASCII User-Agent verifies when the UA is not covered and is rejected when it is.\n\nTests: http-message-sig 48/48, jsonwebkey-thumbprint 4/4, web-bot-auth 70/70, verification-workers 38/38; prettier and oxlint clean.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
