@@ -1,0 +1,19 @@
+{
+  "evidence_id": "cf-changelog-ai-gateway--031c6de99b216697",
+  "source": "cf-changelog-ai-gateway",
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
+  "supporting_urls": [],
+  "published_at": "2026-12-10T00:00:00Z",
+  "detected_at": "2026-12-11T01:09:18.250362Z",
+  "content_path": "content/evidence/cf-changelog-ai-gateway/cf-changelog-ai-gateway--031c6de99b216697.json",
+  "content_hash": "sha256:ffeefe82b5d0e9fcbd9ea4f044b55daa75280494d9aee1a810d3e921e321e5ab",
+  "external_id": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "AI Gateway - Receive spend alerts for AI Gateway policies",
+  "content": "<p>You can now receive email or webhook alerts as spend approaches or reaches an AI Gateway <a href=\"https://developers.cloudflare.com/ai-gateway/features/policies/\">policy's</a> cap. For example, on a $100 daily cap, you can alert at 50% ($50) and 80% ($80).</p>\n<p>You can add up to five percentage thresholds (from 1% to 100%) to any <strong>Allow until capped</strong> policy in the dashboard or via the API:</p>\n<figure class=\"nb-code-figure\"><pre class=\"astro-code astro-code-themes github-light github-dark nb-shiki-c6xiwz\" tabindex=\"0\"><code><span class=\"line\"><span class=\"nb-shiki-140thh\">{</span></span>\n<span class=\"line\"><span class=\"nb-shiki-dzsirb\">\t\"type\"</span><span class=\"nb-shiki-140thh\">: </span><span class=\"nb-shiki-mdbnqw\">\"limit\"</span><span class=\"nb-shiki-140thh\">,</span></span>\n<span class=\"line\"><span class=\"nb-shiki-dzsirb\">\t\"amount\"</span><span class=\"nb-shiki-140thh\">: </span><span class=\"nb-shiki-dzsirb\">100</span><span class=\"nb-shiki-140thh\">,</span></span>\n<span class=\"line\"><span class=\"nb-shiki-dzsirb\">\t\"period\"</span><span class=\"nb-shiki-140thh\">: </span><span class=\"nb-shiki-mdbnqw\">\"daily\"</span><span class=\"nb-shiki-140thh\">,</span></span>\n<span class=\"line\"><span class=\"nb-shiki-dzsirb\">\t\"technique\"</span><span class=\"nb-shiki-140thh\">: </span><span class=\"nb-shiki-mdbnqw\">\"named-interval\"</span><span class=\"nb-shiki-140thh\">,</span></span>\n<span class=\"line\"><span class=\"nb-shiki-dzsirb\">\t\"alerts\"</span><span class=\"nb-shiki-140thh\">: [{ </span><span class=\"nb-shiki-dzsirb\">\"percentage\"</span><span class=\"nb-shiki-140thh\">: </span><span class=\"nb-shiki-dzsirb\">50</span><span class=\"nb-shiki-140thh\"> }, { </span><span class=\"nb-shiki-dzsirb\">\"percentage\"</span><span class=\"nb-shiki-140thh\">: </span><span class=\"nb-shiki-dzsirb\">80</span><span class=\"nb-shiki-140thh\"> }]</span></span>\n<span class=\"line\"><span class=\"nb-shiki-140thh\">}</span></span></code></pre></figure>\n<p>To configure where alerts are delivered, go to your gateway's <strong>Settings</strong> &gt; <strong>Limits</strong> &gt; <strong>Policy alert notifications</strong> and add an email or <a href=\"https://developers.cloudflare.com/notifications/get-started/configure-webhooks/\">webhook</a> notification.</p>\n<p>For setup steps and details about when alerts fire, refer to <a href=\"https://developers.cloudflare.com/ai-gateway/features/policies/#set-up-spend-alerts\">Set up spend alerts</a>.</p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

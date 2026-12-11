@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-09T23:06:42.036876Z",
-  "last_fully_successful_at": "2026-12-09T23:06:42.036876Z",
+  "last_attempted_at": "2026-12-11T01:09:18.250362Z",
+  "last_fully_successful_at": "2026-12-11T01:09:18.250362Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -140,7 +140,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cf-changelog-radar--e31346ebe9474686"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -151,12 +153,14 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "cloudflare-blog--11b1fab333f17421",
-        "cloudflare-blog--019b1e53b23ea080",
-        "cloudflare-blog--084200ca95a0b223"
+        "cloudflare-blog--b6728be5cef9f550",
+        "cloudflare-blog--f136237c08fe629c",
+        "cloudflare-blog--b1ab806dc15087cd"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-10-cloudflare-blog-cloudflare-reaches-general-availability-for-artifacts-git-platform-for-ai-agents.md"
+      ]
     },
     "datadome-blog": {
       "fetch": "ok",
@@ -164,7 +168,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "datadome-blog--90d440f63a95fdcc"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -175,8 +181,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--db481db5aa2bdafb",
-        "akamai-blog--85d58756c5f56ab9"
+        "akamai-blog--85d58756c5f56ab9",
+        "akamai-blog--384a24fe8c6ef2b5",
+        "akamai-blog--56a71083361ebd22"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -187,7 +194,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "fastly-blog--272993ed6e2d20f7"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -198,7 +207,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "imperva-blog--e302b458dcae94df"
+        "imperva-blog--09dff764c45adf51"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -209,15 +218,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "human-blog--d5dc5d2b7ca2ea71",
-        "human-blog--781141e4677d9316"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-09-human-blog-human-security-agentic-traffic-grew-173-in-november-as-meta-muse-took-74-share.md",
-        "content/feed/2026-12-08-human-blog-human-security-holiday-report-shows-68-scraping-surge-and-shift-to-ai-agents.md"
-      ]
+      "feed_items_written": []
     },
     "uk-cma": {
       "fetch": "ok",
@@ -226,20 +229,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--7cf068c54250b8b8",
-        "uk-cma--a577bab7b0cfa70b",
-        "uk-cma--7383daa8bb60013d",
-        "uk-cma--af604792ee4faaec",
-        "uk-cma--56398c968cae3036"
+        "uk-cma--2971d72766689ac3",
+        "uk-cma--92311f23172b729b",
+        "uk-cma--b6983b6a62251d76",
+        "uk-cma--9f15811d9776110e"
       ],
-      "events_written": [
-        "content/events/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
-        "content/events/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
-        "content/feed/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
-      ]
+      "events_written": [],
+      "feed_items_written": []
     },
     "uk-cma-google-search-case": {
       "fetch": "ok",
@@ -268,16 +264,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--ff9762adcf035d6c",
-        "eu-commission-digital--adcd102cadf2d0fd",
-        "eu-commission-digital--a250bcd740c6a3fa",
-        "eu-commission-digital--dbf64ce7c1587528",
-        "eu-commission-digital--2c0a0a40c6d72a53",
-        "eu-commission-digital--440650762ea75c61",
-        "eu-commission-digital--c2dbfa437f0fd79e",
-        "eu-commission-digital--984b886016829d13",
-        "eu-commission-digital--7e2bd61a9cfbbfe5",
-        "eu-commission-digital--977961177a2d3ab1"
+        "eu-commission-digital--3470109aa642ccee",
+        "eu-commission-digital--d4fdee02b87958d0",
+        "eu-commission-digital--e065e2dc4b71e076",
+        "eu-commission-digital--17b5077a958087e7",
+        "eu-commission-digital--449d47b3c9f3864e"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -288,9 +279,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "us-ftc-federal-register--de7431b4de386612"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -320,18 +309,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "web-bot-auth-repo--4348911c8b3685f2",
-        "web-bot-auth-repo--a44747fbfba88fc9"
-      ],
-      "events_written": [
-        "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
-        "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
-        "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "mcp-spec": {
       "fetch": "ok",
@@ -359,7 +339,10 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "ucp-spec--29d27d678ce9a361",
+        "ucp-spec--213e511c9258d551"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -449,7 +432,10 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "stripe-blog--8d5bdadbe4856ca2",
+        "stripe-blog--b74a31fb395fbcfb"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -460,7 +446,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--007f5abe53212637"
+        "stratechery--d46f2e3660c5c732"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -472,10 +458,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--dab33c5203f31300",
-        "simon-willison--22a781a96d971108",
-        "simon-willison--be59ecd00e9aa30a",
-        "simon-willison--8f2a5eab8a08172c"
+        "simon-willison--9100ff2132588486",
+        "simon-willison--b794f32779a8c127",
+        "simon-willison--79408800e017b3bf",
+        "simon-willison--b97dbfa25ff34fe8",
+        "simon-willison--bb47000d8c3d094e"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -497,9 +484,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--f36ba6eab1cc62a5",
-        "openai-blog--23487e71dee7742b",
-        "openai-blog--bb982fb2abd47a75"
+        "openai-blog--fa6717d451415c32",
+        "openai-blog--2d922887861a19c9",
+        "openai-blog--87478d48e98948d9",
+        "openai-blog--d669ea7cc7072044"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -510,7 +498,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cf-changelog-ai-gateway--031c6de99b216697"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -540,9 +530,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ietf-webbotauth-wg--73f428d4bfa4cfa9"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -582,7 +570,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "iab-comp--40d7903c6eb8b00c"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -602,9 +592,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-radar-ai-insights--3d746a72be9d22cc"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -614,24 +602,20 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x-discovery--6ba41d98d3340beb",
+        "x-discovery--dce1de1c761aee7c"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-10-x-discovery-getty-images-loses-uk-appeal-in-stability-ai-copyright-litigation.md"
+      ]
     }
   },
-  "events_written": [
-    "content/events/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
-    "content/events/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md",
-    "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
-    "content/events/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
-  ],
+  "events_written": [],
   "feed_items_written": [
-    "content/feed/2026-12-09-human-blog-human-security-agentic-traffic-grew-173-in-november-as-meta-muse-took-74-share.md",
-    "content/feed/2026-12-08-human-blog-human-security-holiday-report-shows-68-scraping-surge-and-shift-to-ai-agents.md",
-    "content/feed/2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa.md",
-    "content/feed/2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md",
-    "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po.md",
-    "content/feed/2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields.md"
+    "content/feed/2026-12-10-cloudflare-blog-cloudflare-reaches-general-availability-for-artifacts-git-platform-for-ai-agents.md",
+    "content/feed/2026-12-10-x-discovery-getty-images-loses-uk-appeal-in-stability-ai-copyright-litigation.md"
   ],
   "provider": {
     "name": "gemini",
@@ -641,12 +625,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-09",
-    "item_count": 5,
-    "path": "data/daily/2026-12-09.json"
+    "edition_date": "2026-12-11",
+    "item_count": 2,
+    "path": "data/daily/2026-12-11.json"
   },
   "insight_threads": {
-    "thread_count": 498,
+    "thread_count": 503,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -656,9 +640,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 0,
-    "x_search_calls": 4,
-    "estimated_tool_cost_usd": 0.071496,
+    "candidate_count": 2,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.102952,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

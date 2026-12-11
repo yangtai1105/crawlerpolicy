@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ucp-spec--213e511c9258d551",
+  "source": "ucp-spec",
+  "source_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1040",
+  "supporting_urls": [],
+  "published_at": "2026-12-10T06:17:01Z",
+  "detected_at": "2026-12-11T01:09:18.250362Z",
+  "content_path": "content/evidence/ucp-spec/ucp-spec--213e511c9258d551.json",
+  "content_hash": "sha256:239f25e3a03b1c86673736bac2b46f2232685ad6aab0ff04ed837a31a24399ab",
+  "external_id": "pr:1040",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #1040: feat: add company to postal addresses",
+  "content": "# Description\r\n\r\nAdd an optional `company` string to the shared Postal Address schema.\r\n\r\nA buyer may ship an order to their workplace or provide a company name on a billing address. Common examples include;\r\n\r\n* B2B purchases where the merchant requires a company name to submit the checkout\r\n* Requiring a company name on invoicing/reciepts\r\n* Businesses booking lodging\r\n\r\nWithout a standard field, clients have no way to pass this information in postal addresses\r\n\r\nThis PR:\r\n\r\n- Defines `company` as the name of the company or organization associated with the address, independently of the contact's first and last names.\r\n- Documents the field and adds a validated Postal Address example.\r\n- Includes company in the shipping-destination request and response examples.\r\n\r\nExisting schemas that reference Postal Address inherit the field, including payment-instrument billing addresses and order fulfillment destinations. \r\n\r\nThe property is **optional** and **non-nullable**, consistent with the other address strings. This introduces no extension, endpoint, purchasing-account identity, or change to replacement semantics.\r\n\r\n## Category (Required)\r\n\r\n- [x] **Core Protocol**: Adds a field to a shared protocol type; requires council review.\r\n- [x] **Documentation**: Updates the Postal Address explanation and shipping examples.\r\n\r\n## Related Issues\r\n\r\nPart of #1039\r\n\r\n## Checklist\r\n\r\n- [x] I have followed the Contributing Guide's draft-proposal path and Conventional Commits title requirements.\r\n- [x] I have updated the documentation.\r\n- [x] Added documentation examples are covered by the repository's example validator.\r\n- [x] Existing validator, schema-table, and link-checker tests pass locally.\r\n- [x] I have updated the relevant JSON schema.\r\n- [ ] UCP Council approval of the linked Enhancement Proposal.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--bb47000d8c3d094e",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "supporting_urls": [],
+  "published_at": "2026-12-09T23:56:27Z",
+  "detected_at": "2026-12-11T01:09:18.250362Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--bb47000d8c3d094e.json",
+  "content_hash": "sha256:5d6b610b0026b9f5c3a822d44517161c6309a002009a111f84af53ed02a52d4b",
+  "external_id": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+  "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>) to serve local models that can then be prompted through <a href=\"https://agent.datasette.io/\">Datasette Agent</a>.</p>\n<p>In this video I demonstrate the new plugin running both <a href=\"https://huggingface.co/Qwen/Qwen3.5-4B\">Qwen 3.5 4B</a> (2.7 GB) and <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen 4 35B-A3B</a> (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using <a href=\"https://github.com/datasette/datasette-apps\">Datasette Apps</a>.</p>\n<p>Since these are local models, all of this can run entirely offline once the models themselves have been installed.</p>\n<p>Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of <code>llama-server</code>):</p>\n<pre><code>uvx --with datasette-apps \\\n  --with datasette-llama-server-mac \\\n  --with datasette-agent \\\n  datasette content.db --root --internal internal.db\n</code></pre>\n<p>You can grab the <code>content.db</code> database I used with:</p>\n<pre><code>wget https://datasette.io/content.db\n</code></pre>\n<p> \n\n\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

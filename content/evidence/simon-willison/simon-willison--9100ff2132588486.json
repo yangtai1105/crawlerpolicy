@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--9100ff2132588486",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "supporting_urls": [],
+  "published_at": "2026-12-10T23:29:13Z",
+  "detected_at": "2026-12-11T01:09:18.250362Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--9100ff2132588486.json",
+  "content_hash": "sha256:59a3b09fe3f6b04ec3ff0fb28daea34c22765ad11993899b00174c21ed1db921",
+  "external_id": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+  "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p>\nI added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils in version 4</a> in July, then today I extended them to add CLI commands for creating new migrations in <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-3\">version 4.3</a>. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a <code>migrations.py</code> file that can then be applied to other copies of the same database. </p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/schema-migrations\">schema-migrations</a>, <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

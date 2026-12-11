@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--6ba41d98d3340beb",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2131022031101550891",
+  "supporting_urls": [
+    "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/"
+  ],
+  "published_at": "2026-12-10T13:43:39Z",
+  "detected_at": "2026-12-11T01:09:18.250362Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--6ba41d98d3340beb.json",
+  "content_hash": "sha256:65ff20acaac5409660bfe385dbecd2776eb543ade03682d6f0e90458d7feab52",
+  "external_id": "2131022031101550891",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Getty loses UK appeal in copyright case against Stability AI",
+  "content": "X author: @pressgazette\n\nGetty Images lost its UK appeal over copyright claims against Stability AI's image generator; the company called for stronger transparency requirements for AI training data use.\n\nLinked sources:\n- https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2131022031101550891",
+    "linked_urls": [
+      "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Getty Images losing its UK copyright appeal against Stability AI is a newly reported legal decision not covered in the seen items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/",
+        "error": "PermissionError: robots.txt disallows this URL"
+      }
+    ]
+  }
+}
