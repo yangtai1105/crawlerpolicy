@@ -1,36 +1,36 @@
 {
-  "status": "degraded",
-  "last_attempted_at": "2026-12-12T01:11:31.395761Z",
-  "last_fully_successful_at": "2026-12-11T01:09:18.250362Z",
+  "status": "healthy",
+  "last_attempted_at": "2026-12-12T23:43:24.235757Z",
+  "last_fully_successful_at": "2026-12-12T23:43:24.235757Z",
   "coverage": {
     "configured": 52,
-    "completed": 51,
-    "fetched": 51,
-    "analyzed": 51,
-    "published": 51,
-    "failed": 1,
+    "completed": 52,
+    "fetched": 52,
+    "analyzed": 52,
+    "published": 52,
+    "failed": 0,
     "required_failed": 0
   },
   "stages": {
     "fetch": {
-      "ok": 51,
-      "failed": 1,
+      "ok": 52,
+      "failed": 0,
       "pending": 0
     },
     "evidence": {
-      "ok": 51,
-      "failed": 1,
+      "ok": 52,
+      "failed": 0,
       "pending": 0
     },
     "analysis": {
-      "ok": 51,
+      "ok": 52,
       "failed": 0,
-      "pending": 1
+      "pending": 0
     },
     "publish": {
-      "ok": 51,
+      "ok": 52,
       "failed": 0,
-      "pending": 1
+      "pending": 0
     }
   },
   "per_source": {
@@ -150,10 +150,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-blog--e5bad9e47bb99094",
-        "cloudflare-blog--0b13dfba7660f4cc"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -173,11 +170,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "akamai-blog--c9528ce42edd2405",
-        "akamai-blog--63e456a1a15632bd",
-        "akamai-blog--241c978013b4578f"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -197,10 +190,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "imperva-blog--2c7fb151349a55a0",
-        "imperva-blog--71450b6193ea8aa6"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -210,13 +200,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "human-blog--b56530fcdbdef1a5"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent.md"
-      ]
+      "feed_items_written": []
     },
     "uk-cma": {
       "fetch": "ok",
@@ -224,10 +210,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "uk-cma--5628aa0710418eeb",
-        "uk-cma--03daf9d30cfae4f1"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -257,15 +240,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "eu-commission-digital--c899fc4715e798ec",
-        "eu-commission-digital--2dbacbf130de690d",
-        "eu-commission-digital--deb182d4a3a69c6c",
-        "eu-commission-digital--8dd822a3b3add8a3",
-        "eu-commission-digital--f4bf51e5e9b510dc",
-        "eu-commission-digital--5722160b6c7fc410",
-        "eu-commission-digital--eef35efb7a95ab1a"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -275,7 +250,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "us-ftc-federal-register--b2850390754aa0a8"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -335,9 +312,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ucp-spec--ae47ebf985936f57"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -437,10 +412,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stratechery--d5f2c469e6b34966",
-        "stratechery--dc16e183e6d385e4"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -450,12 +422,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "simon-willison--d17ba97c65d66923",
-        "simon-willison--76e4ff510436fbf7",
-        "simon-willison--27398a98732d14f6",
-        "simon-willison--bae77aaca8281134"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -475,9 +442,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "openai-blog--5ed2d8c0dc2c943d"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -582,20 +547,21 @@
       "feed_items_written": []
     },
     "x-discovery": {
-      "fetch": "failed",
-      "evidence": "failed",
-      "analysis": "pending",
-      "publish": "pending",
-      "error": "xAI X Search did not return valid candidate JSON",
-      "evidence_ids": [],
+      "fetch": "ok",
+      "evidence": "ok",
+      "analysis": "ok",
+      "publish": "ok",
+      "error": null,
+      "evidence_ids": [
+        "x-discovery--532310467f42786f",
+        "x-discovery--b01ac58fa90bb4fa"
+      ],
       "events_written": [],
       "feed_items_written": []
     }
   },
   "events_written": [],
-  "feed_items_written": [
-    "content/feed/2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent.md"
-  ],
+  "feed_items_written": [],
   "provider": {
     "name": "gemini",
     "status": "ok",
@@ -618,13 +584,13 @@
     "error": ""
   },
   "discovery": {
-    "status": "unavailable",
-    "candidate_count": 0,
-    "x_search_calls": 0,
-    "estimated_tool_cost_usd": 0.0,
+    "status": "live",
+    "candidate_count": 2,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.143517,
     "sources_configured": 1,
-    "sources_completed": 0,
-    "sources_failed": 1,
+    "sources_completed": 1,
+    "sources_failed": 0,
     "sources_skipped_by_cap": 0
   }
 }
