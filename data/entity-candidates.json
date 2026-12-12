@@ -33,13 +33,15 @@
       "kind": "player",
       "observed_name": "Adobe",
       "first_seen_at": "2026-10-31T14:19:26.797580Z",
-      "last_seen_at": "2026-10-31T14:19:26.797580Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-12T01:11:31.395761Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "x-discovery--10e1fdf9f2c6fff5"
+        "x-discovery--10e1fdf9f2c6fff5",
+        "human-blog--b56530fcdbdef1a5"
       ],
       "feed_slugs": [
-        "2026-10-30-x-discovery-adobe-data-finds-ai-visitors-generated-83-more-revenue-per-visit-on-u-s-retail-s"
+        "2026-10-30-x-discovery-adobe-data-finds-ai-visitors-generated-83-more-revenue-per-visit-on-u-s-retail-s",
+        "2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
       ]
     },
     "player:agent2agent protocol (spec)": {
@@ -643,13 +645,15 @@
       "kind": "player",
       "observed_name": "Gartner",
       "first_seen_at": "2026-11-10T16:07:51.172582Z",
-      "last_seen_at": "2026-11-10T16:07:51.172582Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-12T01:11:31.395761Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "datadome-blog--2cda60833a5ea7fc"
+        "datadome-blog--2cda60833a5ea7fc",
+        "human-blog--b56530fcdbdef1a5"
       ],
       "feed_slugs": [
-        "2026-11-09-datadome-blog-gartner-defines-gray-bots-and-re-establishes-bot-and-agent-management-as-a-stand"
+        "2026-11-09-datadome-blog-gartner-defines-gray-bots-and-re-establishes-bot-and-agent-management-as-a-stand",
+        "2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
       ]
     },
     "player:gemini": {
@@ -1104,6 +1108,19 @@
         "2026-11-12-knownagents-directory-known-agents-directory-adds-minimaxagent-google-gemininotebook-and-four-other-bo"
       ]
     },
+    "player:mistral": {
+      "kind": "player",
+      "observed_name": "Mistral",
+      "first_seen_at": "2026-12-12T01:11:31.395761Z",
+      "last_seen_at": "2026-12-12T01:11:31.395761Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--b56530fcdbdef1a5"
+      ],
+      "feed_slugs": [
+        "2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
+      ]
+    },
     "player:mojtaba ebadi": {
       "kind": "player",
       "observed_name": "Mojtaba Ebadi",
@@ -1247,6 +1264,19 @@
       ],
       "feed_slugs": [
         "2026-12-02-x-discovery-ora-emerges-from-stealth-with-75m-valuation-of-435m-to-optimize-websites-for-ai-"
+      ]
+    },
+    "player:owasp": {
+      "kind": "player",
+      "observed_name": "OWASP",
+      "first_seen_at": "2026-12-12T01:11:31.395761Z",
+      "last_seen_at": "2026-12-12T01:11:31.395761Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--b56530fcdbdef1a5"
+      ],
+      "feed_slugs": [
+        "2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
       ]
     },
     "player:oxylabs": {
@@ -2239,8 +2269,8 @@
       "kind": "protocol",
       "observed_name": "HTTP Message Signatures",
       "first_seen_at": "2026-10-20T13:22:00.882558Z",
-      "last_seen_at": "2026-12-03T09:51:20.622752Z",
-      "occurrences": 8,
+      "last_seen_at": "2026-12-12T01:11:31.395761Z",
+      "occurrences": 9,
       "evidence_ids": [
         "web-bot-auth-repo--f60849145322fff0",
         "ietf-webbotauth-wg--590751b5f4db81f6",
@@ -2249,7 +2279,8 @@
         "ietf-webbotauth-wg--73b525a0d33d1f6c",
         "web-bot-auth-repo--e806f56c6990d66a",
         "datadome-blog--da8d7906e0961578",
-        "ietf-webbotauth-wg--d3012e058f5aed8c"
+        "ietf-webbotauth-wg--d3012e058f5aed8c",
+        "human-blog--b56530fcdbdef1a5"
       ],
       "feed_slugs": [
         "2026-10-19-web-bot-auth-repo-web-bot-auth-enforces-rfc-9421-duplicate-component-identifier-checks",
@@ -2259,7 +2290,8 @@
         "2026-11-03-ietf-webbotauth-wg-ietf-web-bot-auth-wg-receives-internet-draft-on-signed-agent-metadata-http-heade",
         "2026-11-05-web-bot-auth-repo-web-bot-auth-caddy-example-enforces-draft-00-tag-expiration-and-signature-agent-",
         "2026-11-11-datadome-blog-meta-migrates-muse-agentic-browser-signatures-from-meta-com-to-muse-ai",
-        "2026-12-03-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-"
+        "2026-12-03-ietf-webbotauth-wg-ietf-web-bot-auth-working-group-updates-verification-outcome-reporting-draft-to-",
+        "2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
       ]
     },
     "protocol:http query": {

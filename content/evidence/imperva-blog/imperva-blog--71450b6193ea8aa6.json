@@ -1,0 +1,19 @@
+{
+  "evidence_id": "imperva-blog--71450b6193ea8aa6",
+  "source": "imperva-blog",
+  "source_url": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-105519-microsoft-iis-zero-day-vulnerability/",
+  "supporting_urls": [],
+  "published_at": "2026-12-11T18:42:38Z",
+  "detected_at": "2026-12-12T01:11:31.395761Z",
+  "content_path": "content/evidence/imperva-blog/imperva-blog--71450b6193ea8aa6.json",
+  "content_hash": "sha256:d5318a2c059f46db16a5fa92ff928ffb556a6378323b036f9402ab0b74d4515e",
+  "external_id": "https://www.imperva.com/blog/?p=21644",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability",
+  "content": "<p>Following the recent disclosure of CVE-2026-142748 (NemesIIS), Microsoft has released an emergency security update addressing another actively exploited vulnerability affecting Internet Information Services (IIS), tracked as CVE-2026-105519.</p>\n<p>The vulnerability has a CVSS score of 8.1 and is classified as Critical by Microsoft.</p>\n<h2>About the vulnerability</h2>\n<p>CVE-2026-105519 stems from improper URL normalization within Microsoft IIS. Under certain configurations, an unauthenticated attacker could exploit inconsistencies in URL processing to bypass security restrictions.</p>\n<p>Imperva Threat Research conducted an independent investigation into the vulnerability, successfully reproducing the underlying URL processing flaw and demonstrating its potential to crash the IIS worker process.</p>\n<p>While the vulnerability shares similarities with NemesIIS, it represents a distinct security issue with a different root cause and requires a separate security update.</p>\n<p>For additional information, please refer to the <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\" rel=\"noopener\" target=\"_blank\">Microsoft Security Advisory</a>.</p>\n<h2>How Imperva protects you</h2>\n<p>Following our investigation, Imperva Threat Research developed and deployed dedicated protections against CVE-2026-105519.</p>\n<p><strong>Imperva Cloud WAF and Elastic WAF</strong> provide mitigation against known exploitation techniques without requiring additional customer configuration.</p>\n<p>For <strong>WAF Gateway (WAF-GW)</strong>, Manual mitigation will be released shortly, followed by ADC update containing a dedicated policy and signatures.</p>\n<p>We continue to monitor emerging exploitation techniques and will update our protections and this advisory accordingly as new findings become available.</p>\n<p>A web application firewall is a valuable layer of defense, especially while patching is underway, but it does not replace patching. We strongly recommend that customers apply Microsoft&#8217;s latest security updates as soon as possible.</p>\n<p>The post <a href=\"https://www.imperva.com/blog/imperva-protects-against-cve-2026-105519-microsoft-iis-zero-day-vulnerability/\">Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability</a> appeared first on <a href=\"https://www.imperva.com/blog\">Blog</a>.</p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

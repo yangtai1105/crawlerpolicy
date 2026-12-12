@@ -1,36 +1,36 @@
 {
-  "status": "healthy",
-  "last_attempted_at": "2026-12-11T01:09:18.250362Z",
+  "status": "degraded",
+  "last_attempted_at": "2026-12-12T01:11:31.395761Z",
   "last_fully_successful_at": "2026-12-11T01:09:18.250362Z",
   "coverage": {
     "configured": 52,
-    "completed": 52,
-    "fetched": 52,
-    "analyzed": 52,
-    "published": 52,
-    "failed": 0,
+    "completed": 51,
+    "fetched": 51,
+    "analyzed": 51,
+    "published": 51,
+    "failed": 1,
     "required_failed": 0
   },
   "stages": {
     "fetch": {
-      "ok": 52,
-      "failed": 0,
+      "ok": 51,
+      "failed": 1,
       "pending": 0
     },
     "evidence": {
-      "ok": 52,
-      "failed": 0,
+      "ok": 51,
+      "failed": 1,
       "pending": 0
     },
     "analysis": {
-      "ok": 52,
+      "ok": 51,
       "failed": 0,
-      "pending": 0
+      "pending": 1
     },
     "publish": {
-      "ok": 52,
+      "ok": 51,
       "failed": 0,
-      "pending": 0
+      "pending": 1
     }
   },
   "per_source": {
@@ -140,9 +140,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cf-changelog-radar--e31346ebe9474686"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -153,14 +151,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "cloudflare-blog--b6728be5cef9f550",
-        "cloudflare-blog--f136237c08fe629c",
-        "cloudflare-blog--b1ab806dc15087cd"
+        "cloudflare-blog--e5bad9e47bb99094",
+        "cloudflare-blog--0b13dfba7660f4cc"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-10-cloudflare-blog-cloudflare-reaches-general-availability-for-artifacts-git-platform-for-ai-agents.md"
-      ]
+      "feed_items_written": []
     },
     "datadome-blog": {
       "fetch": "ok",
@@ -168,9 +163,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "datadome-blog--90d440f63a95fdcc"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -181,9 +174,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--85d58756c5f56ab9",
-        "akamai-blog--384a24fe8c6ef2b5",
-        "akamai-blog--56a71083361ebd22"
+        "akamai-blog--c9528ce42edd2405",
+        "akamai-blog--63e456a1a15632bd",
+        "akamai-blog--241c978013b4578f"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -194,9 +187,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "fastly-blog--272993ed6e2d20f7"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -207,7 +198,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "imperva-blog--09dff764c45adf51"
+        "imperva-blog--2c7fb151349a55a0",
+        "imperva-blog--71450b6193ea8aa6"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -218,9 +210,13 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "human-blog--b56530fcdbdef1a5"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent.md"
+      ]
     },
     "uk-cma": {
       "fetch": "ok",
@@ -229,10 +225,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--2971d72766689ac3",
-        "uk-cma--92311f23172b729b",
-        "uk-cma--b6983b6a62251d76",
-        "uk-cma--9f15811d9776110e"
+        "uk-cma--5628aa0710418eeb",
+        "uk-cma--03daf9d30cfae4f1"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -264,11 +258,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--3470109aa642ccee",
-        "eu-commission-digital--d4fdee02b87958d0",
-        "eu-commission-digital--e065e2dc4b71e076",
-        "eu-commission-digital--17b5077a958087e7",
-        "eu-commission-digital--449d47b3c9f3864e"
+        "eu-commission-digital--c899fc4715e798ec",
+        "eu-commission-digital--2dbacbf130de690d",
+        "eu-commission-digital--deb182d4a3a69c6c",
+        "eu-commission-digital--8dd822a3b3add8a3",
+        "eu-commission-digital--f4bf51e5e9b510dc",
+        "eu-commission-digital--5722160b6c7fc410",
+        "eu-commission-digital--eef35efb7a95ab1a"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -340,8 +336,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "ucp-spec--29d27d678ce9a361",
-        "ucp-spec--213e511c9258d551"
+        "ucp-spec--ae47ebf985936f57"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -432,10 +427,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stripe-blog--8d5bdadbe4856ca2",
-        "stripe-blog--b74a31fb395fbcfb"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -446,7 +438,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--d46f2e3660c5c732"
+        "stratechery--d5f2c469e6b34966",
+        "stratechery--dc16e183e6d385e4"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -458,11 +451,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--9100ff2132588486",
-        "simon-willison--b794f32779a8c127",
-        "simon-willison--79408800e017b3bf",
-        "simon-willison--b97dbfa25ff34fe8",
-        "simon-willison--bb47000d8c3d094e"
+        "simon-willison--d17ba97c65d66923",
+        "simon-willison--76e4ff510436fbf7",
+        "simon-willison--27398a98732d14f6",
+        "simon-willison--bae77aaca8281134"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -484,10 +476,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--fa6717d451415c32",
-        "openai-blog--2d922887861a19c9",
-        "openai-blog--87478d48e98948d9",
-        "openai-blog--d669ea7cc7072044"
+        "openai-blog--5ed2d8c0dc2c943d"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -498,9 +487,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cf-changelog-ai-gateway--031c6de99b216697"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -570,9 +557,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "iab-comp--40d7903c6eb8b00c"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -597,25 +582,19 @@
       "feed_items_written": []
     },
     "x-discovery": {
-      "fetch": "ok",
-      "evidence": "ok",
-      "analysis": "ok",
-      "publish": "ok",
-      "error": null,
-      "evidence_ids": [
-        "x-discovery--6ba41d98d3340beb",
-        "x-discovery--dce1de1c761aee7c"
-      ],
+      "fetch": "failed",
+      "evidence": "failed",
+      "analysis": "pending",
+      "publish": "pending",
+      "error": "xAI X Search did not return valid candidate JSON",
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-10-x-discovery-getty-images-loses-uk-appeal-in-stability-ai-copyright-litigation.md"
-      ]
+      "feed_items_written": []
     }
   },
   "events_written": [],
   "feed_items_written": [
-    "content/feed/2026-12-10-cloudflare-blog-cloudflare-reaches-general-availability-for-artifacts-git-platform-for-ai-agents.md",
-    "content/feed/2026-12-10-x-discovery-getty-images-loses-uk-appeal-in-stability-ai-copyright-litigation.md"
+    "content/feed/2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent.md"
   ],
   "provider": {
     "name": "gemini",
@@ -625,12 +604,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-11",
-    "item_count": 2,
-    "path": "data/daily/2026-12-11.json"
+    "edition_date": "2026-12-12",
+    "item_count": 1,
+    "path": "data/daily/2026-12-12.json"
   },
   "insight_threads": {
-    "thread_count": 503,
+    "thread_count": 507,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -639,13 +618,13 @@
     "error": ""
   },
   "discovery": {
-    "status": "live",
-    "candidate_count": 2,
-    "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.102952,
+    "status": "unavailable",
+    "candidate_count": 0,
+    "x_search_calls": 0,
+    "estimated_tool_cost_usd": 0.0,
     "sources_configured": 1,
-    "sources_completed": 1,
-    "sources_failed": 0,
+    "sources_completed": 0,
+    "sources_failed": 1,
     "sources_skipped_by_cap": 0
   }
 }
