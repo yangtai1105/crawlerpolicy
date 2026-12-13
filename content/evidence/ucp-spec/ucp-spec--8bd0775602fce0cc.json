@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ucp-spec--8bd0775602fce0cc",
+  "source": "ucp-spec",
+  "source_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1176",
+  "supporting_urls": [],
+  "published_at": "2026-12-13T04:44:46Z",
+  "detected_at": "2026-12-13T23:30:23.896159Z",
+  "content_path": "content/evidence/ucp-spec/ucp-spec--8bd0775602fce0cc.json",
+  "content_hash": "sha256:3d2c0b30d87c2e8e4374e7a5f5c00a9b411fec4278940280118006d61b568439",
+  "external_id": "pr:1176",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #1176: feat(schema)!: require HTTPS for resource URLs",
+  "content": "`format: uri` accepts any URI scheme, including `file:`, `data:`, and `javascript:alert(1)`. It does not enforce the HTTPS-only semantics intended for service endpoints, media, and other web resources. Format validation is also optional in JSON Schema Draft 2020-12. This PR defines a common type that enforces `https://` URL's across UCP.\n\n- Shared `common/types/https_url.json` type using `format: uri` and a case-insensitive HTTPS scheme pattern (`^[hH][tT][tT][pP][sS]://`)\n- Tightens unreleased feed `file.url` to `https_url.json` and aligns catalog media prose (`MAY refuse` → `MUST NOT` load or embed non-HTTPS URLs)\n- Regression check in CI and pre-commit prevents new use of bare `uri` and `uri-reference` formats outside the explicit allowlist\n\n**Breaking change:** resource URL fields that previously accepted HTTP or other non-HTTPS schemes will reject them.\n\n---\n\n## Checklist\n- [x] **Core Protocol**: Changes to the base communication layer, global context, or breaking refactors. \n- [x] **Infrastructure**: CI/CD, Linters, or build scripts. (Requires DevOps Maintainer approval)\n- [x] I have followed the [Contributing Guide](https://github.com/Universal-Commerce-Protocol/.github/blob/main/CONTRIBUTING.md) (including Conventional Commits title requirements and `!` for breaking changes).\n- [x] I have updated the documentation (if applicable).\n- [x] My changes pass all local linting and formatting checks.\n- [x] I have added tests that prove my fix is effective or that my feature works.\n- [x] New and existing unit tests pass locally with my changes.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

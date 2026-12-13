@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--ac3a52456ef7f95d",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "supporting_urls": [],
+  "published_at": "2026-12-13T22:16:51Z",
+  "detected_at": "2026-12-13T23:30:23.896159Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--ac3a52456ef7f95d.json",
+  "content_hash": "sha256:25cd536a4f5afe61cd27de49c2460ad8eaec2d42a2d903501259f7b75b2dfe8e",
+  "external_id": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "content": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and modeling.</p>\n<p>I'll share some of my own experiments and dig into how it achieved these results.</p>\n<h4 id=\"2d-animated-ai-mega-slop\">2D animated AI mega-slop</h4>\n<p>Matthew Berman <a href=\"https://twitter.com/matthewberman/status/2131483662709592168\">shared his result</a> for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.</p>\n<p>I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination:</p>\n<video controls=\"controls\" height=\"1280\" poster=\"https://static.simonwillison.net/static/2026/slop-video.jpg\" preload=\"none\" style=\"display: block; width: 80%; height: auto; margin: 0 auto;\" width=\"720\">\n  <source src=\"https://static.simonwillison.net/static/2026/slop-video.mp4\" type=\"video/mp4\" />\n</video>\n<p style=\"margin-top: 1em;\">Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:</p>\n<blockquote>\n<p>The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.</p>\n</blockquote>\n<p>OpenAI retired their video generation model, Sora, <a href",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

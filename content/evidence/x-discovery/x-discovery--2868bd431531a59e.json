@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--2868bd431531a59e",
+  "source": "x-discovery",
+  "source_url": "https://x.com/PPCLAND/status/2131993324424687984",
+  "supporting_urls": [
+    "https://ppc.land/12-news-sites-with-openai-deals-turn-away-anthropics-crawler-not-openais/"
+  ],
+  "published_at": "2026-12-13T06:03:13Z",
+  "detected_at": "2026-12-13T23:30:23.896159Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--2868bd431531a59e.json",
+  "content_hash": "sha256:757098cc5e64e98019a035ee86e1d18e5691893964657e3a222bc8bd2f733df1",
+  "external_id": "2131993324424687984",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "12 news sites with OpenAI deals block Anthropic's crawler but allow OpenAI's",
+  "content": "X author: @PPCLAND\n\nPPC Land reported that twelve news sites from nine publishers who signed content licensing deals with OpenAI have updated robots.txt to block Anthropic's ClaudeBot while continuing to allow OpenAI's GPTBot; this was part of a broader study of 65 media outlets where 52 block at least one AI training crawler.\n\nLinked sources:\n- https://ppc.land/12-news-sites-with-openai-deals-turn-away-anthropics-crawler-not-openais/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "PPCLAND",
+    "post_url": "https://x.com/PPCLAND/status/2131993324424687984",
+    "linked_urls": [
+      "https://ppc.land/12-news-sites-with-openai-deals-turn-away-anthropics-crawler-not-openais/"
+    ],
+    "provider_citations": [],
+    "front": "rights-markets",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "This report on news publishers with OpenAI licensing deals blocking Anthropic's ClaudeBot while permitting GPTBot has not been covered in previously seen items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://ppc.land/12-news-sites-with-openai-deals-turn-away-anthropics-crawler-not-openais/",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://ppc.land/12-news-sites-with-openai-deals-turn-away-anthropics-crawler-not-openais/'\nFor more information check: https://developer.mozilla"
+      }
+    ]
+  }
+}

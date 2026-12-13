@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--7b32aec284065673",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "supporting_urls": [],
+  "published_at": "2026-12-12T23:54:53Z",
+  "detected_at": "2026-12-13T23:30:23.896159Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--7b32aec284065673.json",
+  "content_hash": "sha256:3bad5f5c6fdd2387c957e3bdede334391032702071bb5bdcc47ec11820e78cea",
+  "external_id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p>\nThis video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p>\n<p>Unlike <a href=\"https://github.com/simonw/datasette-auth-github\">datasette-auth-github</a>, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.</p>\n<p>Here's <a href=\"https://docs.datasette.io/en/latest/authentication.html\">full documentation</a> on Datasette's approach to authentication and permissions.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
