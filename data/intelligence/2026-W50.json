@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "week": "2026-W50",
+  "generated_at": "2026-12-15T10:33:53.039713Z",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-13",
+  "health_status": "healthy",
+  "coverage": {
+    "configured": 52,
+    "completed": 52,
+    "fetched": 52,
+    "analyzed": 52,
+    "published": 52,
+    "failed": 0,
+    "required_failed": 0
+  },
+  "thesis": "The automated web ecosystem is simultaneously confronting regulatory intervention over platform gatekeeping for AI agents and rapid standardization of cryptographic bot authentication at the edge.",
+  "executive_shifts": [
+    {
+      "headline": "UK CMA Probes Meta Over WhatsApp Third-Party AI Agent Restrictions",
+      "summary": "The UK Competition and Markets Authority opened a competition investigation into Meta for suspected abuse of a dominant position under Chapter II of the Competition Act 1998. The probe examines whether Meta unlawfully blocked rival third-party AI agents and assistants from operating on WhatsApp while prioritizing its own proprietary services, including Meta AI and the Meta Muse agent.",
+      "evidence_event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ]
+    },
+    {
+      "headline": "Cloudflare Advances Web Bot Auth Towards 1.0 With Post-Quantum Support and Spec Alignment",
+      "summary": "Cloudflare coordinated releases for its Web Bot Auth reference implementations—bumping Rust crates to 0.9.0 and TypeScript packages to 0.3.0—to align with draft-ietf-webbotauth-httpsig-protocol-01 and draft-meunier-webbotauth-registry-04. The updates add support for post-quantum ML-DSA-44 signatures, switch the rfc9309-compliance field to a boolean data type, mark public enums as non-exhaustive ahead of a 1.0 release, and add continuous integration and pinned dependencies for the Caddy v2.11.9 verifier plugin example.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0",
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ]
+    },
+    {
+      "headline": "Web Bot Auth Hardens Cryptographic Verification, Header Parsing, and Fallback Mechanics",
+      "summary": "Cloudflare implemented multiple security and performance enhancements across its Web Bot Auth verifiers. Updates include restricting RFC 9421 ASCII validation strictly to signature-covered fields, combining multi-line headers to fail closed under RFC 9110 and RFC 9651, and scoping KeyRing instances by Signature-Agent origin. Additionally, the verifier now enforces requiredComponents and requiredParameters prior to key resolution and supports multi-signature fallback with strict downgrade protection when a key is unrecognized.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot"
+      ]
+    },
+    {
+      "headline": "IETF Web Bot Auth Working Group Updates Active Draft Portfolio",
+      "summary": "The IETF Web Bot Auth Working Group adjusted its tracked related documents, removing the expired five-page 'Identity Anchor for Domain-Root AI Discovery (Semantic Anchor)' proposal (draft-popov-webbotauth-semantic-anchor-00) and receiving a new 13-page individual submission titled 'Provider Initiation Assertions for Web Bot Auth' (draft-kunstmann-webbotauth-initiation-assertion-00).",
+      "evidence_event_ids": [
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft",
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft"
+      ]
+    }
+  ],
+  "material_developments": [
+    {
+      "track": "policy-regulation",
+      "material_change": true,
+      "event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ],
+      "summary": "2 verified material developments."
+    },
+    {
+      "track": "litigation-legal",
+      "material_change": true,
+      "event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ],
+      "summary": "2 verified material developments."
+    },
+    {
+      "track": "search-discovery",
+      "material_change": true,
+      "event_ids": [
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
+      ],
+      "summary": "1 verified material development."
+    },
+    {
+      "track": "access-controls",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields"
+      ],
+      "summary": "5 verified material developments."
+    },
+    {
+      "track": "platform-ecosystem",
+      "material_change": true,
+      "event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp",
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0",
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ],
+      "summary": "5 verified material developments."
+    },
+    {
+      "track": "identity-authorization",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft"
+      ],
+      "summary": "6 verified material developments."
+    },
+    {
+      "track": "licensing-monetization",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "standards-protocols",
+      "material_change": true,
+      "event_ids": [
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft",
+        "cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields",
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0",
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft",
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ],
+      "summary": "10 verified material developments."
+    },
+    {
+      "track": "asset-rights",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    },
+    {
+      "track": "measurement-economics",
+      "material_change": false,
+      "event_ids": [],
+      "summary": "No verified material change in this track."
+    }
+  ],
+  "intelligence_read": "As messaging applications evolve into distribution channels for autonomous agents, antitrust regulators are scrutinizing whether platform operators unlawfully block third-party AI assistants while prioritizing proprietary services. Concurrently, edge infrastructure is maturing its cryptographic bot verification capabilities. Reference implementations for Web Bot Auth are hardening header parsing, enforcing strict downgrade protections, adding post-quantum signature support, and aligning with evolving IETF specifications to ensure deterministic, fail-closed verification across production environments.",
+  "trend_deltas": [],
+  "actor_moves": [
+    {
+      "actor": "CMA",
+      "direction": "As communication apps become primary interaction surfaces for autonomous agents, regulatory actions against gatekeeper self-preferencing will determine whether independent AI agents can reach end users on dominant channels.",
+      "evidence_event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa"
+      ]
+    },
+    {
+      "actor": "Meta",
+      "direction": "As communication apps become primary interaction surfaces for autonomous agents, regulatory actions against gatekeeper self-preferencing will determine whether independent AI agents can reach end users on dominant channels.",
+      "evidence_event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ]
+    },
+    {
+      "actor": "WhatsApp",
+      "direction": "As communication apps become primary interaction surfaces for autonomous agents, regulatory actions against gatekeeper self-preferencing will determine whether independent AI agents can reach end users on dominant channels.",
+      "evidence_event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ]
+    },
+    {
+      "actor": "Competition and Markets Authority",
+      "direction": "WhatsApp represents one of the largest potential consumer distribution channels for autonomous AI agents, and a regulatory mandate preventing platform operators from shutting out third-party bots directly determines market contestability for conversational agents.",
+      "evidence_event_ids": [
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ]
+    },
+    {
+      "actor": "Cloudflare",
+      "direction": "Edge verifiers reject traffic when cryptographic schemas diverge; synchronizing the Rust and TypeScript reference implementations ensures automated bots and edge gatekeepers share identical signing, key discovery, and validation mechanics across production environments.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields",
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0",
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ]
+    },
+    {
+      "actor": "IETF",
+      "direction": "Edge verifiers reject traffic when cryptographic schemas diverge; synchronizing the Rust and TypeScript reference implementations ensures automated bots and edge gatekeepers share identical signing, key discovery, and validation mechanics across production environments.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
+      ]
+    },
+    {
+      "actor": "IETF Web Bot Auth Working Group",
+      "direction": "As web operators shift from blunt IP filtering toward granular, cryptographically attested bot policies, standardized initiation assertions offer another structural component for verifying crawler provenance at request time.",
+      "evidence_event_ids": [
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft",
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
+      ]
+    },
+    {
+      "actor": "Caddy",
+      "direction": "Web server plugins like Caddy are primary deployment targets for cryptographic crawler verification at the edge, and functional reference implementations are necessary for cross-implementation conformance testing against evolving draft specifications.",
+      "evidence_event_ids": [
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "question": "What primary evidence would make Licensing & Monetization materially change?",
+      "tracks": [
+        "licensing-monetization"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Asset Rights materially change?",
+      "tracks": [
+        "asset-rights"
+      ]
+    },
+    {
+      "question": "What primary evidence would make Measurement & Economics materially change?",
+      "tracks": [
+        "measurement-economics"
+      ]
+    }
+  ],
+  "source_ledger": [
+    {
+      "source": "uk-cma",
+      "tier": "primary",
+      "event_ids": [
+        "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ],
+      "latest_event_date": "2026-12-09T15:13:07Z"
+    },
+    {
+      "source": "web-bot-auth-repo",
+      "tier": "primary",
+      "event_ids": [
+        "cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+        "cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+        "cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+        "cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields",
+        "cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0",
+        "cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin"
+      ],
+      "latest_event_date": "2026-12-09T14:42:31Z"
+    },
+    {
+      "source": "ietf-webbotauth-wg",
+      "tier": "primary",
+      "event_ids": [
+        "ietf-web-bot-auth-working-group-receives-provider-initiation-assertions-draft",
+        "ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft"
+      ],
+      "latest_event_date": "2026-12-08T20:02:39.460118Z"
+    }
+  ],
+  "reported_developments": [
+    {
+      "slug": "cloudflare-blog-cloudflare-defaults-all-domains-into-ai-discovery-insight-sharing",
+      "title": "Cloudflare Defaults All Domains into AI Discovery Insight Sharing",
+      "source": "cloudflare-blog",
+      "source_tier": "specialist",
+      "primary_track": "search-discovery",
+      "event_date": "2026-12-08T19:06:08Z",
+      "importance": 0.85,
+      "summary": "Cloudflare announced it will enable a new default feature called \"Share site and page insights\" across all domains on all plans, expanding a pilot run with OpenAI to its entire network. New signups receive the setting starting December 8, 2026, while existing sites will have metadata shared with qualifying AI crawlers starting January 15, 2027 unless opted out. The shared data informs search and AI services about URL existence, page freshness, and traffic interest without exposing raw page content."
+    },
+    {
+      "slug": "human-blog-human-security-agentic-traffic-grew-173-in-november-as-meta-muse-took-74-share",
+      "title": "HUMAN Security: Agentic Traffic Grew 173% in November as Meta Muse Took 74% Share",
+      "source": "human-blog",
+      "source_tier": "specialist",
+      "primary_track": "measurement-economics",
+      "event_date": "2026-12-09T00:00:00Z",
+      "importance": 0.82,
+      "summary": "Agentic web traffic rose 173% month-over-month in November 2026 and reached 42 times its November 2025 volume, according to a benchmark from HUMAN Security. Meta's Muse agent dominated activity, driving 74% of all agentic requests in November and 59% of completed automated holiday shopping orders. Additionally, Meta began signing Muse traffic with Web Bot Auth on November 6, though 30% of its requests remain unsigned."
+    },
+    {
+      "slug": "human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent",
+      "title": "Gartner Reclassifies Bot Management as Stand-Alone Market Amid Surge in AI Agent Traffic",
+      "source": "human-blog",
+      "source_tier": "specialist",
+      "primary_track": "access-controls",
+      "event_date": "2026-12-11T00:00:00Z",
+      "importance": 0.75,
+      "summary": "Gartner recognized bot protection and management as a re-emerging distinct market driven by autonomous AI agents and gray-bot traffic in a report highlighting HUMAN Security as an example vendor. Data from HUMAN shows AI agent and agentic browser traffic grew 7,851% year-over-year in 2025, reaching more than 40 times its prior-year volume by November 2026. The findings underscore a shift away from blanket blocking toward granular, route-specific governance that permits product discovery while securing sensitive endpoints like login and checkout."
+    },
+    {
+      "slug": "cloudflare-blog-cloudflare-reaches-general-availability-for-artifacts-git-platform-for-ai-agents",
+      "title": "Cloudflare Reaches General Availability for Artifacts Git Platform for AI Agents",
+      "source": "cloudflare-blog",
+      "source_tier": "specialist",
+      "primary_track": "platform-ecosystem",
+      "event_date": "2026-12-10T14:02:57Z",
+      "importance": 0.68,
+      "summary": "Cloudflare has made Artifacts, its Git infrastructure built for agentic workflows and ephemeral development environments, Generally Available across all plans including the Workers free tier. The platform has scaled to over 40 million repositories, handling 1.5 billion monthly operations with a median repository size of 120 KB. Alongside the release, Cloudflare rolled out local development support, a shallow fork API, and a rewritten TypeScript Git engine operating within Durable Objects."
+    },
+    {
+      "slug": "human-blog-human-security-holiday-report-shows-68-scraping-surge-and-shift-to-ai-agents",
+      "title": "HUMAN Security Holiday Report Shows 68% Scraping Surge and Shift to AI Agents",
+      "source": "human-blog",
+      "source_tier": "specialist",
+      "primary_track": "measurement-economics",
+      "event_date": "2026-12-08T00:00:00Z",
+      "importance": 0.65,
+      "summary": "HUMAN Security published its Black Friday and Cyber Monday 2026 benchmark report based on data from 20 trillion weekly interactions across its defense platform. Automated content scraping volume rose more than 68% year-over-year on Black Friday, while overall blocked attack volume increased by 85%. The report documented a structural shift toward real-time scraping by AI-powered crawlers and widespread abuse of free trials across AI service providers."
+    },
+    {
+      "slug": "datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings",
+      "title": "DataDome Launches ROI Dashboard to Quantify Bot and Agent Mitigation Savings",
+      "source": "datadome-blog",
+      "source_tier": "specialist",
+      "primary_track": "measurement-economics",
+      "event_date": "2026-12-08T14:13:11Z",
+      "importance": 0.55,
+      "summary": "DataDome has introduced an ROI dashboard within its management console to convert automated threat mitigation metrics into estimated monetary savings. The tool categorizes avoided losses across fraud, infrastructure, and operational labor while allowing enterprises to customize underlying cost baselines. The vendor reports that its customers collectively mitigated over $1 billion in bot- and agent-driven losses over the preceding year."
+    }
+  ],
+  "model_generated": true
+}
