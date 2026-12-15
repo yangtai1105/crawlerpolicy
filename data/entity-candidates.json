@@ -407,15 +407,19 @@
       "kind": "player",
       "observed_name": "Competition and Markets Authority",
       "first_seen_at": "2026-12-04T16:40:00.398471Z",
-      "last_seen_at": "2026-12-09T23:06:42.036876Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 4,
       "evidence_ids": [
         "x-discovery--2a6edfa00a3ca78d",
-        "uk-cma--a577bab7b0cfa70b"
+        "uk-cma--a577bab7b0cfa70b",
+        "uk-cma--e01b403a838d73c2",
+        "uk-cma--47770f206903ce20"
       ],
       "feed_slugs": [
         "2026-12-03-x-discovery-google-releases-ai-search-click-metrics-globally-following-uk-cma-order",
-        "2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+        "2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp",
+        "2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa",
+        "2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
       ]
     },
     "player:condé nast": {
@@ -455,6 +459,32 @@
       ],
       "feed_slugs": [
         "2026-10-17-x-discovery-meta-strips-contested-ai-training-language-from-commercial-terms-following-publi"
+      ]
+    },
+    "player:datasette": {
+      "kind": "player",
+      "observed_name": "Datasette",
+      "first_seen_at": "2026-12-15T04:32:54.805689Z",
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "simon-willison--c34b457773eca0b5"
+      ],
+      "feed_slugs": [
+        "2026-12-13-simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen"
+      ]
+    },
+    "player:deloitte": {
+      "kind": "player",
+      "observed_name": "Deloitte",
+      "first_seen_at": "2026-12-15T04:32:54.805689Z",
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--040443993990fcf1"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c"
       ]
     },
     "player:delta": {
@@ -1439,13 +1469,15 @@
       "kind": "player",
       "observed_name": "Salesforce",
       "first_seen_at": "2026-12-02T05:26:09.282587Z",
-      "last_seen_at": "2026-12-02T05:26:09.282587Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "akamai-blog--0e1eace7c31e109e"
+        "akamai-blog--0e1eace7c31e109e",
+        "human-blog--040443993990fcf1"
       ],
       "feed_slugs": [
-        "2026-12-01-akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo"
+        "2026-12-01-akamai-blog-akamai-unveils-agent-security-platform-to-govern-autonomous-enterprise-and-emplo",
+        "2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c"
       ]
     },
     "player:search engine land": {
@@ -1555,13 +1587,15 @@
       "kind": "player",
       "observed_name": "Simon Willison",
       "first_seen_at": "2026-11-18T16:57:56.492918Z",
-      "last_seen_at": "2026-11-18T16:57:56.492918Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "simon-willison--f69f9c6e99c6f354"
+        "simon-willison--f69f9c6e99c6f354",
+        "simon-willison--c34b457773eca0b5"
       ],
       "feed_slugs": [
-        "2026-11-17-simon-willison-prime-radiant-and-simon-willison-introduce-external-sandboxes-and-network-allow-"
+        "2026-11-17-simon-willison-prime-radiant-and-simon-willison-introduce-external-sandboxes-and-network-allow-",
+        "2026-12-13-simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen"
       ]
     },
     "player:skadden, arps, slate, meagher & flom": {
@@ -1681,6 +1715,19 @@
       ],
       "feed_slugs": [
         "2026-10-30-akamai-blog-akamai-intelligence-report-details-agentic-web-exploits-and-unauthenticated-mcp-"
+      ]
+    },
+    "player:talkdesk": {
+      "kind": "player",
+      "observed_name": "Talkdesk",
+      "first_seen_at": "2026-12-15T04:32:54.805689Z",
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--040443993990fcf1"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c"
       ]
     },
     "player:thales": {
@@ -1945,15 +1992,19 @@
       "kind": "player",
       "observed_name": "WhatsApp",
       "first_seen_at": "2026-12-09T23:06:42.036876Z",
-      "last_seen_at": "2026-12-09T23:06:42.036876Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 4,
       "evidence_ids": [
         "uk-cma--7cf068c54250b8b8",
-        "uk-cma--a577bab7b0cfa70b"
+        "uk-cma--a577bab7b0cfa70b",
+        "uk-cma--e01b403a838d73c2",
+        "uk-cma--47770f206903ce20"
       ],
       "feed_slugs": [
         "2026-12-09-uk-cma-uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa",
-        "2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+        "2026-12-09-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp",
+        "2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa",
+        "2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
       ]
     },
     "player:wikipedia": {
@@ -2331,6 +2382,19 @@
       ],
       "feed_slugs": [
         "2026-11-17-simon-willison-prime-radiant-and-simon-willison-introduce-external-sandboxes-and-network-allow-"
+      ]
+    },
+    "protocol:ja4": {
+      "kind": "protocol",
+      "observed_name": "JA4",
+      "first_seen_at": "2026-12-15T04:32:54.805689Z",
+      "last_seen_at": "2026-12-15T04:32:54.805689Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "cloudflare-blog--59d99d923361c975"
+      ],
+      "feed_slugs": [
+        "2026-12-14-cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age"
       ]
     },
     "protocol:jafar": {

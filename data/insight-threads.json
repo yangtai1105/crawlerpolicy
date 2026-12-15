@@ -468,6 +468,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "agent-vs-bot-classification",
+      "title": "Agent Vs Bot Classification",
+      "thesis": "By explicitly codifying technical identifiers like JA4 fingerprints, URLs, and threat telemetry as proprietary \"Network Data\" rather than \"Customer Data,\" Cloudflare establishes clear legal rights to analyze traffic characteristics across its network to distinguish authorized user agents from hostile automation.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "agent-vs-crawler-taxonomy-differentiation",
       "title": "Agent Vs Crawler Taxonomy Differentiation",
       "thesis": "By introducing formal classifications for access level (direct crawler versus intermediary agent) and content use (full retention, reference citation, or immediate consumption), Cloudflare is institutionalizing a granular taxonomy that separates long-term model training and search indexing from ephemerally executed delegated agent tasks.",
@@ -783,6 +796,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "agentic-shopping-funnel-asymmetry",
+      "title": "Agentic Shopping Funnel Asymmetry",
+      "thesis": "Consumer agentic adoption is developing as an asymmetric funnel where mass-market personal assistants dominate top-of-funnel browsing and price discovery while conversion remains constrained by consumer reluctance to delegate payment credentials.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "agentic-threat-governance",
       "title": "Agentic Threat Governance",
       "thesis": "Static identity verification is rendered insufficient when autonomous agents act through standard execution protocols like MCP, effectively collapsing the boundary between natural-language data and executable code at the enterprise edge.",
@@ -831,6 +857,19 @@
       "last_updated_at": "2026-11-18T16:57:56.492918Z",
       "related_feed_slugs": [
         "x-discovery-google-details-bot-defense-verification-and-cryptographic-signatures-for-google-"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "agentic-web-browsing",
+      "title": "Agentic Web Browsing",
+      "thesis": "Rather than relying on proprietary browser-use frameworks, tooling developers are creating lightweight, machine-readable task formats (such as YAML) structured so autonomous agents can self-discover syntax via CLI help outputs and script web interactions directly.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen"
       ],
       "verified_development_slugs": []
     },
@@ -1166,6 +1205,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "ai-threat-automation",
+      "title": "AI Threat Automation",
+      "thesis": "By explicitly codifying technical identifiers like JA4 fingerprints, URLs, and threat telemetry as proprietary \"Network Data\" rather than \"Customer Data,\" Cloudflare establishes clear legal rights to analyze traffic characteristics across its network to distinguish authorized user agents from hostile automation.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "ai-traffic-monetization-premium",
       "title": "AI Traffic Monetization Premium",
       "thesis": "AI referral traffic is shifting from exploratory query volume to high-intent transactional conversion, demonstrating a measurable commercial premium over conventional web visits.",
@@ -1274,6 +1326,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "antitrust-enforcement-against-agent-gatekeeping",
+      "title": "Antitrust Enforcement Against Agent Gatekeeping",
+      "thesis": "Competition authorities are applying traditional Chapter II abuse-of-dominance rules to conversational surfaces, treating messaging networks as essential distribution infrastructure where blocking rival autonomous agents constitutes unlawful self-preferencing.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ],
+      "verified_development_slugs": [
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ]
+    },
+    {
       "key": "antitrust-scrutiny-of-ai-agent-distribution",
       "title": "Antitrust Scrutiny Of AI Agent Distribution",
       "thesis": "Competition authorities are directly intervening in conversational messaging platforms to treat access for third-party AI agents as a potential antitrust and interoperability issue rather than a purely proprietary product decision.",
@@ -1286,6 +1353,21 @@
       ],
       "verified_development_slugs": [
         "uk-cma-opens-competition-probe-into-meta-over-blocking-rival-ai-agents-on-whatsa"
+      ]
+    },
+    {
+      "key": "antitrust-scrutiny-of-ai-gatekeepers",
+      "title": "Antitrust Scrutiny Of AI Gatekeepers",
+      "thesis": "Antitrust enforcement in the generative AI ecosystem is shifting rapidly from post-hoc investigations to immediate operational remedies. By leveraging interim measures, the regulator intervenes during an ongoing inquiry to avoid market foreclosure before dominant distribution channels can permanently entrench their own proprietary models.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa"
+      ],
+      "verified_development_slugs": [
+        "uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa"
       ]
     },
     {
@@ -1867,6 +1949,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "cli-tooling-for-ai-agents",
+      "title": "Cli Tooling For AI Agents",
+      "thesis": "Rather than relying on proprietary browser-use frameworks, tooling developers are creating lightweight, machine-readable task formats (such as YAML) structured so autonomous agents can self-discover syntax via CLI help outputs and script web interactions directly.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "client-attribution",
       "title": "Client Attribution",
       "thesis": "AI proxy and gateway infrastructure is adopting traditional web observability standards to give developers granular visibility into which specific SDKs, background workers, and client applications are driving programmatic AI consumption.",
@@ -2338,6 +2433,21 @@
       ],
       "verified_development_slugs": [
         "cloudflare-launches-web-search-api-beta-for-ai-agents-with-verified-bot-standard"
+      ]
+    },
+    {
+      "key": "crawler-verification-standardization",
+      "title": "Crawler Verification Standardization",
+      "thesis": "By shifting from portal URLs to discrete JSON files on amzndevresources.com, Amazon is aligning its IP verification format with industry-standard machine-readable feeds used by firewall rules and ingress filters.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints"
+      ],
+      "verified_development_slugs": [
+        "amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints"
       ]
     },
     {
@@ -3421,6 +3531,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "enterprise-agent-observability-gap",
+      "title": "Enterprise Agent Observability Gap",
+      "thesis": "Consumer agentic adoption is developing as an asymmetric funnel where mass-market personal assistants dominate top-of-funnel browsing and price discovery while conversion remains constrained by consumer reluctance to delegate payment credentials.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "enterprise-ai-automation",
       "title": "Enterprise AI Automation",
       "thesis": "AI agent architectures are shifting from ephemeral, stateless request-response loops toward persistent execution environments capable of sustaining long-running state across multi-step enterprise operations.",
@@ -4143,6 +4266,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "interim-remedies-for-ai-distribution",
+      "title": "Interim Remedies For AI Distribution",
+      "thesis": "Antitrust enforcement in the generative AI ecosystem is shifting rapidly from post-hoc investigations to immediate operational remedies. By leveraging interim measures, the regulator intervenes during an ongoing inquiry to avoid market foreclosure before dominant distribution channels can permanently entrench their own proprietary models.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa"
+      ],
+      "verified_development_slugs": [
+        "uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa"
+      ]
+    },
+    {
       "key": "internal-search-landing-pages",
       "title": "Internal Search Landing Pages",
       "thesis": "Conversational AI referral behavior differs from traditional search by treating destination internal search mechanisms as landing destinations, shifting part of the information retrieval and page selection burden onto the host site.",
@@ -4303,6 +4441,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "machine-readable-ip-feeds",
+      "title": "Machine Readable IP Feeds",
+      "thesis": "By shifting from portal URLs to discrete JSON files on amzndevresources.com, Amazon is aligning its IP verification format with industry-standard machine-readable feeds used by firewall rules and ingress filters.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints"
+      ],
+      "verified_development_slugs": [
+        "amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints"
+      ]
+    },
+    {
       "key": "machine-to-machine-commerce",
       "title": "Machine To Machine Commerce",
       "thesis": "By shifting from upfront enterprise licensing or human credit-card subscriptions to inline HTTP 402 machine payments, infrastructure providers are operationalizing an autonomous economy where agents pay micro-metered rates directly at request time.",
@@ -4367,6 +4520,21 @@
       ],
       "verified_development_slugs": [
         "cloudflare-ai-search-adds-custom-domains-mcp-access-controls-and-link-discovery-"
+      ]
+    },
+    {
+      "key": "mandated-third-party-agent-access-on-messaging-surfaces",
+      "title": "Mandated Third Party Agent Access On Messaging Surfaces",
+      "thesis": "Competition authorities are applying traditional Chapter II abuse-of-dominance rules to conversational surfaces, treating messaging networks as essential distribution infrastructure where blocking rival autonomous agents constitutes unlawful self-preferencing.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
+      ],
+      "verified_development_slugs": [
+        "uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp"
       ]
     },
     {
@@ -4545,6 +4713,21 @@
         "x-discovery-study-analyzes-startup-robots-txt-policies-toward-ai-crawlers"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "messaging-platform-agent-access",
+      "title": "Messaging Platform Agent Access",
+      "thesis": "Antitrust enforcement in the generative AI ecosystem is shifting rapidly from post-hoc investigations to immediate operational remedies. By leveraging interim measures, the regulator intervenes during an ongoing inquiry to avoid market foreclosure before dominant distribution channels can permanently entrench their own proprietary models.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa"
+      ],
+      "verified_development_slugs": [
+        "uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa"
+      ]
     },
     {
       "key": "messaging-platform-gatekeeping",
@@ -5064,6 +5247,19 @@
       "last_updated_at": "2026-10-23T13:06:31.696700Z",
       "related_feed_slugs": [
         "x-discovery-news-media-alliance-demands-meta-withdraw-ai-scraping-terms-for-business-account"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "platform-consolidation-in-consumer-agents",
+      "title": "Platform Consolidation In Consumer Agents",
+      "thesis": "Consumer agentic adoption is developing as an asymmetric funnel where mass-market personal assistants dominate top-of-funnel browsing and price discovery while conversion remains constrained by consumer reluctance to delegate payment credentials.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c"
       ],
       "verified_development_slugs": []
     },
@@ -6558,6 +6754,19 @@
       "last_updated_at": "2026-11-11T15:53:10.884486Z",
       "related_feed_slugs": [
         "x-discovery-openai-launches-business-hub-beta-for-labeled-business-agents-and-analytics"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "telemetry-ownership-clarification",
+      "title": "Telemetry Ownership Clarification",
+      "thesis": "By explicitly codifying technical identifiers like JA4 fingerprints, URLs, and threat telemetry as proprietary \"Network Data\" rather than \"Customer Data,\" Cloudflare establishes clear legal rights to analyze traffic characteristics across its network to distinguish authorized user agents from hostile automation.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-15T04:32:54.805689Z",
+      "last_updated_at": "2026-12-15T04:32:54.805689Z",
+      "related_feed_slugs": [
+        "cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age"
       ],
       "verified_development_slugs": []
     },

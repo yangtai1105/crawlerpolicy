@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-13T23:30:23.896159Z",
-  "last_fully_successful_at": "2026-12-13T23:30:23.896159Z",
+  "last_attempted_at": "2026-12-15T04:32:54.805689Z",
+  "last_fully_successful_at": "2026-12-15T04:32:54.805689Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -40,7 +40,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "gptbot--72a2ae93c31f3126"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -110,9 +112,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "amazonbot--978d8c2bd4a319b3"
+      ],
+      "events_written": [
+        "content/events/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md"
+      ]
     },
     "ccbot": {
       "fetch": "ok",
@@ -150,9 +158,14 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-blog--59d99d923361c975",
+        "cloudflare-blog--0a667bdf185e9088"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-14-cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age.md"
+      ]
     },
     "datadome-blog": {
       "fetch": "ok",
@@ -170,7 +183,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "akamai-blog--b2b650002b49a86e"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -180,7 +195,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "fastly-blog--d0db0b272243f2d6"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -200,9 +217,13 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "human-blog--040443993990fcf1"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c.md"
+      ]
     },
     "uk-cma": {
       "fetch": "ok",
@@ -210,9 +231,21 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "uk-cma--e01b403a838d73c2",
+        "uk-cma--47770f206903ce20",
+        "uk-cma--9fe06958b2952224",
+        "uk-cma--26f8b7909759c410",
+        "uk-cma--298f3ad8103520cf"
+      ],
+      "events_written": [
+        "content/events/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
+        "content/events/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
+        "content/feed/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
+      ]
     },
     "uk-cma-google-search-case": {
       "fetch": "ok",
@@ -240,7 +273,14 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "eu-commission-digital--ce4e056e46179dbd",
+        "eu-commission-digital--601c07a95a1d5667",
+        "eu-commission-digital--ffd094eebbf2caf0",
+        "eu-commission-digital--9c3f8c25370f1852",
+        "eu-commission-digital--969133ed90d90688",
+        "eu-commission-digital--9f0b92d97794cb07"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -310,10 +350,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ucp-spec--a1175ad4be41aace",
-        "ucp-spec--8bd0775602fce0cc"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -383,7 +420,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "knownagents-directory--ae2c0e1f88a119a7"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -403,7 +442,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "stripe-blog--88834a5ec6fa3ce6"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -413,7 +454,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "stratechery--9b1e05a8e6a23abc"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -424,11 +467,15 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--ac3a52456ef7f95d",
-        "simon-willison--7b32aec284065673"
+        "simon-willison--23b9ee05d7270415",
+        "simon-willison--5cc5f8c856111dde",
+        "simon-willison--04df7ef6acec35b7",
+        "simon-willison--c34b457773eca0b5"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-13-simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen.md"
+      ]
     },
     "cloudflare-research": {
       "fetch": "ok",
@@ -446,7 +493,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "openai-blog--82f37838c28872b3",
+        "openai-blog--bbe4661fe94f97ff",
+        "openai-blog--06373c600eed474c",
+        "openai-blog--8bfc917a5e2ba127",
+        "openai-blog--93b880ea1a4d0b1b",
+        "openai-blog--7643629098af6f4b",
+        "openai-blog--a772568368784ecf"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -557,17 +612,27 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--2868bd431531a59e"
+        "x-discovery--8ac1f7c5e2dc7a60",
+        "x-discovery--75b3b4062aeb2706",
+        "x-discovery--960a0d73b7a632b7",
+        "x-discovery--f2c5b845d4a5c9e5"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-13-x-discovery-study-finds-publishers-with-openai-deals-block-anthropic-s-claudebot-while-allow.md"
-      ]
+      "feed_items_written": []
     }
   },
-  "events_written": [],
+  "events_written": [
+    "content/events/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md",
+    "content/events/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
+    "content/events/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
+  ],
   "feed_items_written": [
-    "content/feed/2026-12-13-x-discovery-study-finds-publishers-with-openai-deals-block-anthropic-s-claudebot-while-allow.md"
+    "content/feed/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md",
+    "content/feed/2026-12-14-cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age.md",
+    "content/feed/2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c.md",
+    "content/feed/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
+    "content/feed/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md",
+    "content/feed/2026-12-13-simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen.md"
   ],
   "provider": {
     "name": "gemini",
@@ -577,24 +642,24 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-13",
-    "item_count": 1,
-    "path": "data/daily/2026-12-13.json"
+    "edition_date": "2026-12-15",
+    "item_count": 5,
+    "path": "data/daily/2026-12-15.json"
   },
   "insight_threads": {
-    "thread_count": 509,
+    "thread_count": 524,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
     "status": "ok",
-    "proposed": 0,
+    "proposed": 1,
     "error": ""
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 1,
-    "x_search_calls": 6,
-    "estimated_tool_cost_usd": 0.155893,
+    "candidate_count": 4,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.117541,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
