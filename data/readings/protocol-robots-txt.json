@@ -1,0 +1,15 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "robots-txt",
+  "stance": "RFC 9309 adherence is being transformed from a passive, unverified convention into a rigid, cryptographically attested boolean flag within bot authentication standards.",
+  "adoption_shape": "Cloudflare stands alone in driving this formalization, updating its dual Rust and TypeScript reference implementations to draft-04 registry specs while third-party bot operators and downstream platforms have yet to demonstrate formal adoption.",
+  "new_entrants": "Cloudflare has cemented its position as the core reference implementer, leveraging its updated Web Bot Auth packages to enforce protocol-level controls over post-quantum ML-DSA-44 signature verification and RFC 9309 metadata handling.",
+  "watch_for": "The integration of the boolean rfc9309-compliance field and draft-ietf-webbotauth-httpsig-protocol-01 verification into non-Cloudflare bot runners and verification stacks.",
+  "built_from": [
+    "web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
+  ],
+  "development_count": 2,
+  "generated_at": "2026-12-15T11:14:20.348043Z",
+  "merged_at": null
+}

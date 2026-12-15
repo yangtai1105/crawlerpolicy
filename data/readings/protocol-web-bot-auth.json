@@ -1,0 +1,20 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "web-bot-auth",
+  "stance": "Web Bot Auth is hardening into a production-ready edge signature standard driven almost entirely by Cloudflare, even as peripheral exploratory proposals stall out in committee.",
+  "adoption_shape": "Cloudflare has moved aggressively to standardize implementation mechanics across Rust, TypeScript, and Caddy ahead of a 1.0 release, while the absence of momentum from other working group contributors has allowed secondary avenues like domain-root semantic discovery to quietly lapse.",
+  "new_entrants": "No new corporate entities have entered the standard; activity remains limited to draft authors like Meunier refining registry compliance formats and Cloudflare reinforcing its own verifier implementations and origin-scoped keyrings.",
+  "watch_for": "The emergence or continued lack of third-party production implementations outside Cloudflare's reference libraries as the code base approaches its 1.0 milestone.",
+  "built_from": [
+    "ietf-webbotauth-wg-ietf-web-bot-auth-wg-drops-expired-domain-root-ai-discovery-draft",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-marks-public-enums-non-exhaustive-ahead-of-1-0",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-pins-dependencies-and-adds-ci-for-caddy-verifier-plugin",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-updates-rfc-9309-compliance-field-to-boolean-per-draft-0"
+  ],
+  "development_count": 7,
+  "generated_at": "2026-12-15T11:14:20.348043Z",
+  "merged_at": null
+}
