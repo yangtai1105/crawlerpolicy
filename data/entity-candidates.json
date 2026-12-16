@@ -526,6 +526,19 @@
         "2026-11-05-x-discovery-cloudflare-adds-personal-assistant-controls-while-descope-launches-envoy-for-age"
       ]
     },
+    "player:deutsche welle": {
+      "kind": "player",
+      "observed_name": "Deutsche Welle",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--92d1e453e64bef79"
+      ],
+      "feed_slugs": [
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
+      ]
+    },
     "player:diffbot": {
       "kind": "player",
       "observed_name": "Diffbot",
@@ -669,6 +682,19 @@
       ],
       "feed_slugs": [
         "2026-12-08-datadome-blog-datadome-launches-roi-dashboard-to-quantify-bot-and-agent-mitigation-savings"
+      ]
+    },
+    "player:future": {
+      "kind": "player",
+      "observed_name": "Future",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--92d1e453e64bef79"
+      ],
+      "feed_slugs": [
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
       ]
     },
     "player:gartner": {
@@ -1084,6 +1110,19 @@
       ],
       "feed_slugs": [
         "2026-11-30-x-discovery-study-analyzes-startup-robots-txt-policies-toward-ai-crawlers"
+      ]
+    },
+    "player:mediacorp": {
+      "kind": "player",
+      "observed_name": "Mediacorp",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--92d1e453e64bef79"
+      ],
+      "feed_slugs": [
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
       ]
     },
     "player:mehrdad mehrbod": {
@@ -1637,6 +1676,19 @@
         "2026-12-15-x-discovery-the-new-york-times-reaches-multiyear-ai-licensing-and-training-deal-with-google"
       ]
     },
+    "player:spur coalition": {
+      "kind": "player",
+      "observed_name": "SPUR Coalition",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--92d1e453e64bef79"
+      ],
+      "feed_slugs": [
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
+      ]
+    },
     "player:stability ai": {
       "kind": "player",
       "observed_name": "Stability AI",
@@ -1756,6 +1808,19 @@
       "feed_slugs": [
         "2026-11-13-x-discovery-payment-networks-introduce-public-key-signing-protocols-for-ai-agents",
         "2026-11-19-imperva-blog-thales-and-imperva-report-automated-traffic-reached-53-in-2025-as-ai-bot-attacks"
+      ]
+    },
+    "player:the asahi shimbun": {
+      "kind": "player",
+      "observed_name": "The Asahi Shimbun",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--92d1e453e64bef79"
+      ],
+      "feed_slugs": [
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
       ]
     },
     "player:the financial times": {
@@ -1886,13 +1951,15 @@
       "kind": "player",
       "observed_name": "The Washington Post",
       "first_seen_at": "2026-10-18T12:27:30.284320Z",
-      "last_seen_at": "2026-10-18T12:27:30.284320Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "x-discovery--2b648ecaac3158c1"
+        "x-discovery--2b648ecaac3158c1",
+        "x-discovery--92d1e453e64bef79"
       ],
       "feed_slugs": [
-        "2026-10-17-x-discovery-google-expands-news-ai-pilot-licensing-to-over-400-publishers"
+        "2026-10-17-x-discovery-google-expands-news-ai-pilot-licensing-to-over-400-publishers",
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
       ]
     },
     "player:thomson reuters": {
@@ -2145,6 +2212,32 @@
         "2026-10-30-akamai-blog-akamai-intelligence-report-details-agentic-web-exploits-and-unauthenticated-mcp-"
       ]
     },
+    "protocol:aspa": {
+      "kind": "protocol",
+      "observed_name": "ASPA",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "cloudflare-blog--fc34726bb60b6af2"
+      ],
+      "feed_slugs": [
+        "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
+      ]
+    },
+    "protocol:bgp": {
+      "kind": "protocol",
+      "observed_name": "BGP",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "cloudflare-blog--fc34726bb60b6af2"
+      ],
+      "feed_slugs": [
+        "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
+      ]
+    },
     "protocol:cbcp": {
       "kind": "protocol",
       "observed_name": "CBCP",
@@ -2156,6 +2249,32 @@
       ],
       "feed_slugs": [
         "2026-10-22-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-drafts-on-crawler-best-practices-and-ip-range-publi"
+      ]
+    },
+    "protocol:content telemetry standard": {
+      "kind": "protocol",
+      "observed_name": "Content Telemetry Standard",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--92d1e453e64bef79"
+      ],
+      "feed_slugs": [
+        "2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki"
+      ]
+    },
+    "protocol:dns": {
+      "kind": "protocol",
+      "observed_name": "DNS",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "cloudflare-blog--fc34726bb60b6af2"
+      ],
+      "feed_slugs": [
+        "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
       ]
     },
     "protocol:draft-ietf-webbotauth-httpsig-protocol": {
@@ -2298,8 +2417,8 @@
       "kind": "protocol",
       "observed_name": "HTTP",
       "first_seen_at": "2026-10-13T15:36:53.900599Z",
-      "last_seen_at": "2026-12-04T16:40:00.398471Z",
-      "occurrences": 13,
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 14,
       "evidence_ids": [
         "datadome-blog--42fa450a86dba89a",
         "cloudflare-blog--5a2555e77804fad4",
@@ -2313,7 +2432,8 @@
         "google-user-triggered-fetchers--ec688633c7fe780b",
         "cloudflare-blog--a3079668fb221868",
         "google-extended--81725c6cada86bb6",
-        "google-user-triggered-fetchers--6e859c6ff76a181d"
+        "google-user-triggered-fetchers--6e859c6ff76a181d",
+        "cloudflare-blog--6488c46c4fd568b2"
       ],
       "feed_slugs": [
         "2026-10-13-datadome-blog-datadome-benchmark-finds-65-3-of-21-491-tested-sites-fail-to-stop-automated-bots",
@@ -2328,7 +2448,8 @@
         "2026-11-23-google-user-triggered-fetchers-google-formally-documents-six-user-triggered-fetchers-and-abuse-reporting-workfl",
         "2026-11-25-cloudflare-blog-cloudflare-launches-search-for-agents-with-rfc-10008-query-support",
         "2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation",
-        "2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching"
+        "2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching",
+        "2026-12-16-cloudflare-blog-cloudflare-network-analysis-finds-32-of-named-crawler-requests-are-redundant"
       ]
     },
     "protocol:http 402": {
@@ -2390,13 +2511,15 @@
       "kind": "protocol",
       "observed_name": "HTTPS",
       "first_seen_at": "2026-11-18T16:57:56.492918Z",
-      "last_seen_at": "2026-11-18T16:57:56.492918Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "simon-willison--f69f9c6e99c6f354"
+        "simon-willison--f69f9c6e99c6f354",
+        "cloudflare-blog--fc34726bb60b6af2"
       ],
       "feed_slugs": [
-        "2026-11-17-simon-willison-prime-radiant-and-simon-willison-introduce-external-sandboxes-and-network-allow-"
+        "2026-11-17-simon-willison-prime-radiant-and-simon-willison-introduce-external-sandboxes-and-network-allow-",
+        "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
       ]
     },
     "protocol:ja4": {
@@ -2762,6 +2885,19 @@
         "2026-10-30-akamai-blog-akamai-intelligence-report-details-agentic-web-exploits-and-unauthenticated-mcp-"
       ]
     },
+    "protocol:rpki": {
+      "kind": "protocol",
+      "observed_name": "RPKI",
+      "first_seen_at": "2026-12-16T18:40:00.688834Z",
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "cloudflare-blog--fc34726bb60b6af2"
+      ],
+      "feed_slugs": [
+        "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
+      ]
+    },
     "protocol:rsassa-pkcs1-v1_5": {
       "kind": "protocol",
       "observed_name": "RSASSA-PKCS1-v1_5",
@@ -2818,17 +2954,19 @@
       "kind": "protocol",
       "observed_name": "TLS",
       "first_seen_at": "2026-10-15T13:05:42.271060Z",
-      "last_seen_at": "2026-11-19T17:05:06.465696Z",
-      "occurrences": 3,
+      "last_seen_at": "2026-12-16T18:40:00.688834Z",
+      "occurrences": 4,
       "evidence_ids": [
         "cloudflare-blog--5a2555e77804fad4",
         "cloudflare-research--a8857902d6605e13",
-        "datadome-blog--fc474466054217d1"
+        "datadome-blog--fc474466054217d1",
+        "cloudflare-blog--fc34726bb60b6af2"
       ],
       "feed_slugs": [
         "2026-10-14-cloudflare-blog-cloudflare-data-shows-yandex-outage-halted-verified-crawlers-while-malicious-aut",
         "2026-11-06-cloudflare-research-cloudflare-designs-post-quantum-anonymous-credentials-for-agent-rate-limiting-un",
-        "2026-11-19-datadome-blog-datadome-launches-bot-and-agent-protection-via-amazon-cloudfront-functions-netwo"
+        "2026-11-19-datadome-blog-datadome-launches-bot-and-agent-protection-via-amazon-cloudfront-functions-netwo",
+        "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
       ]
     },
     "protocol:trusted agent protocol": {

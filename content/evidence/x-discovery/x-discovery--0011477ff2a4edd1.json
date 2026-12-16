@@ -1,0 +1,35 @@
+{
+  "evidence_id": "x-discovery--0011477ff2a4edd1",
+  "source": "x-discovery",
+  "source_url": "https://x.com/Cloudflare/status/2133218117195022376",
+  "supporting_urls": [
+    "https://blog.cloudflare.com/crawler-waste-freshness"
+  ],
+  "published_at": "2026-12-16T15:10:07Z",
+  "detected_at": "2026-12-16T18:40:00.688834Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--0011477ff2a4edd1.json",
+  "content_hash": "sha256:693ac32579ca84dfec7cebb69c6c34833e79c8df98a786a57226cdb2ace98078",
+  "external_id": "2133218117195022376",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Cloudflare measures crawler waste on freshness",
+  "content": "X author: @Cloudflare\n\nCloudflare published new measurement data showing that about one in three crawler requests fetches content the crawler already has, analyzing why it happens and what would reduce redundant crawling.\n\nLinked sources:\n- https://blog.cloudflare.com/crawler-waste-freshness",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "Cloudflare",
+    "post_url": "https://x.com/Cloudflare/status/2133218117195022376",
+    "linked_urls": [
+      "https://blog.cloudflare.com/crawler-waste-freshness"
+    ],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "covered",
+      "matched": "feed:cloudflare-blog-cloudflare-network-analysis-finds-32-of-named-crawler-requests-are-redundant",
+      "reason": "links the same page as cloudflare-blog"
+    }
+  }
+}

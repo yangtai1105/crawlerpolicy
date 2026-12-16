@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-16T03:29:39.709691Z",
-  "last_fully_successful_at": "2026-12-16T03:29:39.709691Z",
+  "last_attempted_at": "2026-12-16T18:40:00.688834Z",
+  "last_fully_successful_at": "2026-12-16T18:40:00.688834Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -150,9 +150,16 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-blog--fc34726bb60b6af2",
+        "cloudflare-blog--3d7a6718cef9b6c6",
+        "cloudflare-blog--6488c46c4fd568b2"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri.md",
+        "content/feed/2026-12-16-cloudflare-blog-cloudflare-network-analysis-finds-32-of-named-crawler-requests-are-redundant.md"
+      ]
     },
     "datadome-blog": {
       "fetch": "ok",
@@ -171,9 +178,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--d1498a8edcadeb72",
-        "akamai-blog--e9731e4b2e7d95c8",
-        "akamai-blog--53b00a44de9b26e0"
+        "akamai-blog--970740d4bf276dfb"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -215,17 +220,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--c695f3df775c78e2",
-        "uk-cma--6f7d05af9732cd52",
-        "uk-cma--9d9ef62d081c6467",
-        "uk-cma--ffd16d5b22ff298a",
-        "uk-cma--be63b3e5f89b0600",
-        "uk-cma--2fd0b5923c4f548d",
-        "uk-cma--7910314c1daa42cb",
-        "uk-cma--ff0cc4cff8185751",
-        "uk-cma--5d73331ff27206ab",
-        "uk-cma--3a5a988a2cebf76e",
-        "uk-cma--7ded754a136631b7"
+        "uk-cma--1ad9ee8474957a8e",
+        "uk-cma--171d229bf70acdd0"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -257,11 +253,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--8f2a2b9bc0fa184d",
-        "eu-commission-digital--98dcb373745a0bd3",
-        "eu-commission-digital--59c88de8fcc5cb5e",
-        "eu-commission-digital--a5f225b457dd8270",
-        "eu-commission-digital--1a820f397b70b5b0"
+        "eu-commission-digital--827a45f1559f3966",
+        "eu-commission-digital--43d19551f2a81ee7",
+        "eu-commission-digital--28d4264adf7edd3c",
+        "eu-commission-digital--66548a138c72867f",
+        "eu-commission-digital--871fe920ff2a5552",
+        "eu-commission-digital--b0240cabb0b524ee",
+        "eu-commission-digital--c2204fb8422cb3a1"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -272,7 +270,11 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "us-ftc-federal-register--9b4dde6e67ffd049",
+        "us-ftc-federal-register--ba9c14825a9b427f",
+        "us-ftc-federal-register--45a77fa7f2e0e4eb"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -343,7 +345,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x402-spec--fe402a25ac090d38"
+        "x402-spec--8d5d3ee861a02a36"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -404,9 +406,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "knownagents-directory--0c0f5add1c8f6ea4"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -437,7 +437,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--aeecd783df2e4f0c"
+        "stratechery--8feb0c573ecd65a6"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -449,11 +449,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--2b983b85882d0bdd",
-        "simon-willison--73fe2163725b45e5",
-        "simon-willison--1b6c86eba2c792d6",
-        "simon-willison--fd3b557849f487ea",
-        "simon-willison--819b195993f33a0b"
+        "simon-willison--c1eec6809259ccc2"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -474,12 +470,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "openai-blog--910728f46255883c",
-        "openai-blog--d2c72dfd3cd8f3a4",
-        "openai-blog--69eecfbac541eca8",
-        "openai-blog--353c1ba7fb8ad0cf"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -590,19 +581,21 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--970bb3c073b32032",
-        "x-discovery--ca27ccda02ac0409",
-        "x-discovery--4175f60e7fae0101"
+        "x-discovery--0011477ff2a4edd1",
+        "x-discovery--92d1e453e64bef79",
+        "x-discovery--035d001b7d75eb47"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-15-x-discovery-the-new-york-times-reaches-multiyear-ai-licensing-and-training-deal-with-google.md"
+        "content/feed/2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki.md"
       ]
     }
   },
   "events_written": [],
   "feed_items_written": [
-    "content/feed/2026-12-15-x-discovery-the-new-york-times-reaches-multiyear-ai-licensing-and-training-deal-with-google.md"
+    "content/feed/2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri.md",
+    "content/feed/2026-12-16-cloudflare-blog-cloudflare-network-analysis-finds-32-of-named-crawler-requests-are-redundant.md",
+    "content/feed/2026-12-16-x-discovery-spur-coalition-expands-to-125-members-to-standardize-ai-licensing-and-bot-tracki.md"
   ],
   "provider": {
     "name": "gemini",
@@ -613,11 +606,11 @@
   "daily_brief": {
     "status": "published",
     "edition_date": "2026-12-16",
-    "item_count": 1,
+    "item_count": 4,
     "path": "data/daily/2026-12-16.json"
   },
   "insight_threads": {
-    "thread_count": 526,
+    "thread_count": 536,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -629,7 +622,7 @@
     "status": "live",
     "candidate_count": 3,
     "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.113149,
+    "estimated_tool_cost_usd": 0.134147,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
