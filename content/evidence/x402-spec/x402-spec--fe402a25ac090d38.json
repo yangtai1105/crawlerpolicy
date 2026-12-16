@@ -1,0 +1,19 @@
+{
+  "evidence_id": "x402-spec--fe402a25ac090d38",
+  "source": "x402-spec",
+  "source_url": "https://github.com/x402-foundation/x402/pull/4745",
+  "supporting_urls": [],
+  "published_at": "2026-12-15T18:17:22Z",
+  "detected_at": "2026-12-16T03:29:39.709691Z",
+  "content_path": "content/evidence/x402-spec/x402-spec--fe402a25ac090d38.json",
+  "content_hash": "sha256:063d5a386cebddf821791fe99517025e749ff968136ce60517367404fa7d0dbd",
+  "external_id": "pr:4745",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #4745: docs(specs): add facilitator insufficient balance reason code",
+  "content": "## Description\r\n\r\nDocuments `invalid_exact_evm_facilitator_insufficient_balance` in section 9 of the v2 specification.\r\n\r\nThe exact EVM facilitator returns this code since #4605, when its own native balance cannot pay the gas for the settlement transaction. The payment is valid in that case, so the entry tells clients not to re-sign.\r\n\r\nRefs #4589, #4702. Go, Python and the Permit2 path do not return this code yet.\r\n\r\n## Tests\r\n\r\nSpec text only, no code changed. Checked that the code string matches `ErrFacilitatorInsufficientBalance` in `typescript/packages/mechanisms/evm/src/exact/facilitator/errors.ts`.\r\n\r\n## Checklist\r\n\r\n- [x] I have formatted and linted my code\r\n- [x] All new and existing tests pass\r\n- [x] My commits are signed (required for merge) -- you may need to rebase if you initially pushed unsigned commits\r\n- [x] I added a changelog fragment for user-facing changes (docs-only changes can skip)\r\n\r\nAI disclosure: drafted with Claude Code, reviewed by me.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

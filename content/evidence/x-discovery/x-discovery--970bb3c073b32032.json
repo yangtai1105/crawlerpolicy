@@ -1,0 +1,51 @@
+{
+  "evidence_id": "x-discovery--970bb3c073b32032",
+  "source": "x-discovery",
+  "source_url": "https://x.com/verge/status/2132946551962305020",
+  "supporting_urls": [
+    "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+  ],
+  "published_at": "2026-12-15T21:11:00Z",
+  "detected_at": "2026-12-16T03:29:39.709691Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--970bb3c073b32032.json",
+  "content_hash": "sha256:54a922ba8bb06e1c515daadc4302e3f50167d8aeb7fe081c4340e7e589ec9be4",
+  "external_id": "2132946551962305020",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Google and New York Times sign expanded AI content licensing deal",
+  "content": "X author: @verge\n\nGoogle and the New York Times expanded their commercial partnership to include a licensing deal allowing Google to use NYT articles across its AI features and products.\n\nLinked sources:\n- https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "verge",
+    "post_url": "https://x.com/verge/status/2132946551962305020",
+    "linked_urls": [
+      "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    ],
+    "provider_citations": [],
+    "front": "rights-markets",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "The candidate reports a new AI content licensing agreement between Google and The New York Times, which has not been covered in any previously seen items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "final_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "method": "json-ld",
+        "chars": 972,
+        "sha256": "f55093994a4fa4c21f0cf9345bfba52d720a4e3f88bec4ded1323b0f66aaaaf1",
+        "saved_copy": "https://github.com/yangtai1105/crawlerpolicy-archive/blob/main/articles/2026-12-15/x-discovery--970bb3c073b32032-1.md",
+        "archived_copy": "https://web.archive.org/web/20261215213146/https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      }
+    ],
+    "fact_coverage": {
+      "figures_in_source": 1,
+      "figures_kept": 1,
+      "missing": []
+    }
+  }
+}

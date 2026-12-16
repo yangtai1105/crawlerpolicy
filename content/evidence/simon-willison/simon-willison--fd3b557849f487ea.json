@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--fd3b557849f487ea",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "supporting_urls": [],
+  "published_at": "2026-12-15T22:27:05Z",
+  "detected_at": "2026-12-16T03:29:39.709691Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--fd3b557849f487ea.json",
+  "content_hash": "sha256:8bcb35a49896849ce126ccda22deafa8d9650d40fd552f1e915c8b64d23c0ca8",
+  "external_id": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "datasette-secrets 0.3a1",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p>\n        <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your <code>internal.db</code> database.</p>\n<p>The new release fixes one minor bug and upgrades the UI.</p>\n<p><img alt=\"Not set (3) - then notes about adding SPRITES_API_KEY (for the Sprites 2 sandbox backend) and OPENAI_API_KEY with a link to their admin page.\" src=\"https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

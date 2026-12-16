@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-15T04:32:54.805689Z",
-  "last_fully_successful_at": "2026-12-15T04:32:54.805689Z",
+  "last_attempted_at": "2026-12-16T03:29:39.709691Z",
+  "last_fully_successful_at": "2026-12-16T03:29:39.709691Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -40,9 +40,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "gptbot--72a2ae93c31f3126"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -112,15 +110,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "amazonbot--978d8c2bd4a319b3"
-      ],
-      "events_written": [
-        "content/events/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "ccbot": {
       "fetch": "ok",
@@ -158,14 +150,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-blog--59d99d923361c975",
-        "cloudflare-blog--0a667bdf185e9088"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-14-cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age.md"
-      ]
+      "feed_items_written": []
     },
     "datadome-blog": {
       "fetch": "ok",
@@ -184,7 +171,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--b2b650002b49a86e"
+        "akamai-blog--d1498a8edcadeb72",
+        "akamai-blog--e9731e4b2e7d95c8",
+        "akamai-blog--53b00a44de9b26e0"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -195,9 +184,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "fastly-blog--d0db0b272243f2d6"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -217,13 +204,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "human-blog--040443993990fcf1"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c.md"
-      ]
+      "feed_items_written": []
     },
     "uk-cma": {
       "fetch": "ok",
@@ -232,20 +215,20 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--e01b403a838d73c2",
-        "uk-cma--47770f206903ce20",
-        "uk-cma--9fe06958b2952224",
-        "uk-cma--26f8b7909759c410",
-        "uk-cma--298f3ad8103520cf"
+        "uk-cma--c695f3df775c78e2",
+        "uk-cma--6f7d05af9732cd52",
+        "uk-cma--9d9ef62d081c6467",
+        "uk-cma--ffd16d5b22ff298a",
+        "uk-cma--be63b3e5f89b0600",
+        "uk-cma--2fd0b5923c4f548d",
+        "uk-cma--7910314c1daa42cb",
+        "uk-cma--ff0cc4cff8185751",
+        "uk-cma--5d73331ff27206ab",
+        "uk-cma--3a5a988a2cebf76e",
+        "uk-cma--7ded754a136631b7"
       ],
-      "events_written": [
-        "content/events/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
-        "content/events/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
-        "content/feed/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
-      ]
+      "events_written": [],
+      "feed_items_written": []
     },
     "uk-cma-google-search-case": {
       "fetch": "ok",
@@ -274,12 +257,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--ce4e056e46179dbd",
-        "eu-commission-digital--601c07a95a1d5667",
-        "eu-commission-digital--ffd094eebbf2caf0",
-        "eu-commission-digital--9c3f8c25370f1852",
-        "eu-commission-digital--969133ed90d90688",
-        "eu-commission-digital--9f0b92d97794cb07"
+        "eu-commission-digital--8f2a2b9bc0fa184d",
+        "eu-commission-digital--98dcb373745a0bd3",
+        "eu-commission-digital--59c88de8fcc5cb5e",
+        "eu-commission-digital--a5f225b457dd8270",
+        "eu-commission-digital--1a820f397b70b5b0"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -360,7 +342,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x402-spec--fe402a25ac090d38"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -421,7 +405,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "knownagents-directory--ae2c0e1f88a119a7"
+        "knownagents-directory--0c0f5add1c8f6ea4"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -442,9 +426,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stripe-blog--88834a5ec6fa3ce6"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -455,7 +437,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--9b1e05a8e6a23abc"
+        "stratechery--aeecd783df2e4f0c"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -467,15 +449,14 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--23b9ee05d7270415",
-        "simon-willison--5cc5f8c856111dde",
-        "simon-willison--04df7ef6acec35b7",
-        "simon-willison--c34b457773eca0b5"
+        "simon-willison--2b983b85882d0bdd",
+        "simon-willison--73fe2163725b45e5",
+        "simon-willison--1b6c86eba2c792d6",
+        "simon-willison--fd3b557849f487ea",
+        "simon-willison--819b195993f33a0b"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-13-simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen.md"
-      ]
+      "feed_items_written": []
     },
     "cloudflare-research": {
       "fetch": "ok",
@@ -494,13 +475,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--82f37838c28872b3",
-        "openai-blog--bbe4661fe94f97ff",
-        "openai-blog--06373c600eed474c",
-        "openai-blog--8bfc917a5e2ba127",
-        "openai-blog--93b880ea1a4d0b1b",
-        "openai-blog--7643629098af6f4b",
-        "openai-blog--a772568368784ecf"
+        "openai-blog--910728f46255883c",
+        "openai-blog--d2c72dfd3cd8f3a4",
+        "openai-blog--69eecfbac541eca8",
+        "openai-blog--353c1ba7fb8ad0cf"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -612,27 +590,19 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--8ac1f7c5e2dc7a60",
-        "x-discovery--75b3b4062aeb2706",
-        "x-discovery--960a0d73b7a632b7",
-        "x-discovery--f2c5b845d4a5c9e5"
+        "x-discovery--970bb3c073b32032",
+        "x-discovery--ca27ccda02ac0409",
+        "x-discovery--4175f60e7fae0101"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-15-x-discovery-the-new-york-times-reaches-multiyear-ai-licensing-and-training-deal-with-google.md"
+      ]
     }
   },
-  "events_written": [
-    "content/events/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md",
-    "content/events/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
-    "content/events/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md"
-  ],
+  "events_written": [],
   "feed_items_written": [
-    "content/feed/2026-12-15-amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints.md",
-    "content/feed/2026-12-14-cloudflare-blog-cloudflare-updates-agreements-and-privacy-policy-to-clarify-network-data-and-age.md",
-    "content/feed/2026-12-14-human-blog-cyber-week-2026-telemetry-shows-surge-in-agentic-browsing-outpacing-autonomous-c.md",
-    "content/feed/2026-12-14-uk-cma-uk-cma-imposes-interim-measures-ordering-meta-to-allow-rival-ai-agents-on-whatsa.md",
-    "content/feed/2026-12-14-uk-cma-uk-cma-investigates-meta-for-restricting-third-party-ai-agents-on-whatsapp.md",
-    "content/feed/2026-12-13-simon-willison-simon-willison-details-yaml-driven-web-automation-in-shot-scraper-video-for-agen.md"
+    "content/feed/2026-12-15-x-discovery-the-new-york-times-reaches-multiyear-ai-licensing-and-training-deal-with-google.md"
   ],
   "provider": {
     "name": "gemini",
@@ -642,24 +612,24 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-15",
-    "item_count": 5,
-    "path": "data/daily/2026-12-15.json"
+    "edition_date": "2026-12-16",
+    "item_count": 1,
+    "path": "data/daily/2026-12-16.json"
   },
   "insight_threads": {
-    "thread_count": 524,
+    "thread_count": 526,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
     "status": "ok",
-    "proposed": 1,
+    "proposed": 0,
     "error": ""
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 4,
+    "candidate_count": 3,
     "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.117541,
+    "estimated_tool_cost_usd": 0.113149,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
