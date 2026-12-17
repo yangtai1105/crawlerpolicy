@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ucp-spec--85c0fb3fe31e2024",
+  "source": "ucp-spec",
+  "source_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1183",
+  "supporting_urls": [],
+  "published_at": "2026-12-17T05:40:18Z",
+  "detected_at": "2026-12-17T14:53:38.333042Z",
+  "content_path": "content/evidence/ucp-spec/ucp-spec--85c0fb3fe31e2024.json",
+  "content_hash": "sha256:2223b09e45391d1f9e6509d8e7a27ae79bd16811f221ccf854f2f09524581e02",
+  "external_id": "pr:1183",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #1183: feat(schema): add webmcp to service transport enum",
+  "content": "Adds webmcp to the service transport enum and anyOf branches in source/schemas/service.json, split from @igrigorik's draft WebMCP transport binding PR (#1073) and following the WebMCP transport proposal (#426).\r\n\r\nThe Shopping Technical Council decided to decouple #1073 from the 2027-01-07 release while the W3C WebMCP specification finalizes (expected early January), with the plan to backport #1073 into 2027-01-07 once finalized. Because transport is a closed enum in service.json and compiles to closed unions in the generated SDKs, it is the only non-additive piece of #1073: landing webmcp before the release cut ensures early 2027-01-07 validators and SDKs accept profiles advertising webmcp once the full binding (docs, OpenRPC, and the UI extension) is backported.\r\n\r\nFollowing the same pattern as embedded, endpoint is left optional and unrestricted rather than forbidden in schema, and config remains an open object.",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
