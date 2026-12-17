@@ -535,6 +535,22 @@
   tier: primary
   role: infrastructure
 
+- slug: lab-google-crawling-updates
+  type: rss_feed
+  url: https://developers.google.com/crawling/docs/changelog/crawling_docs_updates.rss
+  display_name: Google Crawling Infrastructure
+  default_tracks: [search-discovery, access-controls]
+  tier: primary
+  role: platform-docs
+
+- slug: lab-ietf-webbotauth-revisions
+  type: rss_feed
+  url: https://datatracker.ietf.org/feed/document-changes/draft-ietf-webbotauth-httpsig-protocol/
+  display_name: IETF Web Bot Auth
+  default_tracks: [standards-protocols, identity-authorization]
+  tier: primary
+  role: standards
+
 # ─── Canonical cross-front coverage anchors ───
 # These fixed endpoints strengthen authority and do not trigger historical
 # backfill. One resilient anchor per public front is required; adjacent

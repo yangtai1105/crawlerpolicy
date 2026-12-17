@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import ExperimentLinks from "../../components/ExperimentLinks.astro";
+import NewsList from "../../components/NewsList.astro";
+import { loadNews } from "../../lib/news";
+
+const news = loadNews();
+---
+
+<Base title="News" description="Short updates from primary sources on web crawling, search and agent identity.">
+  <div class="container lab-page">
+    <header class="lab-intro">
+      <h1>News</h1>
+      <p class="lab-lede">Short updates on crawler policies, retrieval and agent identity, sourced from official publications.</p>
+    </header>
+    <div class="lab-section-heading"><ExperimentLinks /><a class="text-link" href="/feed.xml">RSS ↗</a></div>
+    <NewsList items={news} />
+  </div>
+</Base>

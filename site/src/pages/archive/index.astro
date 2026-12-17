@@ -3,7 +3,6 @@ import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import { listWeeks } from "../../lib/critical_reading";
 import { findSource } from "../../lib/sources";
-import { FRONTS, FRONT_LABELS } from "../../lib/taxonomy";
 
 const events = (await getCollection("legacyEvents"))
   .filter((event) => event.data.change_kind === "material")
@@ -11,18 +10,20 @@ const events = (await getCollection("legacyEvents"))
 const dispatches = listWeeks();
 ---
 
-<Base title="Legacy Archive" description="Pre-refactor crawler policy events and weekly dispatches">
-  <main class="container archive-page">
+<Base title="Publication archive" description="Past daily briefs, weekly intelligence, developments and crawler policy dispatches">
+  <div class="container archive-page">
     <header>
       <p class="label">Historical record</p>
-      <h1>Legacy Archive</h1>
+      <h1>Publication archive</h1>
       <p class="lede">
-        Schema-v1 events and the former Weekly Dispatch are preserved unchanged. They remain
-        useful context, but are excluded from current developments, trends, and intelligence.
+        Browse the Field Ledger, weekly intelligence and earlier dispatches. Articles and issues retain their original links.
       </p>
-      <nav class="current-fronts" aria-label="Current intelligence fronts">
-        <span class="utility-label">Continue with current intelligence</span>
-        {FRONTS.map((front) => <a href={`/fronts/${front}`}>{FRONT_LABELS[front]}</a>)}
+      <nav class="current-fronts" aria-label="Intelligence archives">
+        <a href="/archive/field-ledger">Daily Brief</a>
+        <a href="/intelligence">Weekly Intelligence</a>
+        <a href="/developments">Developments</a>
+        <a href="/fronts">Themes</a>
+        <a href="/sources">Sources</a>
       </nav>
     </header>
 
@@ -49,7 +50,7 @@ const dispatches = listWeeks();
         ))}
       </ol>
     </section>
-  </main>
+  </div>
 </Base>
 
 <style>

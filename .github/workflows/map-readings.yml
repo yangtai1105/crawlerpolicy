@@ -1,8 +1,6 @@
 name: Map Readings
 
 on:
-  schedule:
-    - cron: "0 14 * * 1"   # Mondays at 14:00 UTC, after Weekly Intelligence
   workflow_dispatch: {}
 
 permissions:

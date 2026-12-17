@@ -1,0 +1,89 @@
+---
+import Base from "../layouts/Base.astro";
+import { experimentLinks, labEndpoints, registry } from "../lib/lab";
+const usage = experimentLinks.find((experiment) => experiment.id === "usage")!;
+---
+
+<Base title="Usage controls" description="Google-Extended, Applebot-Extended and shared training preferences measured independently from crawler access.">
+  <div class="container lab-page" data-usage-study data-snapshot-url={labEndpoints.summary}>
+    <header class="lab-intro">
+      <h1>Content usage controls</h1>
+      <p class="lab-lede">Some publisher directives apply to what a provider does with fetched content. This study records the actual directives and verified fetches for those pages.</p>
+    </header>
+    <section aria-labelledby="google-heading">
+      <div class="lab-section-heading"><h2 id="google-heading">Google-Extended</h2><a class="text-link" href={usage.url}>Visit the experiment ↗</a></div>
+      <p>Both groups are open to Googlebot and GoogleOther. The listed <code>Google-Extended</code> restriction applies to one group. Google documents this token for certain future model training and Google Search–external grounding. It supplies a separate Search Console control for AI Overviews and AI Mode.</p>
+      <p class="lab-small">Internal model training and grounding remain unobservable in the lab’s request logs.</p>
+      <ul class="lab-source-list" aria-label="Google documentation">
+        <li><a href="https://developers.google.com/crawling/docs/google-extended">Google-Extended documentation ↗</a></li>
+        <li><a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">Google’s other AI controls ↗</a></li>
+      </ul>
+      <p class="lab-empty usage-status" data-usage-status role="status">Awaiting published Google fetch observations.</p>
+      <div class="lab-table-wrap" role="region" aria-label="Google-Extended comparison" tabindex="0" data-usage-wrap hidden>
+        <table class="lab-table"><thead><tr><th scope="col">Verified identity</th><th scope="col">Group A · extended permitted</th><th scope="col">Group B · extended restricted</th></tr></thead><tbody data-usage-rows></tbody></table>
+      </div>
+      <details data-usage-policy hidden><summary>View the versioned robots.txt</summary><p class="lab-label" data-usage-hash></p><pre data-usage-robots></pre></details>
+    </section>
+    <section class="lab-section" aria-labelledby="reference-heading">
+      <h2 id="reference-heading">Policy reference</h2>
+      <ul class="lab-data-list" aria-label="Training and grounding policy tokens">
+        {registry.policies.map((policy) => (
+          <li id={policy.id}>
+            <h3><code>{policy.name}</code></h3>
+            {policy.effective && <p class="lab-label">{policy.effective}</p>}
+            <p>{policy.note}</p>
+            <ul class="lab-source-list">{policy.sources.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { registry } from "../lib/lab";
+  import { label, readLatestSnapshot, snapshotMessage } from "../lib/lab-data";
+
+  const study = document.querySelector<HTMLElement>("[data-usage-study]");
+  if (study?.dataset.snapshotUrl) {
+    const current = await readLatestSnapshot(study.dataset.snapshotUrl);
+    const note = study.querySelector<HTMLElement>("[data-usage-status]");
+    const round = current?.snapshot.rounds.filter((item) => item.kind === "usage").at(-1);
+    if (current && round && note) {
+      const counts = new Map<string, { a: number; b: number }>();
+      for (const row of current.snapshot.usage.filter((row) => row.round_id === round.id)) {
+        const groups = counts.get(row.bot_id) ?? { a: 0, b: 0 };
+        if (row.group === "a" || row.group === "b") groups[row.group] += row.count;
+        counts.set(row.bot_id, groups);
+      }
+      const hasHits = [...counts.values()].some(({ a, b }) => a + b > 0);
+      note.textContent = `${label(round.status)} · ${snapshotMessage(current.snapshot, current.cached)}. ${hasHits ? "Success counts group verified Google fetches." : "No verified Google fetches were recorded in this snapshot."}`;
+      const wrap = study.querySelector<HTMLElement>("[data-usage-wrap]");
+      if (wrap) wrap.hidden = counts.size === 0;
+      study.querySelector("[data-usage-rows]")?.replaceChildren(...[...counts].map(([id, counts]) => {
+        const row = document.createElement("tr");
+        const header = document.createElement("th");
+        header.scope = "row";
+        header.textContent = registry.bots.find((bot) => bot.id === id)?.name ?? id;
+        row.append(header);
+        row.insertCell().textContent = String(counts.a);
+        row.insertCell().textContent = String(counts.b);
+        return row;
+      }));
+      const details = study.querySelector<HTMLElement>("[data-usage-policy]");
+      const hash = study.querySelector<HTMLElement>("[data-usage-hash]");
+      const robots = study.querySelector<HTMLElement>("[data-usage-robots]");
+      if (details && hash && robots) {
+        details.hidden = false;
+        hash.textContent = `${round.id} · SHA-256 ${round.robots_sha256}`;
+        robots.textContent = round.robots;
+      }
+    }
+  }
+</script>
+
+<style>
+  .usage-status { margin-top: var(--space-5); }
+  [data-usage-policy] { margin-top: var(--space-4); overflow-wrap: anywhere; }
+  [data-usage-policy] summary { cursor: pointer; }
+</style>

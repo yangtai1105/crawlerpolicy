@@ -1,0 +1,194 @@
+---
+import Base from "../layouts/Base.astro";
+import { experimentLinks, labEndpoints, publicLab } from "../lib/lab";
+---
+
+<Base title="Experiments" description="Current rounds, robots.txt versions, request evidence, and signed-agent observations.">
+  <div class="container lab-page" data-experiments data-snapshot-url={labEndpoints.summary} data-lab-base={publicLab}>
+    <header class="lab-intro">
+      <h1>Experiments</h1>
+      <p class="lab-lede">Inspect the policy served for each round, the requests it received, and the evidence behind each observation.</p>
+    </header>
+
+    <ul class="experiment-entries" aria-label="Experiment entrances">
+      {experimentLinks.map(({ id, title, url, rule }) => (
+        <li><a href={url}>{title} <span aria-hidden="true">↗</span></a><p class="lab-label">{rule}</p><p data-experiment-kind={id}>Awaiting status</p></li>
+      ))}
+    </ul>
+    <section class="lab-section" aria-labelledby="snapshot-heading">
+      <div class="lab-section-heading"><h2 id="snapshot-heading">Published snapshots</h2><a class="text-link" href="/methodology">How to read the evidence →</a></div>
+      <p data-experiment-status role="status" class="lab-small">Awaiting a public snapshot.</p>
+      <div class="snapshot-tools">
+        <div class="lab-inline-links"><a data-snapshot-json href={labEndpoints.summary}>Snapshot JSON</a><a href={labEndpoints.evidence}>Latest evidence CSV</a></div>
+        <form class="lab-filter snapshot-form" hidden>
+          <label><span class="lab-label">Load a snapshot date (UTC)</span><input name="date" type="date" required /></label>
+          <button type="submit">Load</button><button type="button" data-latest>Latest</button>
+        </form>
+      </div>
+      <ul data-rounds class="lab-data-list" aria-label="Round policies"></ul>
+    </section>
+
+    <section class="lab-section" aria-labelledby="evidence-heading">
+      <div class="lab-section-heading"><h2 id="evidence-heading">Forbidden path requests</h2></div>
+      <p class="lab-empty" data-evidence-empty>Awaiting sufficient evidence for a recorded request.</p>
+      <div class="lab-table-wrap" role="region" aria-label="Recorded forbidden paths" tabindex="0" data-evidence-wrap hidden>
+        <table class="lab-table wide-table"><thead><tr><th scope="col">Observed (UTC)</th><th scope="col">Identity</th><th scope="col">Request</th><th scope="col">Rule</th><th scope="col">Verification</th></tr></thead><tbody data-evidence></tbody></table>
+      </div>
+    </section>
+
+    <section class="lab-section" aria-labelledby="signature-heading">
+      <div class="lab-section-heading"><h2 id="signature-heading">Agent signatures</h2><a class="text-link" href={labEndpoints.discovery}>Poppy discovery ↗</a></div>
+      <p class="lab-small">WBA and Poppy are reported independently, including when both are verified on one request.</p>
+      <p class="lab-empty" data-protocols-empty>Awaiting published signature or discovery observations.</p>
+      <div class="lab-table-wrap" role="region" aria-label="WBA and Poppy observations" tabindex="0" data-protocols-wrap hidden>
+        <table class="lab-table"><thead><tr><th scope="col">Identity</th><th scope="col">Request type</th><th scope="col">WBA</th><th scope="col">Poppy</th><th scope="col">Count</th></tr></thead><tbody data-protocols></tbody></table>
+      </div>
+      <ul class="lab-data-list" data-protocol-evidence aria-label="Signature evidence"></ul>
+    </section>
+
+    <section class="lab-section" aria-labelledby="waf-heading">
+      <div class="lab-section-heading"><h2 id="waf-heading">Cloudflare enforcement</h2></div>
+      <p>One lab path uses an exact WAF block rule. Both it and its control are allowed by <code>robots.txt</code>. A matching Cloudflare Security Event is the evidence for a confirmed block.</p>
+      <div class="lab-inline-links"><a href={`${publicLab}/enforcement/control`}>Control path ↗</a><a href={`${publicLab}/enforcement/blocked`}>Block path ↗</a></div>
+      <p class="lab-empty waf-empty" data-waf-empty>No confirmed WAF evidence has been published.</p>
+      <ul class="lab-data-list" data-waf aria-label="Cloudflare Security Event records"></ul>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { registry } from "../lib/lab";
+  import { label, readLatestSnapshot, readSnapshot, snapshotMessage, utcTimestamp, type Snapshot } from "../lib/lab-data";
+
+  const container = document.querySelector<HTMLElement>("[data-experiments]");
+  if (container?.dataset.snapshotUrl && container.dataset.labBase) {
+    const base = container.dataset.labBase;
+    const latestUrl = container.dataset.snapshotUrl;
+    const status = container.querySelector<HTMLElement>("[data-experiment-status]");
+    const jsonLink = container.querySelector<HTMLAnchorElement>("[data-snapshot-json]");
+    const roundsList = container.querySelector<HTMLUListElement>("[data-rounds]");
+    const form = container.querySelector<HTMLFormElement>(".snapshot-form");
+    const date = form?.querySelector<HTMLInputElement>('input[type="date"]');
+    const botNames = new Map(registry.bots.map((bot) => [bot.id, bot.name]));
+    const botName = (id?: string | null) => id ? botNames.get(id) ?? id : "Unattributed";
+    let requested = 0;
+
+    function updateTable(name: "evidence" | "protocols", records: (string | number)[][], emptyText: string) {
+      if (!container) return;
+      const table = container.querySelector<HTMLTableSectionElement>(`[data-${name}]`);
+      const wrap = container.querySelector<HTMLElement>(`[data-${name}-wrap]`);
+      const empty = container.querySelector<HTMLElement>(`[data-${name}-empty]`);
+      if (!table || !wrap || !empty) return;
+      const rows = records.map((cells) => {
+        const row = document.createElement("tr");
+        for (const cell of cells) row.insertCell().textContent = String(cell);
+        return row;
+      });
+      table.replaceChildren(...rows);
+      wrap.hidden = rows.length === 0;
+      empty.hidden = rows.length > 0;
+      empty.textContent = emptyText;
+    }
+
+    function appendText(parent: HTMLElement, tag: string, value: string) {
+      const el = document.createElement(tag);
+      el.textContent = value;
+      parent.append(el);
+      return el;
+    }
+
+    function render(snapshot: Snapshot, cached: boolean, url: string) {
+      if (!container) return;
+      if (status) status.textContent = `${snapshotMessage(snapshot, cached)}${snapshot.count_truncated ? " · Capture limit reached" : ""}`;
+      if (jsonLink) jsonLink.href = url;
+      const publishedDate = snapshot.generated_at.slice(0, 10);
+      if (date && publishedDate > date.max) date.max = publishedDate;
+      const rounds = new Map(snapshot.rounds.map((round) => [round.id, round]));
+      for (const detail of container.querySelectorAll<HTMLElement>("[data-experiment-kind]")) {
+        const round = snapshot.rounds.find((entry) => entry.kind === detail.dataset.experimentKind);
+        if (round) detail.textContent = `${label(round.status)} · ${round.healthy_days} healthy observation days`;
+      }
+      if (roundsList) roundsList.replaceChildren(...snapshot.rounds.map((round) => {
+        const item = document.createElement("li");
+        appendText(item, "strong", `${round.host} · ${label(round.status)}`);
+        appendText(item, "p", `${round.id} · ${round.starts_at ? `Opened ${utcTimestamp(round.starts_at)}` : "Awaiting discovery links"}`);
+        const hash = appendText(item, "p", `SHA-256 ${round.robots_sha256}`);
+        hash.className = "lab-label";
+        const details = document.createElement("details");
+        appendText(details, "summary", "View robots.txt");
+        appendText(details, "pre", round.robots);
+        item.append(details);
+        return item;
+      }));
+
+      const evidence = snapshot.evidence.filter((entry) => entry.round_id && rounds.get(entry.round_id)?.kind !== "usage");
+      updateTable("evidence", evidence.map((entry) => [
+        utcTimestamp(entry.observed_at), botName(entry.bot_id),
+        `${entry.method} ${entry.status} · ${entry.probe_id ?? "no probe"}${entry.count > 1 ? ` · ${entry.count} requests` : ""}`,
+        entry.rule ?? "—", `${label(entry.identity)}${entry.source_version ? ` · ${entry.source_version}` : ""}`,
+      ]), "This snapshot contains no confirmed forbidden-path requests.");
+      updateTable("protocols", snapshot.protocols.map((entry) => [botName(entry.bot_id), label(entry.kind), label(entry.wba), label(entry.poppy), entry.count]),
+        "This snapshot contains no signature or discovery observations.");
+
+      container.querySelector("[data-protocol-evidence]")?.replaceChildren(...(snapshot.protocol_evidence ?? []).slice(0, 12).map((entry) => {
+        const item = document.createElement("li");
+        appendText(item, "strong", `${botName(entry.bot_id)} · ${label(entry.kind)}`);
+        appendText(item, "p", `${utcTimestamp(entry.observed_at)} · ${entry.method} ${entry.status} · WBA ${label(entry.wba ?? "absent")} · Poppy ${label(entry.poppy ?? "absent")}`);
+        if (entry.covered || entry.wba_key) appendText(item, "p", `WBA ${entry.covered ?? ""}${entry.wba_key ? ` · key ${entry.wba_key}` : ""}`);
+        if (entry.poppy_key) appendText(item, "p", `Poppy ${entry.poppy_version ?? ""} · key ${entry.poppy_key}`);
+        return item;
+      }));
+
+      const waf = snapshot.waf ?? [];
+      const wafEmpty = container.querySelector<HTMLElement>("[data-waf-empty]");
+      if (wafEmpty) wafEmpty.hidden = waf.length > 0;
+      container.querySelector("[data-waf]")?.replaceChildren(...waf.map((entry) => {
+        const item = document.createElement("li");
+        appendText(item, "strong", label(entry.outcome));
+        appendText(item, "p", `${utcTimestamp(entry.observed_at)} · Rule ${entry.rule_id} · Ray ${entry.ray}`);
+        return item;
+      }));
+    }
+
+    async function loadLatest() {
+      const attempt = ++requested;
+      const current = await readLatestSnapshot(latestUrl);
+      if (attempt === requested && current) render(current.snapshot, current.cached, latestUrl);
+    }
+    void loadLatest();
+
+    if (form && date) {
+      form.hidden = false;
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(date.value)) return;
+        const attempt = ++requested;
+        const selected = date.value;
+        const url = `${base}/v1/snapshots/${selected}.json`;
+        if (status) status.textContent = `Loading snapshot for ${selected} UTC.`;
+        const selectedSnapshot = await readSnapshot(url);
+        if (attempt !== requested) return;
+        if (selectedSnapshot) render(selectedSnapshot, false, url);
+        else if (status) status.textContent = `No snapshot was available for ${selected} UTC. Showing the previous selection.`;
+      });
+      form.querySelector("[data-latest]")?.addEventListener("click", () => void loadLatest());
+    }
+  }
+</script>
+
+<style>
+  .experiment-entries { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
+  .experiment-entries li { border: 1px solid var(--rule-strong); background: var(--paper-high); padding: var(--space-4); }
+  .experiment-entries li > a { font-weight: 600; color: var(--accent); }
+  .experiment-entries p { margin: .25rem 0 0; }
+  .snapshot-tools { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: end; gap: var(--space-4); }
+  .snapshot-form { display: flex; gap: var(--space-2); align-items: end; flex-wrap: wrap; }
+  .snapshot-form[hidden] { display: none; }
+  .snapshot-form button { min-height: 42px; border: 1px solid var(--rule-strong); background: var(--paper-high); color: var(--ink); padding: .45rem .75rem; font: inherit; cursor: pointer; }
+  .snapshot-form button:hover { color: var(--accent); }
+  [data-rounds] details { margin-top: var(--space-2); }
+  [data-rounds] summary { cursor: pointer; }
+  .wide-table { min-width: 690px; }
+  .waf-empty { margin-top: var(--space-4); }
+  @media (max-width: 650px) { .experiment-entries { grid-template-columns: 1fr; } }
+</style>

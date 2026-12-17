@@ -1,0 +1,27 @@
+name: Lab Public Check
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  checkpoint:
+    if: vars.CRAWLER_LAB_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify public Cloudflare paths
+        env:
+          LAB_OPERATIONS_TOKEN: ${{ secrets.LAB_OPERATIONS_TOKEN }}
+          LAB_CF_ANALYTICS_TOKEN: ${{ secrets.LAB_CF_ANALYTICS_TOKEN }}
+          LAB_CF_ZONE_ID: ${{ vars.LAB_CF_ZONE_ID }}
+          LAB_WAF_RULE_ID: ${{ vars.LAB_WAF_RULE_ID }}
+        run: node lab/scripts/check-public.mjs

@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+import { labEndpoints } from "../lib/lab";
+---
+
+<Base title="Methodology" description="How Crawler Policy Lab measures crawler behavior, cryptographic identity, and web access rules.">
+  <div class="container lab-page lab-copy">
+    <header class="lab-intro">
+      <h1>Methodology</h1>
+      <p class="lab-lede">The lab publishes what reached controlled pages on this site, the rule in force, and the evidence available for the identity.</p>
+    </header>
+
+    <section aria-labelledby="design-heading">
+      <h2 id="design-heading">Matched test pages</h2>
+      <p>The wildcard and named-rule hosts each have 12 pairs of original pages. Both paths in a pair are linked from the same index and would return 200 from the Worker. A <code>Disallow</code> applies to one group. The index links go live after 72 hours of healthy outside observations of the deployed policy and probe responses.</p>
+      <p>Each policy has its own round ID. The version points to the exact robots.txt bytes and SHA-256 digest. Public news articles link to each experiment entrance, and the study observes natural traffic. <a href="https://www.rfc-editor.org/rfc/rfc9309.html">Robots Exclusion Protocol (RFC 9309) ↗</a></p>
+    </section>
+
+    <section aria-labelledby="measurement-heading">
+      <h2 id="measurement-heading">What a result means</h2>
+      <ul>
+        <li><strong>Forbidden request observed.</strong> A product-level identity can be established and the applicable rule disallowed the requested path. The evidence shows the method and response status.</li>
+        <li><strong>Reproduced.</strong> The verified identity requested two different forbidden pages on two different UTC dates, and it was observed fetching this version of the policy before the first denied-path request.</li>
+        <li><strong>Consistent in this window.</strong> The entire 30-day observation window met health checks. The verified identity fetched at least three different allowed pages across at least two UTC dates, with no observed forbidden-path request.</li>
+        <li><strong>Insufficient evidence.</strong> The control visit count, observation time or identity evidence falls short. A monitored outage, configuration change or quota limit may also produce a coverage gap.</li>
+        <li><strong>Observation only.</strong> The operator documents exceptions for the request type, or the scope of the rule is unresolved. Content use directives such as Google-Extended have a <a href="/usage-controls">dedicated observations page</a>.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="identity-heading">
+      <h2 id="identity-heading">Identity and signatures</h2>
+      <p>Source IP can establish identity when an official product network and HTTP token agree. Operator-wide networks corroborate the organization. User-agent claims are kept at a lower confidence.</p>
+      <p>Web Bot Auth (WBA) uses HTTP message signatures. The lab records verification and the request components covered by the signature. Poppy uses a separate signed session for the guest-only OpenAPI endpoint. Discovery traffic, WBA and a verified Poppy session each contribute their own observations. <a href="https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/">WBA draft ↗</a> · <a href="https://personalagentprotocol.org/docs/1.0/spec">Poppy 1.0 ↗</a></p>
+    </section>
+
+    <section aria-labelledby="edge-heading">
+      <h2 id="edge-heading">Cloudflare and health checks</h2>
+      <p>A separate Cloudflare WAF path demonstrates enforcement and relies on a matching Security Event for confirmation. Cloudflare may apply zone settings before the Worker receives a request. An experiment is paused if equivalent local isolation cannot be established.</p>
+      <p>An outside monitor checks deployed policy bytes, probe responses and recording receipts every six hours. The lab publishes a daily public snapshot and preserves coverage gaps. <a href="https://developers.cloudflare.com/waf/analytics/security-events/">Cloudflare Security Events ↗</a></p>
+    </section>
+
+    <section aria-labelledby="records-heading">
+      <h2 id="records-heading">Public records</h2>
+      <p>Exports contain normalized request evidence. The lab uses IP addresses in memory for verification, and retains minimized request records for 30 days. Synthetic traffic is tagged and excluded from natural results.</p>
+      <div class="lab-inline-links"><a href="/experiments">Browse daily snapshots</a><a href={labEndpoints.summary}>Latest JSON</a><a href={labEndpoints.evidence}>Evidence CSV</a></div>
+    </section>
+  </div>
+</Base>
