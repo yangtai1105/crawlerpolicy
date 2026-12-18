@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--a2a3a4505dc6f668",
+  "source": "x-discovery",
+  "source_url": "https://x.com/sengineland/status/2133598898165850457",
+  "supporting_urls": [
+    "https://techcrunch.com/2026/12/17/amazon-blocks-openai-crawlers-robots-txt/"
+  ],
+  "published_at": "2026-12-17T16:23:12Z",
+  "detected_at": "2026-12-18T14:43:18.491980Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--a2a3a4505dc6f668.json",
+  "content_hash": "sha256:d71c80182265cdcd7cceebc3de3790f158756f857a219023834b1646e7cd74ab",
+  "external_id": "2133598898165850457",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Amazon blocks OpenAI crawlers in robots.txt",
+  "content": "X author: @sengineland\n\nAmazon updated its robots.txt to block OpenAI's crawlers while simultaneously purchasing Black Friday ads inside ChatGPT.\n\nLinked sources:\n- https://techcrunch.com/2026/12/17/amazon-blocks-openai-crawlers-robots-txt/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "sengineland",
+    "post_url": "https://x.com/sengineland/status/2133598898165850457",
+    "linked_urls": [
+      "https://techcrunch.com/2026/12/17/amazon-blocks-openai-crawlers-robots-txt/"
+    ],
+    "provider_citations": [],
+    "front": "access-discovery",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Amazon's decision to block OpenAI crawlers via robots.txt while advertising in ChatGPT has not been previously reported."
+    },
+    "linked_articles": [
+      {
+        "url": "https://techcrunch.com/2026/12/17/amazon-blocks-openai-crawlers-robots-txt/",
+        "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://techcrunch.com/2026/12/17/amazon-blocks-openai-crawlers-robots-txt/'\nFor more information check: https://developer.mozilla.org/en-US/docs"
+      }
+    ]
+  }
+}

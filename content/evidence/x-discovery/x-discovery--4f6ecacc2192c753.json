@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--4f6ecacc2192c753",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2133596258648367208",
+  "supporting_urls": [
+    "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-newsweek-vs-openai"
+  ],
+  "published_at": "2026-12-17T16:12:43Z",
+  "detected_at": "2026-12-18T14:43:18.491980Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--4f6ecacc2192c753.json",
+  "content_hash": "sha256:5bdd77028e70c639e930092b746f83ea61b4a73722ace9516043f1c168ae7424",
+  "external_id": "2133596258648367208",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Newsweek files class action against OpenAI over copyrighted material",
+  "content": "X author: @pressgazette\n\nNewsweek filed a proposed class action lawsuit against OpenAI alleging misuse of copyrighted material for training.\n\nLinked sources:\n- https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-newsweek-vs-openai",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2133596258648367208",
+    "linked_urls": [
+      "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-newsweek-vs-openai"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "This is a new report about Newsweek filing a class action lawsuit against OpenAI for copyright infringement in AI training, which has not been previously seen."
+    },
+    "linked_articles": [
+      {
+        "url": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-newsweek-vs-openai",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/#h-newsweek-vs-openai'\nFor more information check: https://de"
+      }
+    ]
+  }
+}

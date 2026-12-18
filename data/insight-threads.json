@@ -662,6 +662,21 @@
       "verified_development_slugs": []
     },
     {
+      "key": "agentic-commerce-protocol-standardization",
+      "title": "Agentic Commerce Protocol Standardization",
+      "thesis": "Conversational commerce protocols require strict boundaries between read-only synchronization and stateful turn generation; by decoupling history reads from auto-minting new conversations and providing entry-level query IDs, UCP prevents phantom conversation creation and race conditions during live agent catch-up polling.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas"
+      ],
+      "verified_development_slugs": [
+        "universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas"
+      ]
+    },
+    {
       "key": "agentic-commerce-readiness",
       "title": "Agentic Commerce Readiness",
       "thesis": "Traditional bot detection relied on distinguishing humans from automated scripts using IP ranges and user-agent strings, but agentic web architectures obscure that boundary because benign assistants, scrapers, and credential-stuffing bots share the same cloud AI infrastructure. As a result, access governance is shifting toward granular endpoint policy enforcement and cryptographic identity binding to assess intent rather than relying on binary perimeter blocking.",
@@ -1067,6 +1082,21 @@
         "x-discovery-the-record-north-shore-sues-ai-publisher-surround-sound-media-for-copyright-infr"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "ai-content-valuation-pressure",
+      "title": "AI Content Valuation Pressure",
+      "thesis": "First-generation commercial AI and search data licensing deals are now hitting their expiration windows, testing whether platforms can sustain or expand licensing revenue as agreements come up for renewal.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership"
+      ],
+      "verified_development_slugs": [
+        "reddit-enters-final-120-day-period-of-google-data-partnership"
+      ]
     },
     {
       "key": "ai-crawler-impersonation",
@@ -1645,6 +1675,19 @@
       "last_updated_at": "2026-10-18T12:27:30.284320Z",
       "related_feed_slugs": [
         "x-discovery-google-expands-news-ai-pilot-licensing-to-over-400-publishers"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "bot-and-automated-scanner-distortion-of-programmatic-bidding-models",
+      "title": "Bot And Automated Scanner Distortion Of Programmatic Bidding Models",
+      "thesis": "Impression-level verifications fail to prevent downstream click fraud because threat actors can harvest valid impression tokens to generate synthetic clicks later, while automated ad scanners trigger clicks during placement tests. When automated bidding systems ingest these distorted signals, retrospective billing credits fail to reverse flawed bid optimization decisions already committed by the algorithms.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai"
       ],
       "verified_development_slugs": []
     },
@@ -2303,6 +2346,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "copyright-enforcement-over-training-data-web-ingestion",
+      "title": "Copyright Enforcement Over Training Data Web Ingestion",
+      "thesis": "Litigation continues to expand beyond individual news publisher actions into proposed class actions targeting the unauthorized scraping and use of editorial archives for AI training.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "copyright-management-information-litigation",
       "title": "Copyright Management Information Litigation",
       "thesis": "Appellate revival of metadata-removal claims indicates that legal challenges targeting the removal of copyright management information during automated scraping pipelines remain a viable avenue against AI training practices.",
@@ -2370,6 +2426,19 @@
       "verified_development_slugs": [
         "ietf-web-bot-auth-wg-receives-draft-on-reporting-verification-outcomes"
       ]
+    },
+    {
+      "key": "crawler-blocking-alongside-ad-spend",
+      "title": "Crawler Blocking Alongside Ad Spend",
+      "thesis": "Platform operators are decoupling inbound crawler access from outbound commercial engagement, refusing to provide uncompensated data for AI retrieval while still leveraging AI conversational interfaces as paid advertising channels.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "x-discovery-amazon-blocks-openai-crawlers-via-robots-txt-while-buying-ads-in-chatgpt"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "crawler-blocks-driving-commercial-licensing",
@@ -2540,6 +2609,21 @@
       ]
     },
     {
+      "key": "crawler-verification-reporting",
+      "title": "Crawler Verification Reporting",
+      "thesis": "Four successive revisions published within two weeks indicate that verification reporting is undergoing heavy refinement to establish standard operational signaling before cryptographic crawler authentication moves deeper into the working group pipeline.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04"
+      ],
+      "verified_development_slugs": [
+        "ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04"
+      ]
+    },
+    {
       "key": "crawler-verification-standardization",
       "title": "Crawler Verification Standardization",
       "thesis": "By shifting from portal URLs to discrete JSON files on amzndevresources.com, Amazon is aligning its IP verification format with industry-standard machine-readable feeds used by firewall rules and ingress filters.",
@@ -2678,24 +2762,26 @@
     {
       "key": "cryptographic-bot-authentication",
       "title": "Cryptographic Bot Authentication",
-      "thesis": "Traditional bot defenses treat non-human automated traffic uniformly, but user-directed agents execute multi-step interactive workflows—such as cart operations and API calls—that break under conventional CAPTCHAs, per-IP rate limits, and endpoint-level filtering unless firewalls explicitly carve out deep, multi-layer exemptions.",
+      "thesis": "Four successive revisions published within two weeks indicate that verification reporting is undergoing heavy refinement to establish standard operational signaling before cryptographic crawler authentication moves deeper into the working group pipeline.",
       "direction": "developing",
       "confidence": "high",
       "first_observed_at": "2026-08-30T05:51:00.726967Z",
-      "last_updated_at": "2026-11-18T16:57:56.492918Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
       "related_feed_slugs": [
         "web-bot-auth-repo-cloudflare-patches-web-bot-auth-rust-verifier-to-enforce-expiration-checks",
         "web-bot-auth-repo-web-bot-auth-rust-verifier-hardened-against-future-dated-signatures",
         "web-bot-auth-repo-cloudflare-optimizes-ed25519-signature-verification-for-web-bot-auth-edge-worklo",
         "datadome-blog-datadome-highlights-shift-to-ai-agent-bot-management-and-cryptographic-verificat",
         "web-bot-auth-repo-web-bot-auth-adds-safe-key-renaming-to-rust-reference-verifier",
-        "x-discovery-google-details-bot-defense-verification-and-cryptographic-signatures-for-google-"
+        "x-discovery-google-details-bot-defense-verification-and-cryptographic-signatures-for-google-",
+        "ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04"
       ],
       "verified_development_slugs": [
         "cloudflare-patches-web-bot-auth-rust-verifier-to-enforce-expiration-checks",
         "web-bot-auth-rust-verifier-hardened-against-future-dated-signatures",
         "cloudflare-optimizes-ed25519-signature-verification-for-web-bot-auth-edge-worklo",
-        "web-bot-auth-adds-safe-key-renaming-to-rust-reference-verifier"
+        "web-bot-auth-adds-safe-key-renaming-to-rust-reference-verifier",
+        "ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04"
       ]
     },
     {
@@ -2821,6 +2907,21 @@
       ]
     },
     {
+      "key": "data-licensing-contract-renewals",
+      "title": "Data Licensing Contract Renewals",
+      "thesis": "First-generation commercial AI and search data licensing deals are now hitting their expiration windows, testing whether platforms can sustain or expand licensing revenue as agreements come up for renewal.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership"
+      ],
+      "verified_development_slugs": [
+        "reddit-enters-final-120-day-period-of-google-data-partnership"
+      ]
+    },
+    {
       "key": "dataset-provenance-auditing",
       "title": "Dataset Provenance Auditing",
       "thesis": "Relying strictly on direct CCBot identifiers often fails to detect Common Crawl material in downstream AI training sets, requiring more nuanced testing methodologies to trace web crawl data through training pipelines.",
@@ -2925,6 +3026,19 @@
       "last_updated_at": "2026-11-06T15:41:50.881618Z",
       "related_feed_slugs": [
         "cloudflare-research-cloudflare-designs-post-quantum-anonymous-credentials-for-agent-rate-limiting-un"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "decoupling-of-impression-verification-from-click-verification",
+      "title": "Decoupling Of Impression Verification From Click Verification",
+      "thesis": "Impression-level verifications fail to prevent downstream click fraud because threat actors can harvest valid impression tokens to generate synthetic clicks later, while automated ad scanners trigger clicks during placement tests. When automated bidding systems ingest these distorted signals, retrospective billing credits fail to reverse flawed bid optimization decisions already committed by the algorithms.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai"
       ],
       "verified_development_slugs": []
     },
@@ -4556,6 +4670,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "legislative-policy-frameworks-targeting-scraping-bots",
+      "title": "Legislative Policy Frameworks Targeting Scraping Bots",
+      "thesis": "Publishing industry advocacy continues to focus on legislative avenues to establish scraping restrictions as a default baseline for artificial intelligence development.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "news-media-alliance-news-media-alliance-endorses-anti-scraping-protections-in-house-democrats-ai-bil"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "licensing-precedent-undermining-fair-use",
       "title": "Licensing Precedent Undermining Fair Use",
       "thesis": "Publishers are sharpening their legal strategy against AI labs by establishing an active commercial licensing market (such as deals with Amazon) to systematically undermine fair use defenses predicated on transformative non-competing use.",
@@ -4843,6 +4970,21 @@
         "akamai-blog-akamai-report-warns-agentic-ai-and-mcp-blur-data-code-boundaries-demanding-behav"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "mcp-commercial-interface-alignment",
+      "title": "MCP Commercial Interface Alignment",
+      "thesis": "Conversational commerce protocols require strict boundaries between read-only synchronization and stateful turn generation; by decoupling history reads from auto-minting new conversations and providing entry-level query IDs, UCP prevents phantom conversation creation and race conditions during live agent catch-up polling.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas"
+      ],
+      "verified_development_slugs": [
+        "universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas"
+      ]
     },
     {
       "key": "mcp-discovery",
@@ -5742,6 +5884,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "publisher-advocacy-against-unauthorized-crawling",
+      "title": "Publisher Advocacy Against Unauthorized Crawling",
+      "thesis": "Publishing industry advocacy continues to focus on legislative avenues to establish scraping restrictions as a default baseline for artificial intelligence development.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "news-media-alliance-news-media-alliance-endorses-anti-scraping-protections-in-house-democrats-ai-bil"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "publisher-ai-licensing",
       "title": "Publisher AI Licensing",
       "thesis": "Major publishers continue to transition from defensive access controls to structured commercial licensing agreements with prominent AI model developers.",
@@ -5803,6 +5958,19 @@
       "last_updated_at": "2026-12-04T16:40:00.398471Z",
       "related_feed_slugs": [
         "x-discovery-news-corp-and-brave-settle-us-copyright-lawsuit-over-ai-news-scraping"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "publisher-class-action-litigation-against-ai-developers",
+      "title": "Publisher Class Action Litigation Against AI Developers",
+      "thesis": "Litigation continues to expand beyond individual news publisher actions into proposed class actions targeting the unauthorized scraping and use of editorial archives for AI training.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data"
       ],
       "verified_development_slugs": []
     },
@@ -5939,6 +6107,19 @@
       ]
     },
     {
+      "key": "real-time-click-validation-in-commerce-media-networks",
+      "title": "Real Time Click Validation In Commerce Media Networks",
+      "thesis": "Impression-level verifications fail to prevent downstream click fraud because threat actors can harvest valid impression tokens to generate synthetic clicks later, while automated ad scanners trigger clicks during placement tests. When automated bidding systems ingest these distorted signals, retrospective billing credits fail to reverse flawed bid optimization decisions already committed by the algorithms.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "real-time-web-scraping",
       "title": "Real Time Web Scraping",
       "thesis": "Headline attack proportions diluted during peak shopping days because legitimate traffic surges outpaced attack growth, masking aggressive preparatory credential validation and card testing that peaked days earlier.",
@@ -6062,6 +6243,19 @@
       "verified_development_slugs": [
         "ietf-web-bot-auth-wg-sees-updated-draft-on-responsible-web-data-collection"
       ]
+    },
+    {
+      "key": "retailer-resistance-to-ai-scraping",
+      "title": "Retailer Resistance To AI Scraping",
+      "thesis": "Platform operators are decoupling inbound crawler access from outbound commercial engagement, refusing to provide uncompensated data for AI retrieval while still leveraging AI conversational interfaces as paid advertising channels.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "x-discovery-amazon-blocks-openai-crawlers-via-robots-txt-while-buying-ads-in-chatgpt"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "rfc-9421-http-message-signatures-conformance",
@@ -6268,6 +6462,21 @@
       ],
       "verified_development_slugs": [
         "web-bot-auth-adds-safe-key-renaming-to-rust-reference-verifier"
+      ]
+    },
+    {
+      "key": "search-and-model-training-data-commercialization",
+      "title": "Search And Model Training Data Commercialization",
+      "thesis": "First-generation commercial AI and search data licensing deals are now hitting their expiration windows, testing whether platforms can sustain or expand licensing revenue as agreements come up for renewal.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-18T14:43:18.491980Z",
+      "last_updated_at": "2026-12-18T14:43:18.491980Z",
+      "related_feed_slugs": [
+        "reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership"
+      ],
+      "verified_development_slugs": [
+        "reddit-enters-final-120-day-period-of-google-data-partnership"
       ]
     },
     {

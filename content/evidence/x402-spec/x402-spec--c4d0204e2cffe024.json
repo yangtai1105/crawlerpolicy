@@ -1,0 +1,19 @@
+{
+  "evidence_id": "x402-spec--c4d0204e2cffe024",
+  "source": "x402-spec",
+  "source_url": "https://github.com/x402-foundation/x402/pull/3519",
+  "supporting_urls": [],
+  "published_at": "2026-12-17T15:43:33Z",
+  "detected_at": "2026-12-18T14:43:18.491980Z",
+  "content_path": "content/evidence/x402-spec/x402-spec--c4d0204e2cffe024.json",
+  "content_hash": "sha256:2d494e4cb332776fc67366daa8ff353675c1b527a65fdc83a03c8bf11fc6a473",
+  "external_id": "pr:3519",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #3519: docs(specs): allow optional `jwk` in the offer/receipt JWS header",
+  "content": "Writes up the resolution of #2696. @alftom proposed the field and asked the open\nquestion; @cv-scvd and @0rkz and I converged on the same answer, so this is the\nthread's conclusion rather than a new proposal.\n\n**The change is smaller than the issue's framing suggests.** §4.5 already splits the\ntwo jobs `kid` does — step 4 obtains key material, step 6 confirms authorization. `jwk`\nbelongs to step 4 and touches step 6 not at all, so option 1 (keep `kid` required) is\nthe conservative reading of the existing text and needs no restructuring.\n\nFour edits:\n\n- §3.3: `jwk` added to the header table, optional, key material only.\n- §4.5 step 4 and §5.5 step 4: use `jwk` when present, otherwise resolve `kid`. When\n  both are available they MUST match and the verifier MUST reject on a mismatch. This\n  is @alftom's rule promoted from SHOULD — a mismatch is misconfiguration or\n  substitution, and neither should verify.\n- §4.5.1: one sentence stating the boundary. A `jwk` travels inside the artifact it\n  verifies, so it proves possession of the key, never authorization for `resourceUrl`.\n\n`kid` stays required deliberately. If it could be dropped whenever `jwk` is present,\nan artifact would self-certify: an attacker embeds their own key, signs, and the\nsignature verifies cleanly while saying nothing about who may issue for the resource.\n\nOut of scope on purpose: the temporal-authorization question raised in the thread\n(#2740) and the published-signer-map pattern for EIP-712 receipts. Both are separately\nargued and neither is mine to write here.\n\nNo normative change to existing artifacts — a verifier that ignores unknown header\nfields behaves exactly as before.\n\nDrafted with an AI coding agent; I reviewed it and the diff is four edits I can defend\nline by line.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-17T14:53:38.333042Z",
-  "last_fully_successful_at": "2026-12-17T14:53:38.333042Z",
+  "last_attempted_at": "2026-12-18T14:43:18.491980Z",
+  "last_fully_successful_at": "2026-12-18T14:43:18.491980Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -190,9 +190,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "imperva-blog--9e5a8cc023909558"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -202,9 +200,13 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "human-blog--acb3edd1de37d19b"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-17-human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai.md"
+      ]
     },
     "uk-cma": {
       "fetch": "ok",
@@ -213,9 +215,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--5d2b6fed23fe5320",
-        "uk-cma--b966a7072cb9024c",
-        "uk-cma--1da912f60c8bb5c9"
+        "uk-cma--93ded3dfc964948b",
+        "uk-cma--90bffb21cba37acf",
+        "uk-cma--0d1e378cc92ae865",
+        "uk-cma--663561ecf4fd1acf"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -247,15 +250,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--fc30a7244d1616a4",
-        "eu-commission-digital--ce9ba70f75b8e563",
-        "eu-commission-digital--808affc67b3dde14",
-        "eu-commission-digital--0c227fafc80752da",
-        "eu-commission-digital--eb814fce3b2fa066",
-        "eu-commission-digital--1851cf5dbd822d76",
-        "eu-commission-digital--0536846ed1f43321",
-        "eu-commission-digital--dd96525f9e939dbc",
-        "eu-commission-digital--164199d3115d933e"
+        "eu-commission-digital--5d194434079528a7",
+        "eu-commission-digital--1d36c11baaa7ed8f",
+        "eu-commission-digital--b0afe06b9560a6d9",
+        "eu-commission-digital--234abdb4bfb56dde"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -266,7 +264,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "us-ftc-federal-register--798a4c53a28cacd9"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -276,9 +276,13 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "news-media-alliance--db81c49615e93324"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-17-news-media-alliance-news-media-alliance-endorses-anti-scraping-protections-in-house-democrats-ai-bil.md"
+      ]
     },
     "reddit-corporate": {
       "fetch": "ok",
@@ -286,9 +290,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "reddit-corporate--ec45e56b807d3e96"
+      ],
+      "events_written": [
+        "content/events/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md"
+      ]
     },
     "web-bot-auth-repo": {
       "fetch": "ok",
@@ -327,11 +337,15 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "ucp-spec--85c0fb3fe31e2024",
-        "ucp-spec--b14172618ae986ca"
+        "ucp-spec--3770f829f975e33d",
+        "ucp-spec--e753b89bd7efa53f"
       ],
-      "events_written": [],
-      "feed_items_written": []
+      "events_written": [
+        "content/events/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md"
+      ]
     },
     "x402-spec": {
       "fetch": "ok",
@@ -339,7 +353,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x402-spec--c4d0204e2cffe024"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -389,9 +405,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "nist-caisi--a745f8ace9564df2"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -401,9 +415,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "knownagents-directory--2757fe7117576224"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -434,7 +446,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--9e6ba9ae13cd3ad6"
+        "stratechery--7dda795a87053a04"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -446,8 +458,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--d9340eee20fff005",
-        "simon-willison--62c36f09f8743118"
+        "simon-willison--3ec568b06bc15528",
+        "simon-willison--2dbca6932c54f320",
+        "simon-willison--5b2c68592486f637",
+        "simon-willison--c99da848aede6ba1",
+        "simon-willison--e73f5625a73910e9"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -469,7 +484,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--41f29b657a8b6a1b"
+        "openai-blog--475998df0f30e8a3"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -510,9 +525,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "ietf-webbotauth-wg--71b538309f0e6feb"
+      ],
+      "events_written": [
+        "content/events/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md"
+      ]
     },
     "c2pa-specifications": {
       "fetch": "ok",
@@ -581,17 +602,29 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--ff504307c5d6cbd9"
+        "x-discovery--a2a3a4505dc6f668",
+        "x-discovery--4f6ecacc2192c753"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-17-x-discovery-publishers-shift-to-bot-blocking-collective-licensing-and-ai-optimization-amid-g.md"
+        "content/feed/2026-12-17-x-discovery-amazon-blocks-openai-crawlers-via-robots-txt-while-buying-ads-in-chatgpt.md",
+        "content/feed/2026-12-17-x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data.md"
       ]
     }
   },
-  "events_written": [],
+  "events_written": [
+    "content/events/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md",
+    "content/events/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md",
+    "content/events/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md"
+  ],
   "feed_items_written": [
-    "content/feed/2026-12-17-x-discovery-publishers-shift-to-bot-blocking-collective-licensing-and-ai-optimization-amid-g.md"
+    "content/feed/2026-12-17-human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai.md",
+    "content/feed/2026-12-17-news-media-alliance-news-media-alliance-endorses-anti-scraping-protections-in-house-democrats-ai-bil.md",
+    "content/feed/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md",
+    "content/feed/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md",
+    "content/feed/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md",
+    "content/feed/2026-12-17-x-discovery-amazon-blocks-openai-crawlers-via-robots-txt-while-buying-ads-in-chatgpt.md",
+    "content/feed/2026-12-17-x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data.md"
   ],
   "provider": {
     "name": "gemini",
@@ -601,12 +634,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-17",
-    "item_count": 1,
-    "path": "data/daily/2026-12-17.json"
+    "edition_date": "2026-12-18",
+    "item_count": 5,
+    "path": "data/daily/2026-12-18.json"
   },
   "insight_threads": {
-    "thread_count": 541,
+    "thread_count": 556,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -616,9 +649,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 1,
-    "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.131531,
+    "candidate_count": 3,
+    "x_search_calls": 6,
+    "estimated_tool_cost_usd": 0.087686,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
