@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-18T14:43:18.491980Z",
-  "last_fully_successful_at": "2026-12-18T14:43:18.491980Z",
+  "last_attempted_at": "2026-12-19T13:52:39.895934Z",
+  "last_fully_successful_at": "2026-12-19T13:52:39.895934Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -150,7 +150,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-blog--ed19e51dcdf4242e"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -201,11 +203,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "human-blog--acb3edd1de37d19b"
+        "human-blog--90917286e8070c83",
+        "human-blog--e2646555234e5f9f"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-17-human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai.md"
+        "content/feed/2026-12-15-human-blog-w-media-research-and-human-report-highlights-collapse-of-binary-bot-detection-am.md",
+        "content/feed/2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio.md"
       ]
     },
     "uk-cma": {
@@ -215,10 +219,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--93ded3dfc964948b",
-        "uk-cma--90bffb21cba37acf",
-        "uk-cma--0d1e378cc92ae865",
-        "uk-cma--663561ecf4fd1acf"
+        "uk-cma--f6b5f75185b331da"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -249,12 +250,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "eu-commission-digital--5d194434079528a7",
-        "eu-commission-digital--1d36c11baaa7ed8f",
-        "eu-commission-digital--b0afe06b9560a6d9",
-        "eu-commission-digital--234abdb4bfb56dde"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -265,7 +261,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "us-ftc-federal-register--798a4c53a28cacd9"
+        "us-ftc-federal-register--3a108b9b419a92bb"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -276,31 +272,11 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "news-media-alliance--db81c49615e93324"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-17-news-media-alliance-news-media-alliance-endorses-anti-scraping-protections-in-house-democrats-ai-bil.md"
-      ]
+      "feed_items_written": []
     },
     "reddit-corporate": {
-      "fetch": "ok",
-      "evidence": "ok",
-      "analysis": "ok",
-      "publish": "ok",
-      "error": null,
-      "evidence_ids": [
-        "reddit-corporate--ec45e56b807d3e96"
-      ],
-      "events_written": [
-        "content/events/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md"
-      ]
-    },
-    "web-bot-auth-repo": {
       "fetch": "ok",
       "evidence": "ok",
       "analysis": "ok",
@@ -309,6 +285,29 @@
       "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
+    },
+    "web-bot-auth-repo": {
+      "fetch": "ok",
+      "evidence": "ok",
+      "analysis": "ok",
+      "publish": "ok",
+      "error": null,
+      "evidence_ids": [
+        "web-bot-auth-repo--106157a03672d46e",
+        "web-bot-auth-repo--35ebdb9bdf2f94f7",
+        "web-bot-auth-repo--7472afa98ff98673",
+        "web-bot-auth-repo--b39622fc6d82f6e7"
+      ],
+      "events_written": [
+        "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
+        "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
+        "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
+        "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
+        "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md"
+      ]
     },
     "mcp-spec": {
       "fetch": "ok",
@@ -336,16 +335,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ucp-spec--3770f829f975e33d",
-        "ucp-spec--e753b89bd7efa53f"
-      ],
-      "events_written": [
-        "content/events/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "x402-spec": {
       "fetch": "ok",
@@ -354,7 +346,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x402-spec--c4d0204e2cffe024"
+        "x402-spec--4aacb4e3053ca91d"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -446,10 +438,12 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "stratechery--7dda795a87053a04"
+        "stratechery--a249b8fd590cf4f5"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ.md"
+      ]
     },
     "simon-willison": {
       "fetch": "ok",
@@ -458,11 +452,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--3ec568b06bc15528",
-        "simon-willison--2dbca6932c54f320",
-        "simon-willison--5b2c68592486f637",
-        "simon-willison--c99da848aede6ba1",
-        "simon-willison--e73f5625a73910e9"
+        "simon-willison--fe482bf8e3d4cfe0",
+        "simon-willison--912c9f68e4c32403",
+        "simon-willison--23b5e979612ea16a",
+        "simon-willison--86bbf7463852fe21",
+        "simon-willison--e479811e332bdcf3"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -483,9 +477,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "openai-blog--475998df0f30e8a3"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -495,7 +487,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cf-changelog-ai-gateway--6fcaff27e0a019c0"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -525,15 +519,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "ietf-webbotauth-wg--71b538309f0e6feb"
-      ],
-      "events_written": [
-        "content/events/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "c2pa-specifications": {
       "fetch": "ok",
@@ -602,29 +590,24 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--a2a3a4505dc6f668",
-        "x-discovery--4f6ecacc2192c753"
+        "x-discovery--8835d2fcba33c6b4"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-17-x-discovery-amazon-blocks-openai-crawlers-via-robots-txt-while-buying-ads-in-chatgpt.md",
-        "content/feed/2026-12-17-x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data.md"
-      ]
+      "feed_items_written": []
     }
   },
   "events_written": [
-    "content/events/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md",
-    "content/events/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md",
-    "content/events/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md"
+    "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
+    "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
+    "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-17-human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai.md",
-    "content/feed/2026-12-17-news-media-alliance-news-media-alliance-endorses-anti-scraping-protections-in-house-democrats-ai-bil.md",
-    "content/feed/2026-12-17-reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership.md",
-    "content/feed/2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas.md",
-    "content/feed/2026-12-18-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04.md",
-    "content/feed/2026-12-17-x-discovery-amazon-blocks-openai-crawlers-via-robots-txt-while-buying-ads-in-chatgpt.md",
-    "content/feed/2026-12-17-x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data.md"
+    "content/feed/2026-12-15-human-blog-w-media-research-and-human-report-highlights-collapse-of-binary-bot-detection-am.md",
+    "content/feed/2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio.md",
+    "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
+    "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
+    "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md",
+    "content/feed/2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ.md"
   ],
   "provider": {
     "name": "gemini",
@@ -634,12 +617,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-18",
+    "edition_date": "2026-12-19",
     "item_count": 5,
-    "path": "data/daily/2026-12-18.json"
+    "path": "data/daily/2026-12-19.json"
   },
   "insight_threads": {
-    "thread_count": 556,
+    "thread_count": 570,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -649,9 +632,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 3,
-    "x_search_calls": 6,
-    "estimated_tool_cost_usd": 0.087686,
+    "candidate_count": 1,
+    "x_search_calls": 4,
+    "estimated_tool_cost_usd": 0.058664,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

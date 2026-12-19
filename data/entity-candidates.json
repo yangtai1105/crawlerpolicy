@@ -44,6 +44,19 @@
         "2026-12-11-human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
       ]
     },
+    "player:adroll": {
+      "kind": "player",
+      "observed_name": "AdRoll",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--e2646555234e5f9f"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio"
+      ]
+    },
     "player:agent2agent protocol (spec)": {
       "kind": "player",
       "observed_name": "Agent2Agent Protocol (spec)",
@@ -100,15 +113,17 @@
       "kind": "player",
       "observed_name": "Apple",
       "first_seen_at": "2026-11-20T16:43:41.099471Z",
-      "last_seen_at": "2026-11-30T20:51:57.828272Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 3,
       "evidence_ids": [
         "x-discovery--a722c52e3fba4fe6",
-        "news-media-alliance--769a2c6608c09f08"
+        "news-media-alliance--769a2c6608c09f08",
+        "stratechery--a249b8fd590cf4f5"
       ],
       "feed_slugs": [
         "2026-11-20-x-discovery-signal-blocks-in-app-screenshots-on-mobile-to-stop-os-level-ai-agents-reading-me",
-        "2026-11-30-news-media-alliance-apple-agrees-to-commercial-news-partnerships-for-siri-ai"
+        "2026-11-30-news-media-alliance-apple-agrees-to-commercial-news-partnerships-for-siri-ai",
+        "2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ"
       ]
     },
     "player:associated press": {
@@ -595,6 +610,19 @@
         "2026-11-11-x-discovery-united-airlines-blocks-personal-ai-agents-from-completing-flight-bookings"
       ]
     },
+    "player:doubleverify": {
+      "kind": "player",
+      "observed_name": "DoubleVerify",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--e2646555234e5f9f"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio"
+      ]
+    },
     "player:doug leeds": {
       "kind": "player",
       "observed_name": "Doug Leeds",
@@ -872,6 +900,19 @@
       "feed_slugs": [
         "2026-12-01-x-discovery-iab-europe-releases-publisher-playbook-for-the-agentic-web",
         "2026-12-17-human-blog-human-security-examines-invalid-clicks-and-automated-scanner-distortion-in-retai"
+      ]
+    },
+    "player:iab tech lab": {
+      "kind": "player",
+      "observed_name": "IAB Tech Lab",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--e2646555234e5f9f"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio"
       ]
     },
     "player:ietf web bot auth working group": {
@@ -1159,6 +1200,19 @@
         "2026-11-30-x-discovery-study-analyzes-startup-robots-txt-policies-toward-ai-crawlers"
       ]
     },
+    "player:media rating council": {
+      "kind": "player",
+      "observed_name": "Media Rating Council",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--90917286e8070c83"
+      ],
+      "feed_slugs": [
+        "2026-12-15-human-blog-w-media-research-and-human-report-highlights-collapse-of-binary-bot-detection-am"
+      ]
+    },
     "player:mediacorp": {
       "kind": "player",
       "observed_name": "Mediacorp",
@@ -1328,6 +1382,19 @@
         "2026-12-17-x-discovery-newsweek-files-proposed-class-action-against-openai-over-training-data"
       ]
     },
+    "player:nielsen": {
+      "kind": "player",
+      "observed_name": "Nielsen",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--e2646555234e5f9f"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio"
+      ]
+    },
     "player:nieman lab": {
       "kind": "player",
       "observed_name": "Nieman Lab",
@@ -1380,6 +1447,32 @@
       ],
       "feed_slugs": [
         "2026-10-17-x-discovery-google-expands-news-ai-pilot-licensing-to-over-400-publishers"
+      ]
+    },
+    "player:openrouter": {
+      "kind": "player",
+      "observed_name": "OpenRouter",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "stratechery--a249b8fd590cf4f5"
+      ],
+      "feed_slugs": [
+        "2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ"
+      ]
+    },
+    "player:openx": {
+      "kind": "player",
+      "observed_name": "OpenX",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--e2646555234e5f9f"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio"
       ]
     },
     "player:ora": {
@@ -1807,15 +1900,17 @@
       "kind": "player",
       "observed_name": "Stratechery",
       "first_seen_at": "2026-11-19T17:05:06.465696Z",
-      "last_seen_at": "2026-12-05T16:50:23.637927Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 3,
       "evidence_ids": [
         "stratechery--4174cb5efe51064a",
-        "stratechery--2afabe6539b5ae60"
+        "stratechery--2afabe6539b5ae60",
+        "stratechery--a249b8fd590cf4f5"
       ],
       "feed_slugs": [
         "2026-11-19-stratechery-stratechery-and-eric-seufert-debate-advertising-and-infrastructure-in-agentic-co",
-        "2026-12-04-stratechery-stratechery-assesses-agentic-commerce-paradigms-and-aws-agent-infrastructure"
+        "2026-12-04-stratechery-stratechery-assesses-agentic-commerce-paradigms-and-aws-agent-infrastructure",
+        "2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ"
       ]
     },
     "player:streamlivr": {
@@ -2145,6 +2240,32 @@
         "2026-12-17-ucp-spec-universal-commerce-protocol-refines-ask-and-operator-conversation-state-schemas"
       ]
     },
+    "player:w media research": {
+      "kind": "player",
+      "observed_name": "W Media Research",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--90917286e8070c83"
+      ],
+      "feed_slugs": [
+        "2026-12-15-human-blog-w-media-research-and-human-report-highlights-collapse-of-binary-bot-detection-am"
+      ]
+    },
+    "player:w media research, llc": {
+      "kind": "player",
+      "observed_name": "W Media Research, LLC",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "human-blog--e2646555234e5f9f"
+      ],
+      "feed_slugs": [
+        "2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio"
+      ]
+    },
     "player:walmart": {
       "kind": "player",
       "observed_name": "Walmart",
@@ -2442,17 +2563,19 @@
       "kind": "protocol",
       "observed_name": "Ed25519",
       "first_seen_at": "2026-11-06T15:41:50.881618Z",
-      "last_seen_at": "2026-12-09T23:06:42.036876Z",
-      "occurrences": 3,
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 4,
       "evidence_ids": [
         "web-bot-auth-repo--478630190caac379",
         "web-bot-auth-repo--3b643ea03091bd1e",
-        "web-bot-auth-repo--4348911c8b3685f2"
+        "web-bot-auth-repo--4348911c8b3685f2",
+        "web-bot-auth-repo--106157a03672d46e"
       ],
       "feed_slugs": [
         "2026-11-05-web-bot-auth-repo-cloudflare-web-bot-auth-corrects-rsassa-pkcs1-v1-5-signature-algorithm-parameter",
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
-        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref"
       ]
     },
     "protocol:eip-3009": {
@@ -2739,15 +2862,17 @@
       "kind": "protocol",
       "observed_name": "ML-DSA-44",
       "first_seen_at": "2026-12-08T20:02:39.460118Z",
-      "last_seen_at": "2026-12-09T23:06:42.036876Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 3,
       "evidence_ids": [
         "web-bot-auth-repo--3b643ea03091bd1e",
-        "web-bot-auth-repo--4348911c8b3685f2"
+        "web-bot-auth-repo--4348911c8b3685f2",
+        "web-bot-auth-repo--106157a03672d46e"
       ],
       "feed_slugs": [
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
-        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po"
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
+        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref"
       ]
     },
     "protocol:mole": {
@@ -3147,6 +3272,19 @@
       ],
       "feed_slugs": [
         "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he"
+      ]
+    },
+    "protocol:webcrypto": {
+      "kind": "protocol",
+      "observed_name": "WebCrypto",
+      "first_seen_at": "2026-12-19T13:52:39.895934Z",
+      "last_seen_at": "2026-12-19T13:52:39.895934Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "web-bot-auth-repo--106157a03672d46e"
+      ],
+      "feed_slugs": [
+        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref"
       ]
     },
     "protocol:webmcp": {

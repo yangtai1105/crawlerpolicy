@@ -1,0 +1,19 @@
+{
+  "evidence_id": "x402-spec--4aacb4e3053ca91d",
+  "source": "x402-spec",
+  "source_url": "https://github.com/x402-foundation/x402/pull/4733",
+  "supporting_urls": [],
+  "published_at": "2026-12-18T17:55:02Z",
+  "detected_at": "2026-12-19T13:52:39.895934Z",
+  "content_path": "content/evidence/x402-spec/x402-spec--4aacb4e3053ca91d.json",
+  "content_hash": "sha256:b9c1a020a14ac67cf496063719c089db5ac74939d7095819f762ffbcce77b9e2",
+  "external_id": "pr:4733",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #4733: docs(mcp): make Settlement Failure example's text fallback parseable",
+  "content": "In `specs/transports-v2/mcp.md` (Settlement Failure, line 205), `content[0].text` abbreviates the `accepts` array as `[...]`. The doc says clients SHOULD fall back to parsing `content[0].text` when `structuredContent` is absent; a client doing that on this example gets `JSONDecodeError` at the `[` while the sibling Payment Required example two sections up carries the full serialized object.\n\nThis replaces the abbreviated string with the full serialization of the same `structuredContent` object, with no other changes. Verified with the reproduction script from #4728: both `structuredContent` blocks now yield `json.loads(content[0].text) == structuredContent` -> `True`.\n\nFixes #4728.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--7472afa98ff98673",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/240",
+  "supporting_urls": [],
+  "published_at": "2026-12-18T15:02:50Z",
+  "detected_at": "2026-12-19T13:52:39.895934Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--7472afa98ff98673.json",
+  "content_hash": "sha256:c6aaf74b38966eaf671e7b15bd29f1b81cbe90bd9e090a390cd22609210c516b",
+  "external_id": "pr:240",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #240: fix(caddy-plugin): use trusted client_ip and fail closed on ips",
+  "content": "Two IP allowlist bugs in `examples/caddy-plugin`:\n\n- `ServeHTTP` always checked `r.RemoteAddr`, which is the proxy address when Caddy sits behind a load balancer. Prefer Caddy's trusted `caddyhttp.ClientIPVarKey` context variable and fall back to `r.RemoteAddr` when unset.\n- If a Signature Agent Card set `ips_uri` and fetching or parsing that IP list failed, `addKeysFromCard` logged a warning and still loaded the card's keys with an empty subnet list, allowing any source IP. Fetch and validate `ips_uri` first, and skip the card's keys if no valid CIDRs load.\n\nDiff: `+109 / -10` across 3 files.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

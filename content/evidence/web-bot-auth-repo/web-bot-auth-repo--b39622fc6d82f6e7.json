@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--b39622fc6d82f6e7",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/238",
+  "supporting_urls": [],
+  "published_at": "2026-12-18T14:49:40Z",
+  "detected_at": "2026-12-19T13:52:39.895934Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--b39622fc6d82f6e7.json",
+  "content_hash": "sha256:2980d8e74e034194ae38b6819b15e8588c3ae0bbbc5601bf81c1d99e8fb3622b",
+  "external_id": "pr:238",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #238: fix(jsonwebkey-thumbprint): validate and escape JWK members",
+  "content": "`jwkThumbprintPreCompute` interpolated `crv`, `x`, `y`, `e`, and `n` straight into a JSON template string. Missing fields turned into the literal string `\"undefined\"` instead of throwing, and quotes or backslashes in untrusted input could break out of the string value.\n\n- Check that required members on `EC`, `OKP`, and `RSA` keys are strings (like `AKP` already did) and serialize every field value with `JSON.stringify`.\n- Reuse one module-level `TextEncoder`, rename `jwkThumbprint`'s third argument from `decode` to `encode`, and fix the `repository.directory` typo in `package.json`.\n\nDiff: `+54 / -11` across 3 files.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

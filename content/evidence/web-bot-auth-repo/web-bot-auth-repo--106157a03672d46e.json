@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--106157a03672d46e",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/241",
+  "supporting_urls": [],
+  "published_at": "2026-12-18T16:53:05Z",
+  "detected_at": "2026-12-19T13:52:39.895934Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--106157a03672d46e.json",
+  "content_hash": "sha256:9b2f24d47fba8af143582a291c4d80daecfa0a09710b04a3a31683719cf3af2d",
+  "external_id": "pr:241",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #241: fix(examples): cache signers, prefilter JWKs, and clamp proxy mime",
+  "content": "Tighten key handling and the directory proxy across the Worker, browser extension, and HTTPie examples without removing their demo defaults:\n\n- `verification-workers`: cache the local Ed25519 and ML-DSA-44 signers and example directory at module scope, and check `jwkToKeyID` before calling `verifierFromJWK` in `resolveVerifier` so a 100-key remote directory runs at most one WebCrypto `importKey` per request.\n- `verification-workers` (`/v0/api/proxy-directory`): add `X-Content-Type-Options: nosniff` and downgrade non-JSON upstream `Content-Type` headers to `text/plain; charset=utf-8` so proxied responses cannot render as HTML or SVG on the worker origin.\n- `signing-worker`, `browser-extension`, and `httpie-web-bot-auth`: reuse parsed signers and JWK files across requests instead of re-importing or re-reading them on every outgoing request.\n\nDiff: `+118 / -32` across 6 files.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--35ebdb9bdf2f94f7",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/239",
+  "supporting_urls": [],
+  "published_at": "2026-12-18T15:41:02Z",
+  "detected_at": "2026-12-19T13:52:39.895934Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--35ebdb9bdf2f94f7.json",
+  "content_hash": "sha256:8acc715ee85186543c362b40be4bf826d57bc123c8c3d6466dd9f6d0264313b7",
+  "external_id": "pr:239",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #239: fix(rust)!: align SignatureAgentCard validation with TypeScript",
+  "content": "`crates/web-bot-auth` accepted Signature Agent Cards without key material, skipped the `client_id` check when `client_id` was omitted even if `card_url` was known, ignored top-level `ips_uri`, and checked HTTP(S) URIs only by prefix.\n\nMatch the TypeScript parser in `crates/web-bot-auth/src/registry.rs`:\n- Require `jwks` or `jwks_uri`.\n- Require `client_id` to be present and equal to `card_url` when `card_url` is given.\n- Parse and validate top-level `ips_uri` as `https://`.\n- Run `Url::parse` plus a full-URI whitespace check in `valid_http_uri`.\n\nDiff: `+62 / -5` in 1 file.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
