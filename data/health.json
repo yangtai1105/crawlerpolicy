@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-19T13:52:39.895934Z",
-  "last_fully_successful_at": "2026-12-19T13:52:39.895934Z",
+  "last_attempted_at": "2026-12-20T14:06:01.627057Z",
+  "last_fully_successful_at": "2026-12-20T14:06:01.627057Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -150,9 +150,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-blog--ed19e51dcdf4242e"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -202,15 +200,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "human-blog--90917286e8070c83",
-        "human-blog--e2646555234e5f9f"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-15-human-blog-w-media-research-and-human-report-highlights-collapse-of-binary-bot-detection-am.md",
-        "content/feed/2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio.md"
-      ]
+      "feed_items_written": []
     },
     "uk-cma": {
       "fetch": "ok",
@@ -218,9 +210,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "uk-cma--f6b5f75185b331da"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -250,7 +240,10 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "eu-commission-digital--6d07a74d3fddaa5a",
+        "eu-commission-digital--1de31a3113528cdf"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -260,9 +253,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "us-ftc-federal-register--3a108b9b419a92bb"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -293,20 +284,16 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "web-bot-auth-repo--106157a03672d46e",
-        "web-bot-auth-repo--35ebdb9bdf2f94f7",
-        "web-bot-auth-repo--7472afa98ff98673",
-        "web-bot-auth-repo--b39622fc6d82f6e7"
+        "web-bot-auth-repo--1403d37206b699a8",
+        "web-bot-auth-repo--b720b5a94ea92e17"
       ],
       "events_written": [
-        "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
-        "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
-        "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md"
+        "content/events/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
+        "content/events/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
       ],
       "feed_items_written": [
-        "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
-        "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
-        "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md"
+        "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
+        "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
       ]
     },
     "mcp-spec": {
@@ -345,9 +332,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x402-spec--4aacb4e3053ca91d"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -437,13 +422,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stratechery--a249b8fd590cf4f5"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ.md"
-      ]
+      "feed_items_written": []
     },
     "simon-willison": {
       "fetch": "ok",
@@ -452,11 +433,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--fe482bf8e3d4cfe0",
-        "simon-willison--912c9f68e4c32403",
-        "simon-willison--23b5e979612ea16a",
-        "simon-willison--86bbf7463852fe21",
-        "simon-willison--e479811e332bdcf3"
+        "simon-willison--8755f4631940d9ed",
+        "simon-willison--cc193405e94b1c02"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -487,9 +465,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cf-changelog-ai-gateway--6fcaff27e0a019c0"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -589,25 +565,18 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x-discovery--8835d2fcba33c6b4"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     }
   },
   "events_written": [
-    "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
-    "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
-    "content/events/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md"
+    "content/events/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
+    "content/events/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-15-human-blog-w-media-research-and-human-report-highlights-collapse-of-binary-bot-detection-am.md",
-    "content/feed/2026-12-14-human-blog-human-security-and-w-media-research-advocate-transition-from-binary-bot-detectio.md",
-    "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref.md",
-    "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p.md",
-    "content/feed/2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug.md",
-    "content/feed/2026-12-18-stratechery-stratechery-roundup-highlights-openai-skydive-claude-widgets-and-2026-model-econ.md"
+    "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
+    "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
   ],
   "provider": {
     "name": "gemini",
@@ -617,12 +586,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-19",
-    "item_count": 5,
-    "path": "data/daily/2026-12-19.json"
+    "edition_date": "2026-12-20",
+    "item_count": 2,
+    "path": "data/daily/2026-12-20.json"
   },
   "insight_threads": {
-    "thread_count": 570,
+    "thread_count": 576,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -632,9 +601,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 1,
-    "x_search_calls": 4,
-    "estimated_tool_cost_usd": 0.058664,
+    "candidate_count": 0,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.079373,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

@@ -2563,19 +2563,21 @@
       "kind": "protocol",
       "observed_name": "Ed25519",
       "first_seen_at": "2026-11-06T15:41:50.881618Z",
-      "last_seen_at": "2026-12-19T13:52:39.895934Z",
-      "occurrences": 4,
+      "last_seen_at": "2026-12-20T14:06:01.627057Z",
+      "occurrences": 5,
       "evidence_ids": [
         "web-bot-auth-repo--478630190caac379",
         "web-bot-auth-repo--3b643ea03091bd1e",
         "web-bot-auth-repo--4348911c8b3685f2",
-        "web-bot-auth-repo--106157a03672d46e"
+        "web-bot-auth-repo--106157a03672d46e",
+        "web-bot-auth-repo--1403d37206b699a8"
       ],
       "feed_slugs": [
         "2026-11-05-web-bot-auth-repo-cloudflare-web-bot-auth-corrects-rsassa-pkcs1-v1-5-signature-algorithm-parameter",
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
         "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
-        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref"
+        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref",
+        "2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput"
       ]
     },
     "protocol:eip-3009": {
@@ -2780,6 +2782,19 @@
         "2026-10-22-ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-drafts-on-crawler-best-practices-and-ip-range-publi"
       ]
     },
+    "protocol:jwk": {
+      "kind": "protocol",
+      "observed_name": "JWK",
+      "first_seen_at": "2026-12-20T14:06:01.627057Z",
+      "last_seen_at": "2026-12-20T14:06:01.627057Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "web-bot-auth-repo--b720b5a94ea92e17"
+      ],
+      "feed_slugs": [
+        "2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type"
+      ]
+    },
     "protocol:know your agent": {
       "kind": "protocol",
       "observed_name": "Know Your Agent",
@@ -2862,17 +2877,19 @@
       "kind": "protocol",
       "observed_name": "ML-DSA-44",
       "first_seen_at": "2026-12-08T20:02:39.460118Z",
-      "last_seen_at": "2026-12-19T13:52:39.895934Z",
-      "occurrences": 3,
+      "last_seen_at": "2026-12-20T14:06:01.627057Z",
+      "occurrences": 4,
       "evidence_ids": [
         "web-bot-auth-repo--3b643ea03091bd1e",
         "web-bot-auth-repo--4348911c8b3685f2",
-        "web-bot-auth-repo--106157a03672d46e"
+        "web-bot-auth-repo--106157a03672d46e",
+        "web-bot-auth-repo--1403d37206b699a8"
       ],
       "feed_slugs": [
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-multi-signature-fallback-with-strict-downgrade-prot",
         "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-releases-cut-for-rust-0-9-0-and-typescript-0-3-0-with-po",
-        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref"
+        "2026-12-18-web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref",
+        "2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput"
       ]
     },
     "protocol:mole": {
@@ -3002,13 +3019,15 @@
       "kind": "protocol",
       "observed_name": "RFC 8941",
       "first_seen_at": "2026-12-03T09:51:20.622752Z",
-      "last_seen_at": "2026-12-03T09:51:20.622752Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-20T14:06:01.627057Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "web-bot-auth-repo--e385e99ae81a7d4b"
+        "web-bot-auth-repo--e385e99ae81a7d4b",
+        "web-bot-auth-repo--1403d37206b699a8"
       ],
       "feed_slugs": [
-        "2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01"
+        "2026-12-02-web-bot-auth-repo-cloudflare-web-bot-auth-aligns-rust-and-typescript-implementations-with-draft-01",
+        "2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput"
       ]
     },
     "protocol:rfc 9110": {
@@ -3032,8 +3051,8 @@
       "kind": "protocol",
       "observed_name": "RFC 9421",
       "first_seen_at": "2026-10-20T13:22:00.882558Z",
-      "last_seen_at": "2026-12-09T23:06:42.036876Z",
-      "occurrences": 13,
+      "last_seen_at": "2026-12-20T14:06:01.627057Z",
+      "occurrences": 14,
       "evidence_ids": [
         "web-bot-auth-repo--f60849145322fff0",
         "web-bot-auth-repo--f2800be0b3b43903",
@@ -3047,7 +3066,8 @@
         "akamai-blog--d568bf4298305167",
         "web-bot-auth-repo--efa1f25584bdda61",
         "web-bot-auth-repo--c37f914693275d92",
-        "web-bot-auth-repo--a44747fbfba88fc9"
+        "web-bot-auth-repo--a44747fbfba88fc9",
+        "web-bot-auth-repo--1403d37206b699a8"
       ],
       "feed_slugs": [
         "2026-10-19-web-bot-auth-repo-web-bot-auth-enforces-rfc-9421-duplicate-component-identifier-checks",
@@ -3062,22 +3082,25 @@
         "2026-12-03-akamai-blog-akamai-adds-verification-tiers-for-ai-agents-across-signatures-and-behavioral-he",
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
         "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-adds-pre-resolution-signature-parameter-and-component-va",
-        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields"
+        "2026-12-09-web-bot-auth-repo-cloudflare-web-bot-auth-restricts-rfc-9421-ascii-validation-to-covered-fields",
+        "2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput"
       ]
     },
     "protocol:rfc 9651": {
       "kind": "protocol",
       "observed_name": "RFC 9651",
       "first_seen_at": "2026-10-28T14:52:45.308044Z",
-      "last_seen_at": "2026-12-08T20:02:39.460118Z",
-      "occurrences": 2,
+      "last_seen_at": "2026-12-20T14:06:01.627057Z",
+      "occurrences": 3,
       "evidence_ids": [
         "web-bot-auth-repo--cb346e9d26f1be1d",
-        "web-bot-auth-repo--efa1f25584bdda61"
+        "web-bot-auth-repo--efa1f25584bdda61",
+        "web-bot-auth-repo--1403d37206b699a8"
       ],
       "feed_slugs": [
         "2026-10-27-web-bot-auth-repo-cloudflare-web-bot-auth-rejects-duplicate-signature-labels-under-rfc-9421",
-        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-"
+        "2026-12-08-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-multi-line-header-parsing-and-scopes-keyring-by-",
+        "2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput"
       ]
     },
     "protocol:rfc 9864": {

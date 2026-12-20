@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--b720b5a94ea92e17",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/242",
+  "supporting_urls": [],
+  "published_at": "2026-12-20T07:41:12Z",
+  "detected_at": "2026-12-20T14:06:01.627057Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--b720b5a94ea92e17.json",
+  "content_hash": "sha256:425e6008628ff68124ec4380305cfa0aed010a011c930c141d2d9c854cf8b188",
+  "external_id": "pr:242",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #242: fix(rust): harden signature base, thumbprints, and wba params",
+  "content": "Close several validation gaps in the Rust verifier and CLI:\n\n- Single-valued HTTP field components (`v.len() == 1`) skipped ASCII whitespace trimming and obs-fold normalization, and `into_ascii()` allowed ASCII control bytes (`\\r`, `\\n`, `\\0`, `0x7f`). Normalize all HTTP field values the same way (with a fast path when `\\r\\n` is absent) and restrict component bytes to `\\t` or `0x20..=0x7e`.\n- Escape JWK strings with `serde_json::to_string` in `Thumbprintable::thumbprint_preimage` instead of raw `format!` templates.\n- Require non-empty string `keyid` and integer `created <= expires` in `validate_wba_innerlist`, matching the TypeScript verifier. Clarify in `verify_ignore_expiry`'s docs that it reports both `created` and `expires` window checks via `SecurityAdvisory`.\n- Accept borrowed `&str` keys in `KeyRing::get`, read `UtcDateTime::now()` once in `possibly_insecure`, avoid extra clones on single-line signature headers, send invalid raw bodies to `stderr` in `http-signature-directory`, and parse `signature-agent;key` in `examples/rust/verify.rs` with `sfv` instead of `strip_prefix`.\n\nDiff: `+198 / -76` across 7 files.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

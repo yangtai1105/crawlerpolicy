@@ -1,0 +1,19 @@
+{
+  "evidence_id": "web-bot-auth-repo--1403d37206b699a8",
+  "source": "web-bot-auth-repo",
+  "source_url": "https://github.com/cloudflare/web-bot-auth/pull/243",
+  "supporting_urls": [],
+  "published_at": "2026-12-20T07:41:26Z",
+  "detected_at": "2026-12-20T14:06:01.627057Z",
+  "content_path": "content/evidence/web-bot-auth-repo/web-bot-auth-repo--1403d37206b699a8.json",
+  "content_hash": "sha256:a132877f7e38c61df790868fe787ee06e88ae8dc9625206a74ca139ab8be3af6",
+  "external_id": "pr:243",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #243: perf(http-message-sig,web-bot-auth): cut parse and copy work",
+  "content": "Signing and verifying repeated several passes over the same headers and allocated short-lived copies on every call (all crypto stays on WebCrypto `crypto.subtle`):\n\n- Replace `String.fromCharCode(...bytes)` base64 helpers with `Uint8Array.prototype.toBase64` (falling back to a byte loop for `btoa`) so large buffers like ML-DSA keys cannot overflow the call stack, and delete the two unused `src/base64.ts` files.\n- Merge `assertNoRfc9651Syntax`, `topLevelMemberCount`, and `rawParameterCount` in `http-message-sig` into one `charCodeAt` pass (`scanStrictDictionary`), and stop cloning `ArrayBuffer`s during RFC 8941 dictionary checks.\n- Read covered headers directly via `Headers.get` on native `Request` and `Response` objects instead of copying and freezing every header up front, cache `URL` parsing per snapshot, and drop duplicate component normalization and extra signature buffer slices.\n- Skip `rankLabels` dictionary parsing in `web-bot-auth` when `Signature-Input` has no comma, and reuse parsed `Signature-Agent` and `Signature-Input` values within a single `verify()` call.\n\nMeasured on `bench/signatures.bench.ts` (Node 26):\n- `core sign without crypto`: 61k -> 105k ops/s (+71%)\n- `core verify without crypto`: 34k -> 72k ops/s (+111%)\n- `ML-DSA-44` sign / verify: +35% / +34%\n- dual `Ed25519 + ML-DSA-44` verify: +33%\n\nDiff: `+445 / -253` across 6 files.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
