@@ -1,0 +1,19 @@
+{
+  "subject_kind": "front",
+  "subject_slug": "access-discovery",
+  "stance": "Access discovery is pivoting away from bespoke bilateral data agreements and ad-hoc directories toward rigorously standardized, cryptographically verifiable, and machine-readable agent identity pipelines.",
+  "adoption_shape": "While Cloudflare and the IETF Web Bot Auth Working Group are actively engineering and hardening cryptographic bot authentication tooling across multiple languages and reference plugins, major web operators remain split between updating conventional IP-feed mechanisms like Amazon's structured JSON migration and maintaining legacy proprietary partnerships like Reddit's expiring deal with Google.",
+  "new_entrants": "Amazon has formalized its agent discovery footprint by deploying standalone, machine-readable JSON feeds on amzndevresources.com to control programmatic identification of Amazonbot, Amzn-SearchBot, and Amzn-User traffic.",
+  "watch_for": "Whether Reddit and Google renew or alter their commercial data agreement before the final 120-day contract window concludes.",
+  "built_from": [
+    "amazonbot-amazon-migrates-crawler-and-agent-ip-address-feeds-to-dedicated-json-endpoints",
+    "reddit-corporate-reddit-enters-final-120-day-period-of-google-data-partnership",
+    "ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-optimizes-key-caching-and-hardens-directory-proxy-in-ref",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type"
+  ],
+  "development_count": 6,
+  "generated_at": "2026-12-21T21:58:08.107891Z",
+  "merged_at": null
+}

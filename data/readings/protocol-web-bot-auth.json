@@ -1,0 +1,18 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "web-bot-auth",
+  "stance": "Web Bot Auth is currently an operational standard defined almost exclusively by Cloudflare's defensive hardening and reference tooling rather than widespread multi-vendor implementation.",
+  "adoption_shape": "Cloudflare is aggressively advancing the protocol across Rust, TypeScript, and Caddy to eliminate fail-open bugs and parser discrepancies, while other edge networks have not shipped competing code, concentrating real-world execution inside a single vendor even as the IETF working group progresses its outcome reporting drafts.",
+  "new_entrants": "No new external vendors have joined the implementation space, leaving Cloudflare to assert unilateral control over parser specifications and signature execution while the IETF working group attempts to standardize verification feedback protocols.",
+  "watch_for": "The emergence of non-Cloudflare verifier implementations adopting the IETF outcome reporting specification will determine whether the protocol breaks out of its single-maintainer trajectory.",
+  "built_from": [
+    "ietf-webbotauth-wg-ietf-web-bot-auth-wg-updates-verification-outcome-reporting-draft-to-revision-04",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-agent-card-validation-to-match-typescript-p",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-patches-caddy-verifier-fail-open-ip-allowlist-bug",
+    "web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput",
+    "web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type"
+  ],
+  "development_count": 5,
+  "generated_at": "2026-12-21T21:58:08.107891Z",
+  "merged_at": null
+}
