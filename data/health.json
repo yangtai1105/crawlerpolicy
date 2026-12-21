@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-20T14:06:01.627057Z",
-  "last_fully_successful_at": "2026-12-20T14:06:01.627057Z",
+  "last_attempted_at": "2026-12-21T17:37:34.801954Z",
+  "last_fully_successful_at": "2026-12-21T17:37:34.801954Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -150,7 +150,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-blog--d2aa0008929e6600"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -180,7 +182,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "fastly-blog--7ff6fc47798e4d0c"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -210,7 +214,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "uk-cma--98d3b74a5d38ab48"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -241,8 +247,10 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--6d07a74d3fddaa5a",
-        "eu-commission-digital--1de31a3113528cdf"
+        "eu-commission-digital--125b3ea08b968328",
+        "eu-commission-digital--fd106fbafe9dfe55",
+        "eu-commission-digital--0e2f734f271cca0d",
+        "eu-commission-digital--5c50156b980dcd61"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -283,18 +291,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "web-bot-auth-repo--1403d37206b699a8",
-        "web-bot-auth-repo--b720b5a94ea92e17"
-      ],
-      "events_written": [
-        "content/events/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
-        "content/events/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
-      ],
-      "feed_items_written": [
-        "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
-        "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
-      ]
+      "evidence_ids": [],
+      "events_written": [],
+      "feed_items_written": []
     },
     "mcp-spec": {
       "fetch": "ok",
@@ -422,7 +421,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "stratechery--75f44dac12279dbb"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -433,8 +434,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--8755f4631940d9ed",
-        "simon-willison--cc193405e94b1c02"
+        "simon-willison--1e781fa174759fb2"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -455,7 +455,11 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "openai-blog--c68a0e06b3cff506",
+        "openai-blog--28a2dd62e1ca5348",
+        "openai-blog--ed1705e593a4c1c3"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -495,7 +499,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "ietf-webbotauth-wg--3ad5f1ce175ab3a0"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -525,9 +531,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "rsl-standard--97f00c024f53c0a5"
+      ],
+      "events_written": [
+        "content/events/2026-12-21-rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-21-rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required.md"
+      ]
     },
     "iab-comp": {
       "fetch": "ok",
@@ -565,18 +577,18 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x-discovery--b7253b41f8a1f3e8"
+      ],
       "events_written": [],
       "feed_items_written": []
     }
   },
   "events_written": [
-    "content/events/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
-    "content/events/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
+    "content/events/2026-12-21-rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-optimizes-web-bot-auth-header-parsing-and-verification-throughput.md",
-    "content/feed/2026-12-20-web-bot-auth-repo-cloudflare-web-bot-auth-hardens-rust-verifier-normalization-and-parity-with-type.md"
+    "content/feed/2026-12-21-rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required.md"
   ],
   "provider": {
     "name": "gemini",
@@ -586,12 +598,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-20",
-    "item_count": 2,
-    "path": "data/daily/2026-12-20.json"
+    "edition_date": "2026-12-21",
+    "item_count": 1,
+    "path": "data/daily/2026-12-21.json"
   },
   "insight_threads": {
-    "thread_count": 576,
+    "thread_count": 578,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -601,9 +613,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 0,
-    "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.079373,
+    "candidate_count": 1,
+    "x_search_calls": 4,
+    "estimated_tool_cost_usd": 0.091151,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
