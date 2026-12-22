@@ -1,0 +1,53 @@
+{
+  "evidence_id": "x-discovery--57658c22d788d96f",
+  "source": "x-discovery",
+  "source_url": "https://x.com/verge/status/2135367755050401808",
+  "supporting_urls": [
+    "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+  ],
+  "published_at": "2026-12-22T13:32:00Z",
+  "detected_at": "2026-12-22T15:35:10.569278Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--57658c22d788d96f.json",
+  "content_hash": "sha256:11a6661c1e43281d0bd9c70cf68e7bf49302952f61f2963fbffd8e51fdf09070",
+  "external_id": "2135367755050401808",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Google admits the ‘contract between websites and crawlers’ is breaking due to AI",
+  "content": "X author: @verge\n\nGoogle published (then removed) a blog post stating that for 25 years the contract between websites and crawlers was simple but that contract is breaking because far fewer people click through to see the source in AI engines and search experiences.\n\nLinked sources:\n- https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "verge",
+    "post_url": "https://x.com/verge/status/2135367755050401808",
+    "linked_urls": [
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    ],
+    "provider_citations": [],
+    "front": "access-discovery",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Google's published and subsequently removed blog post acknowledging that AI-driven search is breaking the traditional website-crawler contract is not covered in any of the listed items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "final_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "method": "json-ld",
+        "chars": 2372,
+        "sha256": "6cceec2fdad1387e7e218e0332b6677155d0051fab82117515aa22954713957c",
+        "saved_copy": "https://github.com/yangtai1105/crawlerpolicy-archive/blob/main/articles/2026-12-22/x-discovery--57658c22d788d96f-1.md",
+        "archived_copy": "https://web.archive.org/web/20261222135526/https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      }
+    ],
+    "fact_coverage": {
+      "figures_in_source": 2,
+      "figures_kept": 1,
+      "missing": [
+        "22"
+      ]
+    }
+  }
+}

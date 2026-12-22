@@ -1618,6 +1618,19 @@
         "2026-12-08-x-discovery-raw-story-and-alternet-win-appeal-in-openai-training-scraping-lawsuit"
       ]
     },
+    "player:really simple licensing": {
+      "kind": "player",
+      "observed_name": "Really Simple Licensing",
+      "first_seen_at": "2026-12-22T15:35:10.569278Z",
+      "last_seen_at": "2026-12-22T15:35:10.569278Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "rsl-standard--78c7c7b8b8267b32"
+      ],
+      "feed_slugs": [
+        "2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+      ]
+    },
     "player:reuters": {
       "kind": "player",
       "observed_name": "Reuters",
@@ -1676,13 +1689,15 @@
       "kind": "player",
       "observed_name": "RSL Technical Steering Committee",
       "first_seen_at": "2026-12-21T17:37:34.801954Z",
-      "last_seen_at": "2026-12-21T17:37:34.801954Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-22T15:35:10.569278Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "rsl-standard--97f00c024f53c0a5"
+        "rsl-standard--97f00c024f53c0a5",
+        "rsl-standard--78c7c7b8b8267b32"
       ],
       "feed_slugs": [
-        "2026-12-21-rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required"
+        "2026-12-21-rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required",
+        "2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
       ]
     },
     "player:salesforce": {
@@ -1721,6 +1736,19 @@
         "2026-11-09-x-discovery-study-finds-google-ai-mode-search-queries-missing-from-ads-search-terms-reports",
         "2026-12-05-x-discovery-search-engine-land-highlights-assistive-agent-optimization-for-ai-driven-purchas",
         "2026-12-05-x-discovery-previsible-data-shows-chatgpt-directs-28-8-of-referral-traffic-to-internal-site-"
+      ]
+    },
+    "player:search engine roundtable": {
+      "kind": "player",
+      "observed_name": "Search Engine Roundtable",
+      "first_seen_at": "2026-12-22T15:35:10.569278Z",
+      "last_seen_at": "2026-12-22T15:35:10.569278Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x-discovery--57658c22d788d96f"
+      ],
+      "feed_slugs": [
+        "2026-12-22-x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont"
       ]
     },
     "player:selectel": {
@@ -2133,16 +2161,18 @@
       "kind": "player",
       "observed_name": "The Verge",
       "first_seen_at": "2026-10-18T12:27:30.284320Z",
-      "last_seen_at": "2026-10-18T12:27:30.284320Z",
-      "occurrences": 3,
+      "last_seen_at": "2026-12-22T15:35:10.569278Z",
+      "occurrences": 4,
       "evidence_ids": [
         "x-discovery--2db9e4763d48be27",
-        "x-discovery--575795a51d9ff9e6"
+        "x-discovery--575795a51d9ff9e6",
+        "x-discovery--57658c22d788d96f"
       ],
       "feed_slugs": [
         "2026-10-17-x-discovery-meta-revises-terms-to-remove-clause-interpreted-as-permitting-ai-scraping-of-new",
         "2026-10-17-x-discovery-web-services-block-autonomous-ai-agents-from-openai-meta-and-google",
-        "2026-10-17-x-discovery-meta-strips-contested-ai-training-language-from-commercial-terms-following-publi"
+        "2026-10-17-x-discovery-meta-strips-contested-ai-training-language-from-commercial-terms-following-publi",
+        "2026-12-22-x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont"
       ]
     },
     "player:the washington post": {
@@ -2414,6 +2444,19 @@
         "2026-10-17-x-discovery-major-web-platforms-and-banks-ramp-up-blocks-against-autonomous-ai-agents"
       ]
     },
+    "player:yeswehack": {
+      "kind": "player",
+      "observed_name": "YesWeHack",
+      "first_seen_at": "2026-12-22T15:35:10.569278Z",
+      "last_seen_at": "2026-12-22T15:35:10.569278Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "datadome-blog--18f68939e3aec444"
+      ],
+      "feed_slugs": [
+        "2026-12-22-datadome-blog-datadome-details-multi-layer-defenses-against-scrapers-and-ai-agent-evasion"
+      ]
+    },
     "protocol:.well-known/search": {
       "kind": "protocol",
       "observed_name": ".well-known/search",
@@ -2662,8 +2705,8 @@
       "kind": "protocol",
       "observed_name": "HTTP",
       "first_seen_at": "2026-10-13T15:36:53.900599Z",
-      "last_seen_at": "2026-12-16T18:40:00.688834Z",
-      "occurrences": 14,
+      "last_seen_at": "2026-12-22T15:35:10.569278Z",
+      "occurrences": 15,
       "evidence_ids": [
         "datadome-blog--42fa450a86dba89a",
         "cloudflare-blog--5a2555e77804fad4",
@@ -2678,7 +2721,8 @@
         "cloudflare-blog--a3079668fb221868",
         "google-extended--81725c6cada86bb6",
         "google-user-triggered-fetchers--6e859c6ff76a181d",
-        "cloudflare-blog--6488c46c4fd568b2"
+        "cloudflare-blog--6488c46c4fd568b2",
+        "rsl-standard--78c7c7b8b8267b32"
       ],
       "feed_slugs": [
         "2026-10-13-datadome-blog-datadome-benchmark-finds-65-3-of-21-491-tested-sites-fail-to-stop-automated-bots",
@@ -2694,7 +2738,8 @@
         "2026-11-25-cloudflare-blog-cloudflare-launches-search-for-agents-with-rfc-10008-query-support",
         "2026-12-04-google-extended-google-drops-storebot-google-from-common-crawlers-documentation",
         "2026-12-04-google-user-triggered-fetchers-google-documents-dedicated-google-lens-user-agent-for-search-fetching",
-        "2026-12-16-cloudflare-blog-cloudflare-network-analysis-finds-32-of-named-crawler-requests-are-redundant"
+        "2026-12-16-cloudflare-blog-cloudflare-network-analysis-finds-32-of-named-crawler-requests-are-redundant",
+        "2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
       ]
     },
     "protocol:http 402": {

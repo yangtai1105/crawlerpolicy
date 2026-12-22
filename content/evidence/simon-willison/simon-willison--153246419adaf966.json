@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--153246419adaf966",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "supporting_urls": [],
+  "published_at": "2026-12-21T23:47:39Z",
+  "detected_at": "2026-12-22T15:35:10.569278Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--153246419adaf966.json",
+  "content_hash": "sha256:35584a377ae69bfeef801d200aa9268f4ad06a3c9c46f9a49d57e0f0bf735ac5",
+  "external_id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "content": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p>\n<p>The release is overshadowed by Anthropic's <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">recent announcement</a> of new restrictions on how their models can be used, best expressed in <a href=\"https://twitter.com/sam_mccandlish/status/2134118897267728668\">this tweet</a> by Anthropic co-founder Sam McCandlish:</p>\n<blockquote>\n<p>Starting with our next Opus model, we’ll block research on LLM pretraining. [...]</p>\n<p>In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.</p>\n<p>If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]</p>\n<p>Our own research models don’t have t",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

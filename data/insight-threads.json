@@ -3479,6 +3479,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "divergent-platform-narratives-on-ai-crawling-value",
+      "title": "Divergent Platform Narratives On AI Crawling Value",
+      "thesis": "The retraction highlights an internal messaging fracture within Google, where enterprise infrastructure teams view content ingestion without referral traffic as a technical reality while search leadership publicly defends the health of referral-based web indexing.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "divergent-platform-policies-on-agent-access",
       "title": "Divergent Platform Policies On Agent Access",
       "thesis": "Platform responses to delegated agentic commerce are diverging sharply between defensive blocking and partnership exploration, with DoorDash treating early agent traffic as a nascent advertising and distribution channel rather than hostile scraping.",
@@ -3954,6 +3967,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "erosion-of-search-referral-traffic",
+      "title": "Erosion Of Search Referral Traffic",
+      "thesis": "The retraction highlights an internal messaging fracture within Google, where enterprise infrastructure teams view content ingestion without referral traffic as a technical reality while search leadership publicly defends the health of referral-based web indexing.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "expansion-of-platform-level-automated-data-retrieval",
       "title": "Expansion Of Platform Level Automated Data Retrieval",
       "thesis": "Platform terms of service are increasingly adapting legal language to provide explicit contractual authorization for automated data ingestion, bridging the gap between platform operations and web scraping for model training and indexing.",
@@ -4316,6 +4342,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "granular-policy-enforcement-for-ai-agents-allow-rate-limit-time-box-monetize-block",
+      "title": "Granular Policy Enforcement For AI Agents Allow Rate Limit Time Box Monetize Block",
+      "thesis": "Anti-bot architecture has shifted fundamentally away from point-in-time perimeter checks—such as CAPTCHA solving or static token validation—toward continuous intent scoring and session-wide behavioral modeling that spans web endpoints, APIs, and MCP servers.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-details-multi-layer-defenses-against-scrapers-and-ai-agent-evasion"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "granular-user-agent-attribution-for-multi-modal-and-visual-search-features",
       "title": "Granular User Agent Attribution For Multi Modal And Visual Search Features",
       "thesis": "By assigning Google Lens its own distinct user-agent token rather than routing fetches under generic Googlebot or generic proxy agents, Google gives server operators log visibility into user-initiated visual search queries.",
@@ -4329,6 +4368,19 @@
       "verified_development_slugs": [
         "google-documents-dedicated-google-lens-user-agent-for-search-fetching"
       ]
+    },
+    {
+      "key": "growing-ubiquity-of-ai-agent-obfuscation-and-unverified-user-agents",
+      "title": "Growing Ubiquity Of AI Agent Obfuscation And Unverified User Agents",
+      "thesis": "Anti-bot architecture has shifted fundamentally away from point-in-time perimeter checks—such as CAPTCHA solving or static token validation—toward continuous intent scoring and session-wide behavioral modeling that spans web endpoints, APIs, and MCP servers.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-details-multi-layer-defenses-against-scrapers-and-ai-agent-evasion"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "hardening-and-cross-runtime-parity-between-rust-and-typescript-bot-authentication-libraries",
@@ -4879,6 +4931,21 @@
         "x-discovery-the-new-york-times-sues-xai-over-grok-ai-training-and-content-reconstruction"
       ],
       "verified_development_slugs": []
+    },
+    {
+      "key": "licensing-resilience",
+      "title": "Licensing Resilience",
+      "thesis": "By establishing a stale-on-error model for machine-readable rights, the specification prevents transient infrastructure failures from inadvertently stripping automated crawlers and AI clients of their active licensing permissions.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+      ],
+      "verified_development_slugs": [
+        "rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+      ]
     },
     {
       "key": "line-rate-cryptographic-verification",
@@ -6058,6 +6125,21 @@
       ]
     },
     {
+      "key": "protocol-formalization",
+      "title": "Protocol Formalization",
+      "thesis": "By establishing a stale-on-error model for machine-readable rights, the specification prevents transient infrastructure failures from inadvertently stripping automated crawlers and AI clients of their active licensing permissions.",
+      "direction": "emerging",
+      "confidence": "high",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+      ],
+      "verified_development_slugs": [
+        "rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+      ]
+    },
+    {
       "key": "protocol-level-bot-management",
       "title": "Protocol Level Bot Management",
       "thesis": "The introduction of PACE signals a shift from purely authenticating bot identity and IP origin toward negotiating runtime capability and capacity limits directly between autonomous agents and origin servers.",
@@ -6919,6 +7001,19 @@
       ]
     },
     {
+      "key": "shift-from-point-in-time-token-checks-to-continuous-session-intent-scoring",
+      "title": "Shift From Point In Time Token Checks To Continuous Session Intent Scoring",
+      "thesis": "Anti-bot architecture has shifted fundamentally away from point-in-time perimeter checks—such as CAPTCHA solving or static token validation—toward continuous intent scoring and session-wide behavioral modeling that spans web endpoints, APIs, and MCP servers.",
+      "direction": "emerging",
+      "confidence": "medium",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "datadome-blog-datadome-details-multi-layer-defenses-against-scrapers-and-ai-agent-evasion"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "shift-from-static-waf-rules-to-dynamic-bot-management",
       "title": "Shift From Static WAF Rules To Dynamic Bot Management",
       "thesis": "Enterprise bot defenses are increasingly consolidating fraud mitigation (such as credential stuffing) with general automated traffic governance, allowing security and SEO teams to identify and classify AI data collection agents alongside malicious threats.",
@@ -7602,6 +7697,19 @@
       "last_updated_at": "2026-12-12T01:11:31.395761Z",
       "related_feed_slugs": [
         "human-blog-gartner-reclassifies-bot-management-as-stand-alone-market-amid-surge-in-ai-agent"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "transition-from-link-indexing-to-content-ingestion",
+      "title": "Transition From Link Indexing To Content Ingestion",
+      "thesis": "The retraction highlights an internal messaging fracture within Google, where enterprise infrastructure teams view content ingestion without referral traffic as a technical reality while search leadership publicly defends the health of referral-based web indexing.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-22T15:35:10.569278Z",
+      "last_updated_at": "2026-12-22T15:35:10.569278Z",
+      "related_feed_slugs": [
+        "x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont"
       ],
       "verified_development_slugs": []
     },

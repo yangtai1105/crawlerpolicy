@@ -1,0 +1,35 @@
+{
+  "evidence_id": "x-discovery--f465ec0f7b7b3a71",
+  "source": "x-discovery",
+  "source_url": "https://x.com/pressgazette/status/2135313072063725696",
+  "supporting_urls": [
+    "https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/"
+  ],
+  "published_at": "2026-12-22T09:54:43Z",
+  "detected_at": "2026-12-22T15:35:10.569278Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--f465ec0f7b7b3a71.json",
+  "content_hash": "sha256:08b25d12b7afb58e2df0eb2eb3553b9145d82a795d5b6e1b38928d786077c351",
+  "external_id": "2135313072063725696",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Google blames “editorial lapse” for deleted blog post on AI reducing clickthroughs",
+  "content": "X author: @pressgazette\n\nGoogle blamed an editorial lapse for a now-deleted blog post that stated far fewer people click through to see the source in AI engines and search experiences and that the 25-year contract between websites and crawlers is breaking.\n\nLinked sources:\n- https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "pressgazette",
+    "post_url": "https://x.com/pressgazette/status/2135313072063725696",
+    "linked_urls": [
+      "https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/"
+    ],
+    "provider_citations": [],
+    "front": "access-discovery",
+    "shadow": false,
+    "novelty": {
+      "outcome": "covered",
+      "matched": "feed:x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont",
+      "reason": "This covers Google's response to the same retracted blog post stating that AI search is breaking the web crawler contract."
+    }
+  }
+}
