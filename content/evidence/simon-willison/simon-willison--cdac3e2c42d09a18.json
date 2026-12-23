@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--cdac3e2c42d09a18",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+  "supporting_urls": [],
+  "published_at": "2026-12-22T23:49:26Z",
+  "detected_at": "2026-12-23T15:32:04.705318Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--cdac3e2c42d09a18.json",
+  "content_hash": "sha256:041bd8e208d775d0d721813b2785202335801b1d0cf7a77e3f6af7ebff26d5ff",
+  "external_id": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "asgi-gzip 0.4",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p>\n<p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

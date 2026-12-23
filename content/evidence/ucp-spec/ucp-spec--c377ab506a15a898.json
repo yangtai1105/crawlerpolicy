@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ucp-spec--c377ab506a15a898",
+  "source": "ucp-spec",
+  "source_url": "https://github.com/Universal-Commerce-Protocol/ucp/pull/1070",
+  "supporting_urls": [],
+  "published_at": "2026-12-22T21:12:28Z",
+  "detected_at": "2026-12-23T15:32:04.705318Z",
+  "content_path": "content/evidence/ucp-spec/ucp-spec--c377ab506a15a898.json",
+  "content_hash": "sha256:2386dcca1ce354167b48bfffa975b52afa0d33eefd81968e40c495d89b45843b",
+  "external_id": "pr:1070",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #1070: feat(catalog): add variant condition",
+  "content": "## Description\n\nAdds an optional `condition` field to Variant so Platforms can distinguish unused, previously used, refurbished, and resale inventory. Condition describes the item as sold, not its state when returned, and does not establish return eligibility.\n\nThis builds on #595 and the Bulk Product Discovery DWG's catalog schema review. It's split out from the brand work so it can move independently.\n\n### Changes\n\n- **`Variant.condition`** is a non-empty array of distinct strings when present. The well-known labels are `new`, `used`, `refurbished`, and `secondhand`. The vocabulary remains open.\n- **Labels can be combined.** `[\"used\", \"refurbished\"]` says the item was previously used and restored. `secondhand` means offered as resale; it doesn't on its own imply use, wear, or refurbishment. An unused resale item can be `[\"new\", \"secondhand\"]`.\n- **`filters.condition`** matches a variant if it has any requested label. A variant with no stated condition doesn't match. Other filters still combine with AND.\n- **Omission means “not stated,” not `new`.** Businesses should state condition for physical goods. Importers can map a single source label to a one-element array and use a default only when the source format defines it. Platforms must not reject or infer `new` from an unfamiliar label.\n\nThe Catalog docs include a multi-label Variant example and an any-of filter example.\n\n## Related Issues\n\n- Fixes #586\n- Builds on #595\n- From the Bulk Product Discovery DWG product schema review (#682; RFC #550)\n\n## Validation\n\n- Strict `ucp-schema` lint for the changed schema\n- Catalog example validation and targeted payload checks for Variant, Search, and Lookup\n- Commit and pre-push hooks\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

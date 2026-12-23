@@ -1,0 +1,19 @@
+{
+  "evidence_id": "x402-spec--054061462c79b03a",
+  "source": "x402-spec",
+  "source_url": "https://github.com/x402-foundation/x402/pull/3805",
+  "supporting_urls": [],
+  "published_at": "2026-12-22T22:23:57Z",
+  "detected_at": "2026-12-23T15:32:04.705318Z",
+  "content_path": "content/evidence/x402-spec/x402-spec--054061462c79b03a.json",
+  "content_hash": "sha256:69ad3e2fd04400f2f61a83d6484e813a0c4e9baa29631074ea2dbae1513868a6",
+  "external_id": "pr:3805",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "PR #3805: fix(core): warn when the PAYMENT-REQUIRED header is too large",
+  "content": "Addresses #3803 (fixes 1 and 2 from the issue; fix 3 is left as a follow-up).\n\n**Problem.** The v2 transport carries the whole `PaymentRequired`, Bazaar examples and schema included, in one `PAYMENT-REQUIRED` header. Python aiohttp rejects header values over 8,190 bytes, and Node.js fetch (undici) fails on more than 16 KB of headers with `UND_ERR_HEADERS_OVERFLOW`, so those buyers never see the 402. The server currently gets no signal.\n\n**Changes**\n- `x402HTTPResourceServer`: after encoding the header, warn once per route when it passes 8,190 bytes (aiohttp's limit) and once more past 16 KB. The warning names the route (`GET /path`), the encoded size and the three largest fields, e.g. `extensions.bazaar`. The header itself is unchanged.\n- `specs/transports-v2/http.md` and the Bazaar README: state the 8,190-byte budget and recommend one representative example item, not a full response.\n- Changeset for `@x402/core`.\n\n**Tests**\n`x402HTTPResourceServer.headerSize.test.ts`:\n- no warning within 8,190 bytes;\n- a warning at exactly 8,192 bytes, which aiohttp already rejects;\n- one warning over 8,190 bytes;\n- a second, distinct warning over 16 KB;\n- no repeat for the same route and threshold;\n- separate routes warn independently.\n\nCore build, lint and format pass, and the core suite passes 756/756.\n\n**Follow-up, not in this PR:** fix 3 from the issue, a clearer client error in `@x402/fetch` / `@x402/axios` on `UND_ERR_HEADERS_OVERFLOW`.\n\nFor scale: Agentic Finance Graph's five paid x402 endpoints send `PAYMENT-REQUIRED` headers of 2.5–3.5 KB, measured 14 Oct 2026 at 15:00 UTC.\n\nDrafted with an AI coding agent, then reviewed line by line and tested before marking ready, per CONTRIBUTING.\n\n\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

@@ -70,6 +70,19 @@
         "2026-10-19-a2a-spec-a2a-specification-proposes-sendlivemessage-for-bidirectional-agent-interactions"
       ]
     },
+    "player:agentic finance graph": {
+      "kind": "player",
+      "observed_name": "Agentic Finance Graph",
+      "first_seen_at": "2026-12-23T15:32:04.705318Z",
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "x402-spec--054061462c79b03a"
+      ],
+      "feed_slugs": [
+        "2026-12-22-x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures"
+      ]
+    },
     "player:akamai technologies": {
       "kind": "player",
       "observed_name": "Akamai Technologies",
@@ -463,6 +476,19 @@
       ],
       "feed_slugs": [
         "2026-10-23-x-discovery-search-engine-land-maps-ai-company-and-publisher-licensing-partnerships"
+      ]
+    },
+    "player:creative commons": {
+      "kind": "player",
+      "observed_name": "Creative Commons",
+      "first_seen_at": "2026-12-23T15:32:04.705318Z",
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "rsl-standard--4eded41fc1caa66c"
+      ],
+      "feed_slugs": [
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
       ]
     },
     "player:daniel roberts": {
@@ -1018,13 +1044,15 @@
       "kind": "player",
       "observed_name": "Internet Licensing Collective",
       "first_seen_at": "2026-12-17T14:53:38.333042Z",
-      "last_seen_at": "2026-12-17T14:53:38.333042Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "x-discovery--ff504307c5d6cbd9"
+        "x-discovery--ff504307c5d6cbd9",
+        "rsl-standard--4eded41fc1caa66c"
       ],
       "feed_slugs": [
-        "2026-12-17-x-discovery-publishers-shift-to-bot-blocking-collective-licensing-and-ai-optimization-amid-g"
+        "2026-12-17-x-discovery-publishers-shift-to-bot-blocking-collective-licensing-and-ai-optimization-amid-g",
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
       ]
     },
     "player:james grimmelmann": {
@@ -1622,13 +1650,15 @@
       "kind": "player",
       "observed_name": "Really Simple Licensing",
       "first_seen_at": "2026-12-22T15:35:10.569278Z",
-      "last_seen_at": "2026-12-22T15:35:10.569278Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "rsl-standard--78c7c7b8b8267b32"
+        "rsl-standard--78c7c7b8b8267b32",
+        "rsl-standard--4eded41fc1caa66c"
       ],
       "feed_slugs": [
-        "2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+        "2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation",
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
       ]
     },
     "player:reuters": {
@@ -2375,13 +2405,15 @@
       "kind": "player",
       "observed_name": "x402 Foundation",
       "first_seen_at": "2026-10-31T20:51:06.172555Z",
-      "last_seen_at": "2026-10-31T20:51:06.172555Z",
-      "occurrences": 1,
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 2,
       "evidence_ids": [
-        "akamai-blog--fb53753b78cb4f6b"
+        "akamai-blog--fb53753b78cb4f6b",
+        "x402-spec--054061462c79b03a"
       ],
       "feed_slugs": [
-        "2026-10-12-akamai-blog-akamai-details-edge-based-ai-agent-monetization-via-x402-protocol-and-edge-funct"
+        "2026-10-12-akamai-blog-akamai-details-edge-based-ai-agent-monetization-via-x402-protocol-and-edge-funct",
+        "2026-12-22-x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures"
       ]
     },
     "player:xai": {
@@ -2522,6 +2554,19 @@
         "2026-12-16-cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri"
       ]
     },
+    "protocol:cap": {
+      "kind": "protocol",
+      "observed_name": "CAP",
+      "first_seen_at": "2026-12-23T15:32:04.705318Z",
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "rsl-standard--4eded41fc1caa66c"
+      ],
+      "feed_slugs": [
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
+      ]
+    },
     "protocol:cbcp": {
       "kind": "protocol",
       "observed_name": "CBCP",
@@ -2660,6 +2705,19 @@
       ],
       "feed_slugs": [
         "2026-10-12-akamai-blog-akamai-details-edge-based-ai-agent-monetization-via-x402-protocol-and-edge-funct"
+      ]
+    },
+    "protocol:ems": {
+      "kind": "protocol",
+      "observed_name": "EMS",
+      "first_seen_at": "2026-12-23T15:32:04.705318Z",
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "rsl-standard--4eded41fc1caa66c"
+      ],
+      "feed_slugs": [
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
       ]
     },
     "protocol:git": {
@@ -2976,6 +3034,32 @@
       ],
       "feed_slugs": [
         "2026-11-05-cloudflare-blog-cloudflare-launches-trusted-agent-delegation-coalition-and-agent-access-controls"
+      ]
+    },
+    "protocol:oauth 2.0": {
+      "kind": "protocol",
+      "observed_name": "OAuth 2.0",
+      "first_seen_at": "2026-12-23T15:32:04.705318Z",
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "rsl-standard--4eded41fc1caa66c"
+      ],
+      "feed_slugs": [
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
+      ]
+    },
+    "protocol:olp": {
+      "kind": "protocol",
+      "observed_name": "OLP",
+      "first_seen_at": "2026-12-23T15:32:04.705318Z",
+      "last_seen_at": "2026-12-23T15:32:04.705318Z",
+      "occurrences": 1,
+      "evidence_ids": [
+        "rsl-standard--4eded41fc1caa66c"
+      ],
+      "feed_slugs": [
+        "2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
       ]
     },
     "protocol:pace": {

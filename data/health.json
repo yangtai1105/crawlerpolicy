@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-22T15:35:10.569278Z",
-  "last_fully_successful_at": "2026-12-22T15:35:10.569278Z",
+  "last_attempted_at": "2026-12-23T15:32:04.705318Z",
+  "last_fully_successful_at": "2026-12-23T15:32:04.705318Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -150,7 +150,11 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-blog--3e2c525049c2706e",
+        "cloudflare-blog--023a06ac851fa181",
+        "cloudflare-blog--381afd5f5d1445e2"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -160,13 +164,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "datadome-blog--18f68939e3aec444"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-22-datadome-blog-datadome-details-multi-layer-defenses-against-scrapers-and-ai-agent-evasion.md"
-      ]
+      "feed_items_written": []
     },
     "akamai-blog": {
       "fetch": "ok",
@@ -175,7 +175,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "akamai-blog--354250bba683fa2f"
+        "akamai-blog--22d1f4ea7ec985eb"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -217,8 +217,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "uk-cma--5038231df0e41c49",
-        "uk-cma--3c2f045f60d8e630"
+        "uk-cma--ca6519f38317b92d",
+        "uk-cma--4edbe34397f03433",
+        "uk-cma--162bba519f0ecc8d"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -250,12 +251,15 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--2902c09c4e1cecec",
-        "eu-commission-digital--24431faead6cace6",
-        "eu-commission-digital--7f49bc308565f440",
-        "eu-commission-digital--782cc0c10286b587",
-        "eu-commission-digital--128c0967210fff60",
-        "eu-commission-digital--59328e7a58e78984"
+        "eu-commission-digital--e240dacced139a61",
+        "eu-commission-digital--5550bbe37924a522",
+        "eu-commission-digital--72ede0d342c3edf3",
+        "eu-commission-digital--9b9b8b5108339ce4",
+        "eu-commission-digital--df000ae6889ad53d",
+        "eu-commission-digital--376f5bd713e42197",
+        "eu-commission-digital--82952607302a4f8d",
+        "eu-commission-digital--3b1ede838a78d2f6",
+        "eu-commission-digital--89ea3caf5abd8ef5"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -326,7 +330,10 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "ucp-spec--c377ab506a15a898",
+        "ucp-spec--6e16818b5538b3db"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -336,9 +343,15 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
-      "events_written": [],
-      "feed_items_written": []
+      "evidence_ids": [
+        "x402-spec--054061462c79b03a"
+      ],
+      "events_written": [
+        "content/events/2026-12-22-x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures.md"
+      ],
+      "feed_items_written": [
+        "content/feed/2026-12-22-x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures.md"
+      ]
     },
     "acp-spec": {
       "fetch": "ok",
@@ -426,9 +439,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "stratechery--6fcf800bcc31c2a1"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -439,9 +450,11 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--fe9a6656e1ecc894",
-        "simon-willison--153246419adaf966",
-        "simon-willison--9f6cdff9bd773570"
+        "simon-willison--dca1f6af37e807ad",
+        "simon-willison--cedaa1aefd5529b4",
+        "simon-willison--9dc8e3ebd7935e52",
+        "simon-willison--9cf46ee8a9f49048",
+        "simon-willison--cdac3e2c42d09a18"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -463,7 +476,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "openai-blog--0c34e8453d0a1493"
+        "openai-blog--f9d06cdb4668ef64"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -535,13 +548,13 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "rsl-standard--78c7c7b8b8267b32"
+        "rsl-standard--4eded41fc1caa66c"
       ],
       "events_written": [
-        "content/events/2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation.md"
+        "content/events/2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules.md"
       ],
       "feed_items_written": [
-        "content/feed/2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation.md"
+        "content/feed/2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules.md"
       ]
     },
     "iab-comp": {
@@ -580,23 +593,18 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x-discovery--57658c22d788d96f",
-        "x-discovery--f465ec0f7b7b3a71"
-      ],
+      "evidence_ids": [],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-22-x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont.md"
-      ]
+      "feed_items_written": []
     }
   },
   "events_written": [
-    "content/events/2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation.md"
+    "content/events/2026-12-22-x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures.md",
+    "content/events/2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules.md"
   ],
   "feed_items_written": [
-    "content/feed/2026-12-22-datadome-blog-datadome-details-multi-layer-defenses-against-scrapers-and-ai-agent-evasion.md",
-    "content/feed/2026-12-22-rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation.md",
-    "content/feed/2026-12-22-x-discovery-google-cloud-blog-post-conceded-ai-search-is-breaking-the-crawler-publisher-cont.md"
+    "content/feed/2026-12-22-x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures.md",
+    "content/feed/2026-12-23-rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules.md"
   ],
   "provider": {
     "name": "gemini",
@@ -606,12 +614,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-22",
-    "item_count": 3,
-    "path": "data/daily/2026-12-22.json"
+    "edition_date": "2026-12-23",
+    "item_count": 2,
+    "path": "data/daily/2026-12-23.json"
   },
   "insight_threads": {
-    "thread_count": 586,
+    "thread_count": 591,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -621,9 +629,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 2,
-    "x_search_calls": 2,
-    "estimated_tool_cost_usd": 0.114258,
+    "candidate_count": 0,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.129366,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
