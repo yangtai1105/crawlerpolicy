@@ -1,0 +1,35 @@
+{
+  "evidence_id": "x-discovery--193db14abaabc926",
+  "source": "x-discovery",
+  "source_url": "https://x.com/PPCLAND/status/2136044216346091784",
+  "supporting_urls": [
+    "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"
+  ],
+  "published_at": "2026-12-24T10:20:01Z",
+  "detected_at": "2026-12-24T15:27:09.631971Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--193db14abaabc926.json",
+  "content_hash": "sha256:32563a4efe050d0f7a81fcdfa3ba38248af2197d4bf3a26964811df3747a7e38",
+  "external_id": "2136044216346091784",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Google DV360 AI agent restrictions cover bots and custom scripts with January 2027 compliance deadline",
+  "content": "X author: @PPCLAND\n\nPPC Land reported details on Google's upcoming DV360 policy that restricts bots, custom scripts, and AI agents, giving advertisers until January 2027 to comply.\n\nLinked sources:\n- https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "PPCLAND",
+    "post_url": "https://x.com/PPCLAND/status/2136044216346091784",
+    "linked_urls": [
+      "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"
+    ],
+    "provider_citations": [],
+    "front": "agents-identity",
+    "shadow": false,
+    "novelty": {
+      "outcome": "duplicate",
+      "matched": "x:x-discovery--c32bdad30f5daf24",
+      "reason": "This covers the same underlying report by PPC Land regarding Google's restrictions on AI agents and bots accessing DV360."
+    }
+  }
+}

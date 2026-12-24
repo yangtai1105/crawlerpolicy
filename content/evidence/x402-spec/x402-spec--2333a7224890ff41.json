@@ -1,0 +1,19 @@
+{
+  "evidence_id": "x402-spec--2333a7224890ff41",
+  "source": "x402-spec",
+  "source_url": "https://github.com/x402-foundation/x402/pull/4811",
+  "supporting_urls": [],
+  "published_at": "2026-12-23T15:34:02Z",
+  "detected_at": "2026-12-24T15:27:09.631971Z",
+  "content_path": "content/evidence/x402-spec/x402-spec--2333a7224890ff41.json",
+  "content_hash": "sha256:a978f01007257bc352a5d5be404a9aa41b0e59e2c4e40e2ff3897a279dfb6093",
+  "external_id": "pr:4811",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "PR #4811: feat(extensions): support the optional jwk header in offer/receipt JWS",
+  "content": "Closes #4798.\n\nThe TypeScript offer/receipt SDK now handles the header `jwk` from #3519, including the two additions from the #4797 review.\n\n**Existing verifiers** (`verifyOfferSignatureJWS`, `verifyReceiptSignatureJWS`) still resolve `kid` or use the key the caller passes, so anyone checking authorization by `kid` today stays safe. If the header also has a `jwk`, its RFC 7638 thumbprint must match that key or the artifact is rejected (§4.5 and §5.5, step 4).\n\n**New verifiers** (`verifyOfferSignatureJWSWithHeaderJwk`, `verifyReceiptSignatureJWSWithHeaderJwk`) verify with the header `jwk` without resolving `kid`, and return `{ payload, keyThumbprint }`. Since `kid` may not have been resolved, authorization has to be checked against `keyThumbprint`, not the `kid` string. I made these separate functions rather than changing the default, because switching the existing ones to the header key would quietly break callers who authorize by `kid`.\n\n**Also:**\n- A header `jwk` containing `d` is rejected, in both verifiers and when signing.\n- `JWSSigner` takes an optional `jwk`. Output is unchanged when it isn't set.\n- `extractJWSHeader` now types `jwk`.\n- One sentence added to spec §4.5.1: when the key came from `jwk` and `kid` wasn't resolved, the authorization lookup is made for the key, never the `kid` value alone.\n\n**Tests:** 9 new cases. One signs with an attacker's key under the service's `kid` and shows that the embedded key's thumbprint isn't the authorized one, and that resolving `kid` rejects it as a mismatch. Removing the mismatch check or the `d` check makes these tests fail. The full extensions suite passes (635).\n\nI left out the `docs/extensions/offer-receipt.mdx` note, since you said in #4797 that docs can follow once this lands. Happy to add it here if you'd rather.\n\nAI disclosure: written with AI assistance (Claude Code), reviewed by me, and tested before submission.\n",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}
