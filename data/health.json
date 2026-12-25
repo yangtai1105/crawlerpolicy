@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-24T15:27:09.631971Z",
-  "last_fully_successful_at": "2026-12-24T15:27:09.631971Z",
+  "last_attempted_at": "2026-12-25T15:29:21.956248Z",
+  "last_fully_successful_at": "2026-12-25T15:29:21.956248Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -150,9 +150,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "cloudflare-blog--65c6603dc6332940"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -243,7 +241,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "eu-commission-digital--18c25603e01ac5b4"
+        "eu-commission-digital--3bd67b0b7c7946df"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -324,9 +322,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x402-spec--2333a7224890ff41"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -427,7 +423,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--38b306216d494712"
+        "simon-willison--0a4b117686712c9c",
+        "simon-willison--fe191a78bdbb0fb8"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -559,21 +556,18 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--d17ee72400a6235c",
-        "x-discovery--c32bdad30f5daf24",
-        "x-discovery--193db14abaabc926"
+        "x-discovery--5e39b8787891e6de",
+        "x-discovery--0f8bb570130a5953"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-24-x-discovery-unredacted-court-filing-reveals-meta-internal-warnings-on-publisher-disintermedi.md",
-        "content/feed/2026-12-24-x-discovery-google-to-restrict-ai-agents-on-dv360-as-music-publisher-sues-ai-firms.md"
+        "content/feed/2026-12-24-x-discovery-brazil-postpones-ai-bill-and-publisher-training-data-compensation-decisions-to-f.md"
       ]
     }
   },
   "events_written": [],
   "feed_items_written": [
-    "content/feed/2026-12-24-x-discovery-unredacted-court-filing-reveals-meta-internal-warnings-on-publisher-disintermedi.md",
-    "content/feed/2026-12-24-x-discovery-google-to-restrict-ai-agents-on-dv360-as-music-publisher-sues-ai-firms.md"
+    "content/feed/2026-12-24-x-discovery-brazil-postpones-ai-bill-and-publisher-training-data-compensation-decisions-to-f.md"
   ],
   "provider": {
     "name": "gemini",
@@ -583,12 +577,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-24",
-    "item_count": 2,
-    "path": "data/daily/2026-12-24.json"
+    "edition_date": "2026-12-25",
+    "item_count": 1,
+    "path": "data/daily/2026-12-25.json"
   },
   "insight_threads": {
-    "thread_count": 596,
+    "thread_count": 598,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -598,9 +592,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 3,
+    "candidate_count": 2,
     "x_search_calls": 6,
-    "estimated_tool_cost_usd": 0.135008,
+    "estimated_tool_cost_usd": 0.140043,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

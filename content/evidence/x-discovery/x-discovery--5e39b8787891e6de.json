@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--5e39b8787891e6de",
+  "source": "x-discovery",
+  "source_url": "https://x.com/PPCLAND/status/2136126036995608693",
+  "supporting_urls": [
+    "https://ppc.land/brazils-ai-bill-can-wait-so-can-the-bill-for-training-data/"
+  ],
+  "published_at": "2026-12-24T15:45:09Z",
+  "detected_at": "2026-12-25T15:29:21.956248Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--5e39b8787891e6de.json",
+  "content_hash": "sha256:942acf6dcd74f732f3c493a995875312a89f56d5135ab5bdc9d92f71f0490555",
+  "external_id": "2136126036995608693",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Brazil postpones AI bill that could require payment for training data",
+  "content": "X author: @PPCLAND\n\nBrazil postponed its AI bill, which would allow fines up to 2% of global revenue; publishers must wait until at least February to see if they will be compensated for use of training data.\n\nLinked sources:\n- https://ppc.land/brazils-ai-bill-can-wait-so-can-the-bill-for-training-data/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "PPCLAND",
+    "post_url": "https://x.com/PPCLAND/status/2136126036995608693",
+    "linked_urls": [
+      "https://ppc.land/brazils-ai-bill-can-wait-so-can-the-bill-for-training-data/"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Brazil's postponement of its AI bill regarding publisher compensation for training data has not been covered in previously seen items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://ppc.land/brazils-ai-bill-can-wait-so-can-the-bill-for-training-data/",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://ppc.land/brazils-ai-bill-can-wait-so-can-the-bill-for-training-data/'\nFor more information check: https://developer.mozilla.org/en-US/doc"
+      }
+    ]
+  }
+}

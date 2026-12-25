@@ -1,0 +1,31 @@
+{
+  "evidence_id": "x-discovery--0f8bb570130a5953",
+  "source": "x-discovery",
+  "source_url": "https://x.com/Postell2010/status/2136100406446932204",
+  "supporting_urls": [],
+  "published_at": "2026-12-24T14:03:18Z",
+  "detected_at": "2026-12-25T15:29:21.956248Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--0f8bb570130a5953.json",
+  "content_hash": "sha256:e86fb7cb83365ea0cf4262589242b3d9f5dddc4644122d716a4e925ba37dc162",
+  "external_id": "2136100406446932204",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Cloudflare data: bots now make up roughly 3 in 5 web requests",
+  "content": "X author: @Postell2010\n\nAccording to MIT Technology Review citing Cloudflare data, bots accounted for roughly 3 in 5 web requests for the first time, with Google crawlers at 26% (down from 37%) and Claude bots averaging 50% of AI agent requests in Q4.\n\nLinked sources:\n- None supplied",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "Postell2010",
+    "post_url": "https://x.com/Postell2010/status/2136100406446932204",
+    "linked_urls": [],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "covered",
+      "matched": "feed:cloudflare-blog-cloudflare-radar-2026-review-bots-comprise-60-of-html-requests-as-ai-crawlers-ri",
+      "reason": "This report from MIT Technology Review covers the same Cloudflare Radar year-end data showing bots accounting for roughly 60% of web requests."
+    }
+  }
+}
