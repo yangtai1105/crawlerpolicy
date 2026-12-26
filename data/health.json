@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-25T15:29:21.956248Z",
-  "last_fully_successful_at": "2026-12-25T15:29:21.956248Z",
+  "last_attempted_at": "2026-12-26T14:42:10.842240Z",
+  "last_fully_successful_at": "2026-12-26T14:42:10.842240Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -240,9 +240,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "eu-commission-digital--3bd67b0b7c7946df"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -423,8 +421,8 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--0a4b117686712c9c",
-        "simon-willison--fe191a78bdbb0fb8"
+        "simon-willison--558ffbc6c024c692",
+        "simon-willison--12354c430354fd9a"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -556,18 +554,18 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--5e39b8787891e6de",
-        "x-discovery--0f8bb570130a5953"
+        "x-discovery--32648d8f6eb0e495",
+        "x-discovery--a75003670f2093bd"
       ],
       "events_written": [],
       "feed_items_written": [
-        "content/feed/2026-12-24-x-discovery-brazil-postpones-ai-bill-and-publisher-training-data-compensation-decisions-to-f.md"
+        "content/feed/2026-12-26-x-discovery-google-drops-lawsuit-against-scraping-provider-serpapi.md"
       ]
     }
   },
   "events_written": [],
   "feed_items_written": [
-    "content/feed/2026-12-24-x-discovery-brazil-postpones-ai-bill-and-publisher-training-data-compensation-decisions-to-f.md"
+    "content/feed/2026-12-26-x-discovery-google-drops-lawsuit-against-scraping-provider-serpapi.md"
   ],
   "provider": {
     "name": "gemini",
@@ -577,12 +575,12 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "published",
-    "edition_date": "2026-12-25",
+    "edition_date": "2026-12-26",
     "item_count": 1,
-    "path": "data/daily/2026-12-25.json"
+    "path": "data/daily/2026-12-26.json"
   },
   "insight_threads": {
-    "thread_count": 598,
+    "thread_count": 600,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -593,8 +591,8 @@
   "discovery": {
     "status": "live",
     "candidate_count": 2,
-    "x_search_calls": 6,
-    "estimated_tool_cost_usd": 0.140043,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.080877,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--32648d8f6eb0e495",
+  "source": "x-discovery",
+  "source_url": "https://x.com/sengineland/status/2136615528995164446",
+  "supporting_urls": [
+    "https://searchengineland.com/google-drops-lawsuit-against-serpapi-504645"
+  ],
+  "published_at": "2026-12-26T00:10:13Z",
+  "detected_at": "2026-12-26T14:42:10.842240Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--32648d8f6eb0e495.json",
+  "content_hash": "sha256:8c6e4969b90cb24d3e079755a6e712c6dbe8e81935daf13cf1f02befb4134097",
+  "external_id": "2136615528995164446",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Google drops SerpApi scraping lawsuit (can still refile)",
+  "content": "X author: @sengineland\n\nGoogle dropped its lawsuit against SerpApi for scraping search results data. The development affects access to SERP data for SEO tools and third-party scraping services.\n\nLinked sources:\n- https://searchengineland.com/google-drops-lawsuit-against-serpapi-504645",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "sengineland",
+    "post_url": "https://x.com/sengineland/status/2136615528995164446",
+    "linked_urls": [
+      "https://searchengineland.com/google-drops-lawsuit-against-serpapi-504645"
+    ],
+    "provider_citations": [],
+    "front": "governance-law",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Google's decision to drop its scraping lawsuit against SerpApi has not been previously covered."
+    },
+    "linked_articles": [
+      {
+        "url": "https://searchengineland.com/google-drops-lawsuit-against-serpapi-504645",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://searchengineland.com/google-drops-lawsuit-against-serpapi-504645'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+      }
+    ]
+  }
+}
