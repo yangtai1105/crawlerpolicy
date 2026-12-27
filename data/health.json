@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-26T14:42:10.842240Z",
-  "last_fully_successful_at": "2026-12-26T14:42:10.842240Z",
+  "last_attempted_at": "2026-12-27T15:05:42.227856Z",
+  "last_fully_successful_at": "2026-12-27T15:05:42.227856Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -421,8 +421,9 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "simon-willison--558ffbc6c024c692",
-        "simon-willison--12354c430354fd9a"
+        "simon-willison--4713051414cb48c8",
+        "simon-willison--ab8f546766bb2173",
+        "simon-willison--86a298dae407b1d9"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -554,19 +555,14 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--32648d8f6eb0e495",
-        "x-discovery--a75003670f2093bd"
+        "x-discovery--04ec80936f37aa98"
       ],
       "events_written": [],
-      "feed_items_written": [
-        "content/feed/2026-12-26-x-discovery-google-drops-lawsuit-against-scraping-provider-serpapi.md"
-      ]
+      "feed_items_written": []
     }
   },
   "events_written": [],
-  "feed_items_written": [
-    "content/feed/2026-12-26-x-discovery-google-drops-lawsuit-against-scraping-provider-serpapi.md"
-  ],
+  "feed_items_written": [],
   "provider": {
     "name": "gemini",
     "status": "ok",
@@ -574,10 +570,10 @@
   },
   "derived_errors": [],
   "daily_brief": {
-    "status": "published",
-    "edition_date": "2026-12-26",
-    "item_count": 1,
-    "path": "data/daily/2026-12-26.json"
+    "status": "quiet",
+    "edition_date": "2026-12-27",
+    "item_count": 0,
+    "path": "data/daily/2026-12-27.json"
   },
   "insight_threads": {
     "thread_count": 600,
@@ -590,9 +586,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 2,
-    "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.080877,
+    "candidate_count": 1,
+    "x_search_calls": 6,
+    "estimated_tool_cost_usd": 0.152079,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
