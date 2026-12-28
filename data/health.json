@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-27T15:05:42.227856Z",
-  "last_fully_successful_at": "2026-12-27T15:05:42.227856Z",
+  "last_attempted_at": "2026-12-28T18:37:50.450504Z",
+  "last_fully_successful_at": "2026-12-28T18:37:50.450504Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -170,7 +170,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "akamai-blog--0dd94a77511fce33"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -240,7 +242,10 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "eu-commission-digital--9b01d21f74883dee",
+        "eu-commission-digital--9f34dd066d2f9ebc"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -420,11 +425,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "simon-willison--4713051414cb48c8",
-        "simon-willison--ab8f546766bb2173",
-        "simon-willison--86a298dae407b1d9"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -555,14 +556,21 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "x-discovery--04ec80936f37aa98"
+        "x-discovery--afd9ba7e433493b7",
+        "x-discovery--077353ade72a012c"
       ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-28-x-discovery-google-releases-ai-answers-metrics-for-sites-but-conceals-underlying-queries.md",
+        "content/feed/2026-12-27-x-discovery-perplexity-adds-deepseek-v4-1-flash-and-amazon-ergo-1-0-to-agent-orchestrator.md"
+      ]
     }
   },
   "events_written": [],
-  "feed_items_written": [],
+  "feed_items_written": [
+    "content/feed/2026-12-28-x-discovery-google-releases-ai-answers-metrics-for-sites-but-conceals-underlying-queries.md",
+    "content/feed/2026-12-27-x-discovery-perplexity-adds-deepseek-v4-1-flash-and-amazon-ergo-1-0-to-agent-orchestrator.md"
+  ],
   "provider": {
     "name": "gemini",
     "status": "ok",
@@ -570,13 +578,13 @@
   },
   "derived_errors": [],
   "daily_brief": {
-    "status": "quiet",
-    "edition_date": "2026-12-27",
-    "item_count": 0,
-    "path": "data/daily/2026-12-27.json"
+    "status": "published",
+    "edition_date": "2026-12-28",
+    "item_count": 2,
+    "path": "data/daily/2026-12-28.json"
   },
   "insight_threads": {
-    "thread_count": 600,
+    "thread_count": 604,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -586,9 +594,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 1,
-    "x_search_calls": 6,
-    "estimated_tool_cost_usd": 0.152079,
+    "candidate_count": 2,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.103369,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,

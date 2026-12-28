@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--afd9ba7e433493b7",
+  "source": "x-discovery",
+  "source_url": "https://x.com/PPCLAND/status/2137496307753214106",
+  "supporting_urls": [
+    "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/"
+  ],
+  "published_at": "2026-12-28T10:30:07Z",
+  "detected_at": "2026-12-28T18:37:50.450504Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--afd9ba7e433493b7.json",
+  "content_hash": "sha256:1805698797551d2918e08d36c2c3767c2773c8c3b13433184e1ef419b1418519",
+  "external_id": "2137496307753214106",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Google releases year-end AI search data including clicks and CTR",
+  "content": "X author: @PPCLAND\n\nGoogle shipped year-end AI answers data for sites and social accounts, covering clicks, click-through rates and share bands; the underlying search queries remain hidden.\n\nLinked sources:\n- https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "PPCLAND",
+    "post_url": "https://x.com/PPCLAND/status/2137496307753214106",
+    "linked_urls": [
+      "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/"
+    ],
+    "provider_citations": [],
+    "front": "measurement-economics",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Google's release of year-end AI search data covering clicks and CTR for sites and social accounts has not been previously reported."
+    },
+    "linked_articles": [
+      {
+        "url": "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/'\nFor more information check: https://developer.mozilla.org/en"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--077353ade72a012c",
+  "source": "x-discovery",
+  "source_url": "https://x.com/perplexity_ai/status/2137306685383598115",
+  "supporting_urls": [
+    "https://www.perplexity.ai/hub/solutions/engineering"
+  ],
+  "published_at": "2026-12-27T21:56:37Z",
+  "detected_at": "2026-12-28T18:37:50.450504Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--077353ade72a012c.json",
+  "content_hash": "sha256:d033a2f8f999d7a57566504207abb724724ecc9390ae232faf2bf76186ebb391",
+  "external_id": "2137306685383598115",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Perplexity adds open-weight models to its agent harness",
+  "content": "X author: @perplexity_ai\n\nPerplexity shipped support for DeepSeek V4.1 Flash and Amazon Ergo 1.0 as orchestrator models running alongside Claude, GPT, Gemini and Grok in one agent harness, with free usage for those selections.\n\nLinked sources:\n- https://www.perplexity.ai/hub/solutions/engineering",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "perplexity_ai",
+    "post_url": "https://x.com/perplexity_ai/status/2137306685383598115",
+    "linked_urls": [
+      "https://www.perplexity.ai/hub/solutions/engineering"
+    ],
+    "provider_citations": [],
+    "front": "agents-identity",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "None of the listed items cover Perplexity adding DeepSeek and Amazon Ergo open-weight models to its agent harness."
+    },
+    "linked_articles": [
+      {
+        "url": "https://www.perplexity.ai/hub/solutions/engineering",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.perplexity.ai/hub/solutions/engineering'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      }
+    ]
+  }
+}

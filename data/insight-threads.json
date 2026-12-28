@@ -1246,6 +1246,19 @@
       "verified_development_slugs": []
     },
     {
+      "key": "ai-search-query-withholding",
+      "title": "AI Search Query Withholding",
+      "thesis": "By reporting aggregate performance metrics while withholding exact query data, search platforms preserve algorithmic opacity and limit site owners' ability to understand the specific intent powering conversational AI responses.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-28T18:37:50.450504Z",
+      "last_updated_at": "2026-12-28T18:37:50.450504Z",
+      "related_feed_slugs": [
+        "x-discovery-google-releases-ai-answers-metrics-for-sites-but-conceals-underlying-queries"
+      ],
+      "verified_development_slugs": []
+    },
+    {
       "key": "ai-search-ranking-decoupling",
       "title": "AI Search Ranking Decoupling",
       "thesis": "The addition formalizes an explicit policy boundary between AI model training opt-outs and core search indexing algorithms, countering concerns that withholding training data might degrade search discovery.",
@@ -1742,6 +1755,19 @@
       "last_updated_at": "2026-10-18T12:27:30.284320Z",
       "related_feed_slugs": [
         "x-discovery-google-expands-news-ai-pilot-licensing-to-over-400-publishers"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "black-box-ai-analytics",
+      "title": "Black Box AI Analytics",
+      "thesis": "By reporting aggregate performance metrics while withholding exact query data, search platforms preserve algorithmic opacity and limit site owners' ability to understand the specific intent powering conversational AI responses.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-28T18:37:50.450504Z",
+      "last_updated_at": "2026-12-28T18:37:50.450504Z",
+      "related_feed_slugs": [
+        "x-discovery-google-releases-ai-answers-metrics-for-sites-but-conceals-underlying-queries"
       ],
       "verified_development_slugs": []
     },
@@ -2295,6 +2321,19 @@
       "last_updated_at": "2026-11-30T20:51:57.828272Z",
       "related_feed_slugs": [
         "news-media-alliance-apple-agrees-to-commercial-news-partnerships-for-siri-ai"
+      ],
+      "verified_development_slugs": []
+    },
+    {
+      "key": "commoditization-of-model-orchestration",
+      "title": "Commoditization Of Model Orchestration",
+      "thesis": "By integrating diverse third-party foundation models as switchable orchestrators in a single agent interface, platforms like Perplexity are commoditizing backend reasoning while maintaining control over the user agent retrieval and execution layer.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-28T18:37:50.450504Z",
+      "last_updated_at": "2026-12-28T18:37:50.450504Z",
+      "related_feed_slugs": [
+        "x-discovery-perplexity-adds-deepseek-v4-1-flash-and-amazon-ergo-1-0-to-agent-orchestrator"
       ],
       "verified_development_slugs": []
     },
@@ -5578,6 +5617,19 @@
       "verified_development_slugs": [
         "web-bot-auth-rust-verifier-hardened-against-future-dated-signatures"
       ]
+    },
+    {
+      "key": "multi-model-agent-harnesses",
+      "title": "Multi Model Agent Harnesses",
+      "thesis": "By integrating diverse third-party foundation models as switchable orchestrators in a single agent interface, platforms like Perplexity are commoditizing backend reasoning while maintaining control over the user agent retrieval and execution layer.",
+      "direction": "emerging",
+      "confidence": "low",
+      "first_observed_at": "2026-12-28T18:37:50.450504Z",
+      "last_updated_at": "2026-12-28T18:37:50.450504Z",
+      "related_feed_slugs": [
+        "x-discovery-perplexity-adds-deepseek-v4-1-flash-and-amazon-ergo-1-0-to-agent-orchestrator"
+      ],
+      "verified_development_slugs": []
     },
     {
       "key": "multi-platform-shadow-agent-discovery",
