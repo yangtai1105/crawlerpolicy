@@ -1,0 +1,17 @@
+{
+  "subject_kind": "front",
+  "subject_slug": "agents-identity",
+  "stance": "Agent transaction and identity protocols have shifted into an aggressive phase of operational tightening, where maintaining handshake survival and unambiguous legal boundaries takes precedence over feature expansion.",
+  "adoption_shape": "The momentum is concentrated within standard-setting bodies—the RSL Technical Steering Committee repeatedly hardening licensing defaults and outage tolerances, and x402 contributors standardizing payment header constraints—while downstream runtimes are forced to conform to these rigid boundaries.",
+  "new_entrants": "Protocol maintainers across RSL and x402 have stepped in to assert control over runtime mechanics, setting explicit schema mandates, transport size limits, and access barriers for unpermitted content.",
+  "watch_for": "Whether automated clients strictly follow the mandate to halt processing on assets designated as unlicensed beyond discovery, or if server payloads continue to exceed client HTTP header limits.",
+  "built_from": [
+    "rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required",
+    "rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation",
+    "x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures",
+    "rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
+  ],
+  "development_count": 4,
+  "generated_at": "2026-12-28T23:41:07.760991Z",
+  "merged_at": null
+}

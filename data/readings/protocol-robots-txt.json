@@ -1,0 +1,14 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "robots-txt",
+  "stance": "RSL 1.0 is prioritizing operational continuity over strict real-time verification by keeping previously established licensing terms authoritative during origin infrastructure failures.",
+  "adoption_shape": "Movement is led exclusively by the Really Simple Licensing Technical Steering Committee, which shifted Section 3.2.1 to ensure that lack of active server availability does not invalidate previously confirmed documents or associations.",
+  "new_entrants": "The Really Simple Licensing Technical Steering Committee updated the specification to assert control over downtime handling, designating last-known validated states as the binding authority during outages.",
+  "watch_for": "Whether downstream consumers of RSL 1.0 adhere to the grace policy by recognizing the last validated license document and association during prolonged origin server downtime.",
+  "built_from": [
+    "rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation"
+  ],
+  "development_count": 1,
+  "generated_at": "2026-12-28T23:41:07.760991Z",
+  "merged_at": null
+}

@@ -1,0 +1,14 @@
+{
+  "subject_kind": "protocol",
+  "subject_slug": "x402",
+  "stance": "The x402 protocol is hitting fundamental operational friction as rich payment discovery metadata collides with standard HTTP client limits.",
+  "adoption_shape": "The burden of adjustment is falling entirely on resource servers rather than downstream client runtimes, compelling servers to self-police payload sizes to avoid silently breaking integrations reliant on Python aiohttp and Node.js undici.",
+  "new_entrants": "No new organizations entered the ecosystem; instead, protocol maintainers stepped in to constrain how servers structure v2 transport schemas and Bazaar examples within HTTP headers.",
+  "watch_for": "Whether resource servers successfully compress or trim their metadata below 8,190 bytes, or if persistence of silent handshake failures forces the protocol to move schemas out of the PAYMENT-REQUIRED header entirely.",
+  "built_from": [
+    "x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures"
+  ],
+  "development_count": 1,
+  "generated_at": "2026-12-28T23:41:07.760991Z",
+  "merged_at": null
+}

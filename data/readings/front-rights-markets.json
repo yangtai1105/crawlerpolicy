@@ -1,0 +1,17 @@
+{
+  "subject_kind": "front",
+  "subject_slug": "rights-markets",
+  "stance": "Automated rights markets have shifted from conceptual licensing frameworks to rigorous mechanical operationalization where strict parser defaults, outage fallbacks, and HTTP payload caps govern viability.",
+  "adoption_shape": "The RSL Technical Steering Committee is actively refining normative protocol behavior and narrowing mandatory server endpoint requirements, while payment transports like x402 are being forced to adapt server behaviors to the hard limits of client-side environments like Python aiohttp and Node.js undici.",
+  "new_entrants": "Specification maintainers and protocol committees for RSL and x402 are asserting technical control over the wire, attempting to dictate normative default rights baselines, outage grace periods, and strict 8,190-byte header payload budgets.",
+  "watch_for": "Whether resource servers successfully constrain Bazaar metadata and schemas within the 8,190-byte limit to prevent silent payment negotiation failures.",
+  "built_from": [
+    "rsl-standard-rsl-1-0-specification-adds-default-rights-evaluation-rules-and-enforces-required",
+    "rsl-standard-rsl-1-0-adds-origin-outage-grace-policy-for-license-revalidation",
+    "x402-spec-x402-adds-header-size-warnings-to-prevent-client-http-failures",
+    "rsl-standard-rsl-1-0-specification-updates-default-rights-baseline-and-conformance-rules"
+  ],
+  "development_count": 4,
+  "generated_at": "2026-12-28T23:41:07.760991Z",
+  "merged_at": null
+}
