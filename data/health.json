@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-30T15:48:07.330545Z",
-  "last_fully_successful_at": "2026-12-30T15:48:07.330545Z",
+  "last_attempted_at": "2026-12-31T16:00:10.202297Z",
+  "last_fully_successful_at": "2026-12-31T16:00:10.202297Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -40,7 +40,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "gptbot--3c99495f5da5117b"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -210,9 +212,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "uk-cma--e2cb72d7e552366c"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -242,13 +242,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "eu-commission-digital--adea34881b1846e5",
-        "eu-commission-digital--6210daaa38af7b7d",
-        "eu-commission-digital--97ae04ac9e57c66b",
-        "eu-commission-digital--266b20b94761b474",
-        "eu-commission-digital--1600dc8f0e3e440a"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -258,7 +252,10 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "us-ftc-federal-register--8af4c6e069940515",
+        "us-ftc-federal-register--5d978249126a1bcd"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -328,7 +325,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x402-spec--2f819de214e790bb"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -428,12 +427,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "simon-willison--3fa00c4b35b95f2b",
-        "simon-willison--7f44dcfc576dc6c2",
-        "simon-willison--fd65eec2b0a46cda",
-        "simon-willison--96d56a4e965829c9"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -578,9 +572,9 @@
   "derived_errors": [],
   "daily_brief": {
     "status": "quiet",
-    "edition_date": "2026-12-30",
+    "edition_date": "2026-12-31",
     "item_count": 0,
-    "path": "data/daily/2026-12-30.json"
+    "path": "data/daily/2026-12-31.json"
   },
   "insight_threads": {
     "thread_count": 609,
@@ -594,8 +588,8 @@
   "discovery": {
     "status": "live",
     "candidate_count": 0,
-    "x_search_calls": 6,
-    "estimated_tool_cost_usd": 0.120134,
+    "x_search_calls": 3,
+    "estimated_tool_cost_usd": 0.103097,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
