@@ -1,0 +1,41 @@
+{
+  "evidence_id": "x-discovery--c41ea5edb92b8cac",
+  "source": "x-discovery",
+  "source_url": "https://x.com/RioLongacre/status/2138674405802738096",
+  "supporting_urls": [
+    "https://ppc.land/"
+  ],
+  "published_at": "2026-12-31T16:31:27Z",
+  "detected_at": "2027-01-01T16:23:52.794591Z",
+  "content_path": "content/evidence/x-discovery/x-discovery--c41ea5edb92b8cac.json",
+  "content_hash": "sha256:ee5295cb7a4f95e0bee3cf4516707b70c3c9b32c5e0337b244b9ff8f10312a01",
+  "external_id": "2138674405802738096",
+  "stage": "published",
+  "analysis_attempts": 1,
+  "last_error": null,
+  "title": "Cloudflare launches Search for Agents index for AI agents; Google Search Console adds AI Overviews clicks",
+  "content": "X author: @RioLongacre\n\nCloudflare shipped Search for Agents, allowing site owners to enable an index specifically for AI agents. Google updated Search Console to show clicks from AI Overviews.\n\nLinked sources:\n- https://ppc.land/",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {
+    "author_handle": "RioLongacre",
+    "post_url": "https://x.com/RioLongacre/status/2138674405802738096",
+    "linked_urls": [
+      "https://ppc.land/"
+    ],
+    "provider_citations": [],
+    "front": "access-discovery",
+    "shadow": false,
+    "novelty": {
+      "outcome": "new",
+      "matched": null,
+      "reason": "Cloudflare's launch of the Search for Agents index is a new development not covered in previously seen items."
+    },
+    "linked_articles": [
+      {
+        "url": "https://ppc.land/",
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://ppc.land/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      }
+    ]
+  }
+}

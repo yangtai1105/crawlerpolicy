@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--c7bfe2410e7b0418",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "supporting_urls": [],
+  "published_at": "2026-12-31T23:33:36Z",
+  "detected_at": "2027-01-01T16:23:52.794591Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--c7bfe2410e7b0418.json",
+  "content_hash": "sha256:1ee2b5dd09a795166cd21093cbb5e1959e76474319b0c0219266e23c3f2935a4",
+  "external_id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "Grok 5 and River-1-Base",
+  "content": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p>\n<p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-12\">on October 12th</a>) just <a href=\"https://spacexsi.com/news/grok-5\">announced Grok 5</a>.</p>\n<p>Their internal benchmarks rank it highly:</p>\n<blockquote>\n<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>\n</blockquote>\n<p>Artificial Analysis <a href=\"https://artificialanalysis.ai/articles/grok-5\">score it equal to Gemini 4 Neon</a>, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.</p>\n<p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p>\n<blockquote>\n<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>\n<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>\n</blockquote>\n<p>They even talked about their power usage during training:</p>\n<blockquote>\n<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to ",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

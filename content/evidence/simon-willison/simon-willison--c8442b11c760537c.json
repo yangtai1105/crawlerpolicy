@@ -1,0 +1,19 @@
+{
+  "evidence_id": "simon-willison--c8442b11c760537c",
+  "source": "simon-willison",
+  "source_url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "supporting_urls": [],
+  "published_at": "2026-12-31T23:47:39Z",
+  "detected_at": "2027-01-01T16:23:52.794591Z",
+  "content_path": "content/evidence/simon-willison/simon-willison--c8442b11c760537c.json",
+  "content_hash": "sha256:6396b0dbfec01a49cbba623bcf9c923d1d4fc598bb06f0025b44ea818e330ef9",
+  "external_id": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "stage": "analyzed",
+  "analysis_attempts": 0,
+  "last_error": null,
+  "title": "unkernel",
+  "content": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p>\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://github.com/unjs\">UnJS</a>.</p>\n<p>I've previously experimented with <a href=\"\">v86</a> for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>\n<p>The project launched <a href=\"https://x.com/_pi0_/status/2122108016845566358\">in November</a> but is already attracting a flurry of activity.</p>\n<p>It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.</p>\n<p><a href=\"https://github.com/NJannasch/unkernel-rs\">unkernel-rs</a> offers a Rust and Python package for running Linux 7.x micro-VMs, using <a href=\"https://wasmtime.dev\">Wasmtime</a> as the WebAssembly engine.</p>\n<p>Here's a <code>uv</code> one-liner to try that out:</p>\n<pre><code>uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n</code></pre>\n<p>I get this output:</p>\n<p><code>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 L",
+  "previous_content": "",
+  "unified_diff": "",
+  "discovery_metadata": {}
+}

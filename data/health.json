@@ -1,7 +1,7 @@
 {
   "status": "healthy",
-  "last_attempted_at": "2026-12-31T16:00:10.202297Z",
-  "last_fully_successful_at": "2026-12-31T16:00:10.202297Z",
+  "last_attempted_at": "2027-01-01T16:23:52.794591Z",
+  "last_fully_successful_at": "2027-01-01T16:23:52.794591Z",
   "coverage": {
     "configured": 52,
     "completed": 52,
@@ -40,9 +40,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "gptbot--3c99495f5da5117b"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -242,7 +240,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "eu-commission-digital--3c22c310cd860c55"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -253,8 +253,7 @@
       "publish": "ok",
       "error": null,
       "evidence_ids": [
-        "us-ftc-federal-register--8af4c6e069940515",
-        "us-ftc-federal-register--5d978249126a1bcd"
+        "us-ftc-federal-register--fb8736791062b2cd"
       ],
       "events_written": [],
       "feed_items_written": []
@@ -325,9 +324,7 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [
-        "x402-spec--2f819de214e790bb"
-      ],
+      "evidence_ids": [],
       "events_written": [],
       "feed_items_written": []
     },
@@ -387,7 +384,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "knownagents-directory--62068b74f0cbdcb2"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -427,7 +426,11 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "simon-willison--a05fbefdc4f8e9cc",
+        "simon-willison--c8442b11c760537c",
+        "simon-willison--c7bfe2410e7b0418"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -487,7 +490,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "ietf-webbotauth-wg--027ace5c1e12702e"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -527,7 +532,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "iab-comp--afce8fb573fab1d3"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -547,7 +554,9 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "cloudflare-radar-ai-insights--d446ba765a4ee93c"
+      ],
       "events_written": [],
       "feed_items_written": []
     },
@@ -557,13 +566,19 @@
       "analysis": "ok",
       "publish": "ok",
       "error": null,
-      "evidence_ids": [],
+      "evidence_ids": [
+        "x-discovery--c41ea5edb92b8cac"
+      ],
       "events_written": [],
-      "feed_items_written": []
+      "feed_items_written": [
+        "content/feed/2026-12-31-x-discovery-cloudflare-launches-search-for-agents-google-search-console-adds-ai-overview-cli.md"
+      ]
     }
   },
   "events_written": [],
-  "feed_items_written": [],
+  "feed_items_written": [
+    "content/feed/2026-12-31-x-discovery-cloudflare-launches-search-for-agents-google-search-console-adds-ai-overview-cli.md"
+  ],
   "provider": {
     "name": "gemini",
     "status": "ok",
@@ -571,13 +586,13 @@
   },
   "derived_errors": [],
   "daily_brief": {
-    "status": "quiet",
-    "edition_date": "2026-12-31",
-    "item_count": 0,
-    "path": "data/daily/2026-12-31.json"
+    "status": "published",
+    "edition_date": "2027-01-01",
+    "item_count": 1,
+    "path": "data/daily/2027-01-01.json"
   },
   "insight_threads": {
-    "thread_count": 609,
+    "thread_count": 611,
     "path": "data/insight-threads.json"
   },
   "map_proposals": {
@@ -587,9 +602,9 @@
   },
   "discovery": {
     "status": "live",
-    "candidate_count": 0,
+    "candidate_count": 1,
     "x_search_calls": 3,
-    "estimated_tool_cost_usd": 0.103097,
+    "estimated_tool_cost_usd": 0.097773,
     "sources_configured": 1,
     "sources_completed": 1,
     "sources_failed": 0,
